@@ -1,0 +1,198 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "562.5pt",
+      "y": "442.5pt",
+      "width": "180pt",
+      "height": "85pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "150pt",
+      "y": "450pt",
+      "width": "309.37504pt",
+      "height": "70.625pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "562.5pt",
+      "y": "270pt",
+      "width": "120pt",
+      "height": "159.375pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "300pt",
+      "y": "270pt",
+      "width": "123.75pt",
+      "height": "159.375pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "15pt",
+      "y": "7.5pt",
+      "width": "253.75pt",
+      "height": "95.625pt",
+      "src": "assets/05_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "105pt",
+      "width": "720pt",
+      "height": "122.6353pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Robust Unfolding Network for HDR "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Imaging with Modulo Cameras"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zhile Chen",
+      "x": "300pt",
+      "y": "225pt",
+      "width": "140.7308pt",
+      "height": "42.9231pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.18",
+      "kern": "0",
+      "text": "Zhile Chen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hui Ji",
+      "x": "592.5pt",
+      "y": "225pt",
+      "width": "81.7308pt",
+      "height": "42.9231pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.07",
+      "kern": "0",
+      "text": "Hui Ji"
+    }
+  }
+]

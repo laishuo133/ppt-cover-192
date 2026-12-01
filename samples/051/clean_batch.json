@@ -1,0 +1,349 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "630pt",
+      "y": "427.5pt",
+      "width": "299.375pt",
+      "height": "94.37504pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "37.5pt",
+      "y": "435pt",
+      "width": "166.25pt",
+      "height": "89.37504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "105.625pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "90pt",
+      "y": "217.5pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "757.5pt",
+      "y": "217.5pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "540pt",
+      "y": "217.5pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "307.5pt",
+      "y": "217.5pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "187.5pt",
+      "y": "22.5pt",
+      "width": "585pt",
+      "height": "73.6778pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Georgia",
+      "kern": "0",
+      "text": "A Strong Baseline for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Georgia",
+      "kern": "0",
+      "text": "Generalized Few-Shot Semantic Segmentation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sina Hajimiri",
+      "x": "90pt",
+      "y": "172.5pt",
+      "width": "119.27354pt",
+      "height": "30.3617pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "0.2",
+      "kern": "0",
+      "text": "Sina Hajimiri"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "ÉTS Montreal, Canada",
+      "x": "390pt",
+      "y": "375pt",
+      "width": "181.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "18pt",
+      "color": "#202124",
+      "font.cs": "Baskerville",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "É"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "TS Montreal, Canada"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "WED-AM-289",
+      "x": "435pt",
+      "y": "112.5pt",
+      "width": "92.49614pt",
+      "height": "22.53465pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "WED-AM-289"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jose Dolz",
+      "x": "780pt",
+      "y": "172.5pt",
+      "width": "85.6pt",
+      "height": "31.2818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "-0.5",
+      "kern": "0",
+      "text": "Jose Dolz"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ismail Ben Ayed",
+      "x": "532.5pt",
+      "y": "172.5pt",
+      "width": "141.1pt",
+      "height": "31.2818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "-0.08",
+      "kern": "0",
+      "text": "Ismail Ben Ayed"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Malik Boudiaf",
+      "x": "307.5pt",
+      "y": "172.5pt",
+      "width": "125.1616pt",
+      "height": "30.04614pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "0.07",
+      "kern": "0",
+      "text": "Malik Boudiaf"
+    }
+  }
+]

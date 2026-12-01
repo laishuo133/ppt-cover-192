@@ -1,0 +1,227 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#004D7F"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "67.5pt",
+      "y": "15pt",
+      "width": "91.25pt",
+      "height": "106.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "772.5pt",
+      "y": "15pt",
+      "width": "117.5pt",
+      "height": "87.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "135pt",
+      "width": "838.12795pt",
+      "height": "172.51984pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Geometry of Neural Reinforcement"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": " Learning in Continuous State and"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": " Action Spaces"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "52.5pt",
+      "y": "472.5pt",
+      "width": "96.7609pt",
+      "height": "21.6108pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "April, 2025"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "45pt",
+      "y": "315pt",
+      "width": "228.84pt",
+      "height": "37.95pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "28pt",
+      "color": "#00A2FF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "ICLR 2025 ORAL"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "45pt",
+      "y": "390pt",
+      "width": "278.7697pt",
+      "height": "19.1268pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "14pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Saket Tiwari (on job market for PostDoc)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "420pt",
+      "y": "390pt",
+      "width": "142.2845pt",
+      "height": "21.6108pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Omer Gottesman"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "787.5pt",
+      "y": "390pt",
+      "width": "143.7565pt",
+      "height": "21.6108pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "George Konidaris"
+    }
+  }
+]

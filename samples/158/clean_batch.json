@@ -1,0 +1,197 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#000000"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "457.5pt",
+      "y": "435pt",
+      "width": "35pt",
+      "height": "29.37504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "735pt",
+      "y": "0pt",
+      "width": "223.125pt",
+      "height": "70pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "795pt",
+      "y": "82.5pt",
+      "width": "165pt",
+      "height": "48.75pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "7.5pt",
+      "y": "157.5pt",
+      "width": "945pt",
+      "height": "102.5567pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "text": "Implicit 3D Human Mesh Recovery using Consistency"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "text": " with Pose and Shape from Unseen-view"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "180pt",
+      "y": "292.5pt",
+      "width": "610.4613pt",
+      "height": "34.9527pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "Hanbyel Cho,    Yooshin Cho,    Jaesung Ahn,    Junmo Kim"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "255pt",
+      "y": "330pt",
+      "width": "458.39205pt",
+      "height": "29.4216pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "text": "School of Electrical Engineering, KAIST, South Korea"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "345pt",
+      "y": "367.5pt",
+      "width": "279.0139pt",
+      "height": "34.9416pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "text": "CVPR 2023 - THU-PM-052"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "360pt",
+      "y": "472.5pt",
+      "width": "260.674pt",
+      "height": "33.131pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "text": "This video contains audio"
+    }
+  }
+]

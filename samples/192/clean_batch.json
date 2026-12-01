@@ -1,0 +1,176 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "532.5pt",
+      "y": "135pt",
+      "width": "411.1855pt",
+      "height": "71.5147pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Score-based 3D molecule"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " generation with neural fields"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "442.5pt",
+      "y": "315pt",
+      "width": "517.5pt",
+      "height": "36.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Matthieu Kirchmeyer*, Pedro O. Pinheiro* "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "615pt",
+      "y": "345pt",
+      "width": "177.3466pt",
+      "height": "36.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Saeed Saremi"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "615pt",
+      "y": "405pt",
+      "width": "179.06pt",
+      "height": "23.92pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "*: equal contribution"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "607.5pt",
+      "y": "457.5pt",
+      "width": "180.9999pt",
+      "height": "36.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "NeurIPS 2024"
+    }
+  }
+]

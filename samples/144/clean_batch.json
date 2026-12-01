@@ -1,0 +1,426 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "532.5pt",
+      "width": "960pt",
+      "height": "7.5pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "270pt",
+      "y": "322.5pt",
+      "width": "6.25pt",
+      "height": "8.12496pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "390pt",
+      "y": "322.5pt",
+      "width": "5.625pt",
+      "height": "8.12496pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "255pt",
+      "y": "382.5pt",
+      "width": "3.125pt",
+      "height": "3.75pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "525pt",
+      "y": "90pt",
+      "width": "383.125pt",
+      "height": "382.5pt",
+      "src": "assets/05_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "127.5pt",
+      "width": "449.3984pt",
+      "height": "181.5991pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#20124D",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": "Interpreting Emergent"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#20124D",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": " Planning in Model-Free"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#20124D",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": " Reinforcement Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "45pt",
+      "y": "322.5pt",
+      "width": "375.4736pt",
+      "height": "21.1968pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "Thomas Bush"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": ", Stephen Chung"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": ", Usman Anwar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": ", "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "45pt",
+      "y": "345pt",
+      "width": "284.6921pt",
+      "height": "21.1968pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "Adria Garriga-Alonso"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": ", David Krueger"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "52.5pt",
+      "y": "382.5pt",
+      "width": "275.44575pt",
+      "height": "9.2736pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "University of Cambridge, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "FAR AI, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "6pt",
+      "color": "#5B0F00",
+      "font.cs": "Arial",
+      "text": "Mila, University of Montreal / Equal Contribution"
+    }
+  }
+]

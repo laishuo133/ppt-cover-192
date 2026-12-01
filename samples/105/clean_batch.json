@@ -1,0 +1,254 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "240pt",
+      "y": "450pt",
+      "width": "214.37504pt",
+      "height": "51.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "82.5pt",
+      "y": "217.5pt",
+      "width": "122.5pt",
+      "height": "121.87504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "750pt",
+      "y": "217.5pt",
+      "width": "122.5pt",
+      "height": "121.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "525pt",
+      "y": "442.5pt",
+      "width": "206.87504pt",
+      "height": "65pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "585pt",
+      "y": "217.5pt",
+      "width": "121.25pt",
+      "height": "121.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "412.5pt",
+      "y": "217.5pt",
+      "width": "121.87504pt",
+      "height": "121.87504pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "247.5pt",
+      "y": "217.5pt",
+      "width": "121.87504pt",
+      "height": "122.5pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "120pt",
+      "width": "825pt",
+      "height": "41.805pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Langevin Monte Carlo for Contextual Bandits"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "120pt",
+      "y": "360pt",
+      "width": "62.79pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "text": "Pan Xu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "255pt",
+      "y": "360pt",
+      "width": "117.24pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "text": "Hongkai Zheng"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "427.5pt",
+      "y": "360pt",
+      "width": "116.115pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "text": "Eric Mazumdar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "562.5pt",
+      "y": "360pt",
+      "width": "177.18pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "text": "Kamyar Azizzadenesheli"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "742.5pt",
+      "y": "360pt",
+      "width": "146.73pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "text": "Anima Anandkumar"
+    }
+  }
+]

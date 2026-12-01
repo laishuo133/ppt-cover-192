@@ -1,0 +1,370 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "97.5pt",
+      "y": "165pt",
+      "width": "25.625pt",
+      "height": "38.12496pt",
+      "src": "assets/01_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "525pt",
+      "y": "277.5pt",
+      "width": "98.75pt",
+      "height": "98.75pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "705pt",
+      "y": "277.5pt",
+      "width": "98.75pt",
+      "height": "98.75pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "352.5pt",
+      "y": "277.5pt",
+      "width": "98.75pt",
+      "height": "98.75pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "150pt",
+      "y": "277.5pt",
+      "width": "98.75pt",
+      "height": "98.75pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "630pt",
+      "y": "22.5pt",
+      "width": "300pt",
+      "height": "94.37504pt",
+      "src": "assets/06_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "795pt",
+      "y": "390pt",
+      "width": "115pt",
+      "height": "115pt",
+      "src": "assets/07_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "165pt",
+      "y": "30pt",
+      "width": "109.37504pt",
+      "height": "109.37504pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "30pt",
+      "y": "22.5pt",
+      "width": "110pt",
+      "height": "110pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "15pt",
+      "y": "487.5pt",
+      "width": "930pt",
+      "height": "43.75pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "127.5pt",
+      "y": "165pt",
+      "width": "705pt",
+      "height": "68.93575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Foundry Sterling",
+      "size": "28pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "bold": "true",
+      "kern": "0",
+      "text": "Visual DNA: Representing and Comparing Images using "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Foundry Sterling",
+      "size": "28pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "bold": "true",
+      "kern": "0",
+      "text": "Distributions of Neuron Activations"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Benjamin Ramtoula      Matthew Gadd      Paul Newman      Daniele De Martini",
+      "x": "105pt",
+      "y": "240pt",
+      "width": "765.5114pt",
+      "height": "36.6686pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Foundry Sterling",
+      "size": "24pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "Benjamin Ramtoula      Matthew Gadd      Paul Newman      Daniele De Martini"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Mobile Robotics Group",
+      "x": "367.5pt",
+      "y": "420pt",
+      "width": "234.5114pt",
+      "height": "36.6686pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Foundry Sterling",
+      "size": "24pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "spacing": "-0.85",
+      "kern": "0",
+      "text": "Mobile Robotics Group"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "University of Oxford",
+      "x": "382.5pt",
+      "y": "457.5pt",
+      "width": "211.29425pt",
+      "height": "37.46575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Foundry Sterling",
+      "size": "24pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "University of Oxford"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster session",
+      "x": "30pt",
+      "y": "450pt",
+      "width": "174.6667pt",
+      "height": "41.3333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Foundry Sterling",
+      "size": "28pt",
+      "color": "#04173B",
+      "font.cs": "Foundry Sterling",
+      "italic": "true",
+      "spacing": "-1.03",
+      "kern": "0",
+      "text": "Poster session"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "bramtoula.github.io/vdna",
+      "x": "750pt",
+      "y": "510pt",
+      "width": "200.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Foundry Sterling",
+      "size": "18pt",
+      "color": "#4891DC",
+      "font.cs": "Foundry Sterling",
+      "spacing": "-0.2",
+      "kern": "0",
+      "text": "bramtoula.github.io/vdna"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "WED-AM-274",
+      "x": "30pt",
+      "y": "487.5pt",
+      "width": "170.2625pt",
+      "height": "43.0125pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#04173B",
+      "font.cs": "Calibri",
+      "spacing": "0.09",
+      "kern": "0",
+      "text": "WED-AM-274"
+    }
+  }
+]

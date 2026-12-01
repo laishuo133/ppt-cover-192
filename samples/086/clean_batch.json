@@ -1,0 +1,187 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#607D8B",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "127.5pt",
+      "y": "337.5pt",
+      "width": "101.25pt",
+      "height": "153.75pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "315pt",
+      "y": "337.5pt",
+      "width": "116.87504pt",
+      "height": "146.25pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "510pt",
+      "y": "337.5pt",
+      "width": "132.5pt",
+      "height": "146.25pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "720pt",
+      "y": "337.5pt",
+      "width": "111.87504pt",
+      "height": "149.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "82.5pt",
+      "width": "720pt",
+      "height": "149pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "60pt",
+      "color": "#EFEFEF",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Use Perturbations when "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "60pt",
+      "color": "#EFEFEF",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Learning from Explanations"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Juyeon Heo*, Vihari Piratla*, Matthew Wicker, Adrian Weller",
+      "x": "75pt",
+      "y": "232.5pt",
+      "width": "802.6344pt",
+      "height": "49.69685pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "spacing": "-0.01",
+      "kern": "0",
+      "text": "Juyeon Heo*, Vihari Piratla*, Matthew Wicker, Adrian Weller"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2023",
+      "x": "382.5pt",
+      "y": "270pt",
+      "width": "188.132pt",
+      "height": "46.872pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#FFFFFF",
+      "font.cs": "Calibri",
+      "spacing": "0.7",
+      "kern": "0",
+      "text": "NeurIPS 2023"
+    }
+  }
+]

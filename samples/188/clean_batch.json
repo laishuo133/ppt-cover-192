@@ -1,0 +1,390 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "465pt",
+      "width": "958.75pt",
+      "height": "75pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "0pt",
+      "y": "150pt",
+      "width": "958.75pt",
+      "height": "280.625pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "0pt",
+      "y": "7.5pt",
+      "width": "958.75pt",
+      "height": "428.75pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "321.875pt",
+      "height": "113.75pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "690pt",
+      "y": "525pt",
+      "width": "263.125pt",
+      "height": "10.625pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "180pt",
+      "y": "165pt",
+      "width": "600pt",
+      "height": "48.75pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Optimal Batched Linear Bandits"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "285pt",
+      "y": "225pt",
+      "width": "408.17984pt",
+      "height": "31.86575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Xuanfei Ren"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "italic": "true",
+      "text": "∗"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": ","
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Tianyuan Jin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "italic": "true",
+      "text": "†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": ","
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Pan Xu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "italic": "true",
+      "text": "§"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "307.5pt",
+      "y": "270pt",
+      "width": "372.32094pt",
+      "height": "23.2809pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "italic": "true",
+      "text": "∗"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "University of Science and Technology of China"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "352.5pt",
+      "y": "292.5pt",
+      "width": "265.6922pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "italic": "true",
+      "text": "†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "National University of Singapore"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "420pt",
+      "y": "307.5pt",
+      "width": "141.2747pt",
+      "height": "23.2809pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "italic": "true",
+      "text": "§"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "Duke University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "180pt",
+      "y": "345pt",
+      "width": "608.60276pt",
+      "height": "31.86575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "The Forty-first International Conference on Machine Learning"
+    }
+  }
+]

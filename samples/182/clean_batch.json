@@ -1,0 +1,176 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "45pt",
+      "y": "285pt",
+      "width": "849.37504pt",
+      "height": "6.87504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "217.5pt",
+      "y": "420pt",
+      "width": "41.87504pt",
+      "height": "47.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "270pt",
+      "y": "427.5pt",
+      "width": "141.87504pt",
+      "height": "48.12496pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "195pt",
+      "width": "815.2976pt",
+      "height": "73.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Implicit Bias of Policy Gradient in Linear Quadratic Control:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": " Extrapolation to Unseen Initial States"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "52.5pt",
+      "y": "330pt",
+      "width": "153.6pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Noam Razin*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "52.5pt",
+      "y": "435pt",
+      "width": "128.4192pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "italic": "true",
+      "text": "ICML 2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "52.5pt",
+      "y": "360pt",
+      "width": "776.9215pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Joint work with Yotam Alexander*, Edo Cohen-Karlik, Raja Giryes, Amir Globerson, Nadav Cohen "
+    }
+  }
+]

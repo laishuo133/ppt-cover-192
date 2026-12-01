@@ -1,0 +1,592 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "187.5pt",
+      "y": "232.5pt",
+      "width": "89.37504pt",
+      "height": "92.5pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "352.5pt",
+      "y": "232.5pt",
+      "width": "89.37504pt",
+      "height": "89.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "517.5pt",
+      "y": "232.5pt",
+      "width": "86.87504pt",
+      "height": "89.37504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "697.5pt",
+      "y": "240pt",
+      "width": "70pt",
+      "height": "84.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "150pt",
+      "y": "397.5pt",
+      "width": "661.25pt",
+      "height": "126.25pt",
+      "src": "assets/05_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "181.87504pt",
+      "height": "58.75pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "187.5pt",
+      "y": "0pt",
+      "width": "147.5pt",
+      "height": "59.37504pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "345pt",
+      "y": "0pt",
+      "width": "193.75pt",
+      "height": "59.37504pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "780pt",
+      "y": "0pt",
+      "width": "179.37504pt",
+      "height": "58.125pt",
+      "src": "assets/09_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "0pt",
+      "y": "450pt",
+      "width": "89.37504pt",
+      "height": "90pt",
+      "src": "assets/10_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "112.5pt",
+      "y": "75pt",
+      "width": "735pt",
+      "height": "105.1176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "kern": "0",
+      "text": "Behind the Scenes "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "kern": "0",
+      "text": "Density Fields for Single View Reconstruction"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR 2023 – Tag: WED-AM-081",
+      "x": "337.5pt",
+      "y": "172.5pt",
+      "width": "288.1pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri Light",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "spacing": "0.35",
+      "kern": "0",
+      "text": "CVPR 2023 – Tag: WED-AM-081"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "fwmb.github.io/bts",
+      "x": "405pt",
+      "y": "195pt",
+      "width": "165.726pt",
+      "height": "27.4096pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Consolas",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Consolas",
+      "spacing": "0.83",
+      "kern": "0",
+      "text": "fwmb.github.io/bts"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Felix Wimbauer1,2",
+      "x": "165pt",
+      "y": "322.5pt",
+      "width": "138.6616pt",
+      "height": "30.04614pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "Felix Wimbauer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Nan Yang1",
+      "x": "360pt",
+      "y": "322.5pt",
+      "width": "83.1217pt",
+      "height": "31.343pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.9",
+      "kern": "0",
+      "text": "Nan Yang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.9",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Christian Rupprecht3",
+      "x": "487.5pt",
+      "y": "322.5pt",
+      "width": "160.358pt",
+      "height": "30.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.65",
+      "kern": "0",
+      "text": "Christian Rupprecht"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.65",
+      "kern": "0",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Daniel Cremers1,2,3",
+      "x": "660pt",
+      "y": "322.5pt",
+      "width": "144.6616pt",
+      "height": "30.04614pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0",
+      "kern": "0",
+      "text": "Daniel Cremers"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0",
+      "kern": "0",
+      "text": "¹,²,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Technical University of Munich",
+      "x": "180pt",
+      "y": "352.5pt",
+      "width": "238.358pt",
+      "height": "30.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.72",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.72",
+      "kern": "0",
+      "text": "Technical University of Munich"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2MCML",
+      "x": "450pt",
+      "y": "352.5pt",
+      "width": "64.9918pt",
+      "height": "30.97685pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-1.35",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-1.35",
+      "kern": "0",
+      "text": "MCML"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3University of Oxford",
+      "x": "585pt",
+      "y": "352.5pt",
+      "width": "161.858pt",
+      "height": "30.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.7",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.7",
+      "kern": "0",
+      "text": "University of Oxford"
+    }
+  }
+]

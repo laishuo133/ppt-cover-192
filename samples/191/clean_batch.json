@@ -1,0 +1,360 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "705pt",
+      "y": "442.5pt",
+      "width": "76.25pt",
+      "height": "70.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "165pt",
+      "width": "825pt",
+      "height": "104.52pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Nonparametric Embeddings of Sparse"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " High-Order Interaction Events"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "142.5pt",
+      "y": "315pt",
+      "width": "693.5909pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Zheng Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Yiming Xu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Conor Tillinghast"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Shibo Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Akil Narayan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Shandian Zhe"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "255pt",
+      "y": "367.5pt",
+      "width": "471.4779pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "italic": "true",
+      "text": "School of Computing"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "italic": "true",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "italic": "true",
+      "text": ", Department of Mathematics"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "italic": "true",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "397.5pt",
+      "y": "397.5pt",
+      "width": "172.746pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "italic": "true",
+      "text": "University of Utah"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "795pt",
+      "y": "472.5pt",
+      "width": "165pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "UNIVERSITY OF UTAH"
+    }
+  }
+]

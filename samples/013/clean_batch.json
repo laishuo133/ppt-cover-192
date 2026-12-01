@@ -1,0 +1,173 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#F9F9F9"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "22.5pt",
+      "y": "7.5pt",
+      "width": "135pt",
+      "height": "43.125pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "0pt",
+      "y": "180pt",
+      "width": "960pt",
+      "height": "143.4737pt",
+      "geometry": "rect",
+      "fill": "#9E2238",
+      "line": "none",
+      "opacity": "0.83922"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "180pt",
+      "y": "7.5pt",
+      "width": "215pt",
+      "height": "42.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "825pt",
+      "y": "7.5pt",
+      "width": "125pt",
+      "height": "54.37504pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "210pt",
+      "width": "870pt",
+      "height": "99.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "OGC: Unsupervised 3D Object Segmentation from "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Rigid Dynamics of Point Clouds"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ziyang Song, Bo Yang",
+      "x": "390pt",
+      "y": "375pt",
+      "width": "198.6pt",
+      "height": "31.2818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "Ziyang Song, Bo Yang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "vLAR Group, The Hong Kong Polytechnic University",
+      "x": "262.5pt",
+      "y": "405pt",
+      "width": "444.1pt",
+      "height": "31.2818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.11",
+      "kern": "0",
+      "text": "vLAR Group, The Hong Kong Polytechnic University"
+    }
+  }
+]

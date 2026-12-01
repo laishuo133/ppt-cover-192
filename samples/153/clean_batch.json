@@ -1,0 +1,161 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "457.5pt",
+      "y": "435pt",
+      "width": "180pt",
+      "height": "1.87504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "45pt",
+      "y": "397.5pt",
+      "width": "174.37504pt",
+      "height": "41.87504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "765pt",
+      "y": "397.5pt",
+      "width": "109.37504pt",
+      "height": "41.87504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "286.25pt",
+      "src": "assets/04_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "262.5pt",
+      "y": "330pt",
+      "width": "435pt",
+      "height": "72pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "24pt",
+      "color": "#4472C4",
+      "font.cs": "Georgia",
+      "text": "The (Un)Surprising Effectiveness of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "24pt",
+      "color": "#4472C4",
+      "font.cs": "Georgia",
+      "text": " Pre-Trained Vision Models for Control"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "315pt",
+      "y": "412.5pt",
+      "width": "356.45pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Georgia",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Georgia",
+      "text": "Simone Parisi*, Aravind Rajeswaran*, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "307.5pt",
+      "y": "450pt",
+      "width": "363.953pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Georgia",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Georgia",
+      "text": "Senthil Purushwalkam,  Abhinav Gupta"
+    }
+  }
+]

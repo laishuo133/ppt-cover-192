@@ -1,0 +1,327 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "7.5pt",
+      "y": "0pt",
+      "width": "7.68pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#1C2A38",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "15pt",
+      "y": "0pt",
+      "width": "8.64pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#C18218",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "480pt",
+      "width": "175.625pt",
+      "height": "57.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "187.5pt",
+      "y": "330pt",
+      "width": "106.87504pt",
+      "height": "133.75pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "510pt",
+      "y": "330pt",
+      "width": "106.87504pt",
+      "height": "130.625pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "667.5pt",
+      "y": "330pt",
+      "width": "106.87504pt",
+      "height": "133.75pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "345pt",
+      "y": "330pt",
+      "width": "107.5pt",
+      "height": "133.75pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "705pt",
+      "y": "480pt",
+      "width": "248.75pt",
+      "height": "58.75pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "82.5pt",
+      "width": "840pt",
+      "height": "118.6466pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "kern": "0",
+      "text": "Non-Contrastive Unsupervised Learning of "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "kern": "0",
+      "text": "Physiological Signals From Video"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jeremy Speth",
+      "x": "180pt",
+      "y": "292.5pt",
+      "width": "138.0115pt",
+      "height": "32.4415pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "1.04",
+      "kern": "0",
+      "text": "Jeremy Speth"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Nathan Vance",
+      "x": "337.5pt",
+      "y": "292.5pt",
+      "width": "140.276pt",
+      "height": "34.596pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": "Nathan Vance"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Patrick Flynn",
+      "x": "495pt",
+      "y": "292.5pt",
+      "width": "137.8243pt",
+      "height": "33.3231pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "0.95",
+      "kern": "0",
+      "text": "Patrick Flynn"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Adam Czajka",
+      "x": "660pt",
+      "y": "292.5pt",
+      "width": "134.7385pt",
+      "height": "31.6721pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "1.11",
+      "kern": "0",
+      "text": "Adam Czajka"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Highlight Paper",
+      "x": "382.5pt",
+      "y": "202.5pt",
+      "width": "205.3pt",
+      "height": "43.1182pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "28pt",
+      "color": "#0F5CA1",
+      "font.cs": "Baskerville",
+      "spacing": "0.88",
+      "kern": "0",
+      "text": "Highlight Paper"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "WED-PM-202",
+      "x": "397.5pt",
+      "y": "240pt",
+      "width": "175.7308pt",
+      "height": "42.9231pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "spacing": "-0.290001",
+      "kern": "0",
+      "text": "WED-PM-202"
+    }
+  }
+]

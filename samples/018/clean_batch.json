@@ -1,0 +1,139 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "67.5pt",
+      "y": "45pt",
+      "width": "162.5pt",
+      "height": "45.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "742.5pt",
+      "y": "30pt",
+      "width": "150pt",
+      "height": "64.37504pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "217.5pt",
+      "width": "780pt",
+      "height": "58.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "DengXian Light",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Rewiring Neurons in Non-Stationary Environments"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zhicheng Sun, Yadong Mu",
+      "x": "345pt",
+      "y": "315pt",
+      "width": "283.7286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DengXian",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "DengXian",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "Zhicheng Sun, Yadong Mu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Peking University, Beijing, China",
+      "x": "345pt",
+      "y": "352.5pt",
+      "width": "279.96575pt",
+      "height": "29.49425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DengXian",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "DengXian",
+      "spacing": "-0.07",
+      "kern": "0",
+      "text": "Peking University, Beijing, China"
+    }
+  }
+]

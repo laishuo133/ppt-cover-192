@@ -1,0 +1,277 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "600pt",
+      "y": "30pt",
+      "width": "215pt",
+      "height": "67.5pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "705pt",
+      "y": "247.5pt",
+      "width": "110.625pt",
+      "height": "110.625pt",
+      "src": "assets/03_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "667.5pt",
+      "y": "382.5pt",
+      "width": "192.3525pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#0086C8",
+      "line": "none",
+      "opacity": "0.274510001"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "667.5pt",
+      "y": "382.5pt",
+      "width": "191.58pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#0085CA",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "232.5pt",
+      "y": "45pt",
+      "width": "93.75pt",
+      "height": "50.625pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "510pt",
+      "y": "285pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "360pt",
+      "y": "285pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "217.5pt",
+      "y": "285pt",
+      "width": "114.37504pt",
+      "height": "113.75pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "75pt",
+      "y": "285pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "52.5pt",
+      "y": "142.5pt",
+      "width": "819.5pt",
+      "height": "128.5072pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "kern": "0",
+      "text": "vMAP: Vectorised Object Mapping for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "kern": "0",
+      "text": "Neural Field SLAM"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "https://kxhit.github.io/vMAP",
+      "x": "667.5pt",
+      "y": "360pt",
+      "width": "200.7686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#0085CA",
+      "font.cs": "Arial",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "https://kxhit.github.io/vMAP"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Xin Kong             Shikun Liu          Marwan Taher       Andrew Davison",
+      "x": "90pt",
+      "y": "405pt",
+      "width": "563.46575pt",
+      "height": "29.49425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Roboto",
+      "spacing": "-0.38",
+      "kern": "0",
+      "text": "Xin Kong             Shikun Liu          Marwan Taher       Andrew Davison"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "TUE-AM-090",
+      "x": "390pt",
+      "y": "52.5pt",
+      "width": "153.0667pt",
+      "height": "38.2333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "TUE-AM-090"
+    }
+  }
+]

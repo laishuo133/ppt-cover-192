@@ -1,0 +1,189 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "15pt",
+      "width": "304.37504pt",
+      "height": "81.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "727.5pt",
+      "y": "7.5pt",
+      "width": "228.125pt",
+      "height": "98.75pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "75pt",
+      "y": "187.5pt",
+      "width": "810pt",
+      "height": "82.3187pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "ConceptFactory: Facilitate 3D Object Knowledge"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Annotation with Object Conceptualization"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "255pt",
+      "y": "337.5pt",
+      "width": "464.656pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5B9BD5",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Jianhua Sun*, Yuxuan Li*, Longfei Xu**,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "187.5pt",
+      "y": "367.5pt",
+      "width": "598.294pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5B9BD5",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Nange Wang**, Jiude Wei**, Yining Zhang, Cewu Lu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "330pt",
+      "y": "412.5pt",
+      "width": "320.67614pt",
+      "height": "28.98pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#ED7D31",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Shanghai Jiao Tong University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "367.5pt",
+      "y": "442.5pt",
+      "width": "239.2608pt",
+      "height": "19.3752pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#F8CBAD",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "* and ** denote equal contribution"
+    }
+  }
+]

@@ -1,0 +1,395 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "110pt",
+      "height": "62.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "810pt",
+      "y": "7.5pt",
+      "width": "141.25pt",
+      "height": "57.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "592.5pt",
+      "y": "360pt",
+      "width": "141.87504pt",
+      "height": "141.875pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "45pt",
+      "y": "360pt",
+      "width": "141.87504pt",
+      "height": "141.875pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "225pt",
+      "y": "360pt",
+      "width": "142.5pt",
+      "height": "141.875pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "412.5pt",
+      "y": "360pt",
+      "width": "142.5pt",
+      "height": "141.875pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "772.5pt",
+      "y": "360pt",
+      "width": "141.87504pt",
+      "height": "141.875pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "217.5pt",
+      "y": "7.5pt",
+      "width": "199.375pt",
+      "height": "63.125pt",
+      "src": "assets/08_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "105pt",
+      "width": "870pt",
+      "height": "117.7544pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "48pt",
+      "color": "#0070C0",
+      "font.cs": "Times New Roman",
+      "text": "SCOOP: Self-Supervised Correspondence"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "48pt",
+      "color": "#0070C0",
+      "font.cs": "Times New Roman",
+      "text": " and Optimization-Based Scene Flow"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "22.5pt",
+      "y": "247.5pt",
+      "width": "934.14205pt",
+      "height": "41.4pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Itai Lang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": ", Dror Aiger"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": ", Forrester Cole"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": ", Shai Avidan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": ", Michael Rubinstein"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "217.5pt",
+      "y": "292.5pt",
+      "width": "536.69pt",
+      "height": "41.4pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Tel Aviv University        "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Google Research"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "487.5pt",
+      "y": "22.5pt",
+      "width": "259.66205pt",
+      "height": "60.80835pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "TUE-PM-109"
+    }
+  }
+]

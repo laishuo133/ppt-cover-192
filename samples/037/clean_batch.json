@@ -1,0 +1,772 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#202729"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "22.5pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "116.87504pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "157.5pt",
+      "y": "315pt",
+      "width": "116.25pt",
+      "height": "116.87504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "292.5pt",
+      "y": "315pt",
+      "width": "113.75pt",
+      "height": "116.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "420pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "116.87504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "555pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "116.87504pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "690pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "116.87504pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_7",
+      "x": "825pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "116.87504pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "150pt",
+      "width": "825pt",
+      "height": "137.3182pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "O"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "pen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " V"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "ocabulary"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " S"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "emantic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " S"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "egmentation "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "with"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " P"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "atch"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " A"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "ligned "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "C"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "ontrastive"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#6D9EEB",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": " L"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "earning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jishnu Mukhoti 1,2",
+      "x": "30pt",
+      "y": "435pt",
+      "width": "103.6733pt",
+      "height": "20.2156pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "Jishnu Mukhoti "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tsung-Yu Lin 1",
+      "x": "172.5pt",
+      "y": "435pt",
+      "width": "83.95874pt",
+      "height": "19.611pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.59",
+      "kern": "0",
+      "text": "Tsung-Yu Lin "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.59",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Omid Poursaeed 1",
+      "x": "300pt",
+      "y": "435pt",
+      "width": "102.7179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "Omid Poursaeed "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Philip H.S. Torr 2",
+      "x": "705pt",
+      "y": "435pt",
+      "width": "94.9883pt",
+      "height": "19.6941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "Philip H.S. Torr "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Rui Wang 1",
+      "x": "450pt",
+      "y": "435pt",
+      "width": "64.1971pt",
+      "height": "18.87354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "Rui Wang "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1  - Meta AI",
+      "x": "30pt",
+      "y": "457.5pt",
+      "width": "64.7333pt",
+      "height": "17.5667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "1  - Meta AI"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2 - Torr Vision Group (TVG), University of Oxford",
+      "x": "30pt",
+      "y": "472.5pt",
+      "width": "266.7228pt",
+      "height": "17.5372pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "2 - Torr Vision Group (TVG), University of Oxford"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "THU-AM-279",
+      "x": "420pt",
+      "y": "285pt",
+      "width": "119.6333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "THU-AM-279"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ashish Shah 1",
+      "x": "585pt",
+      "y": "435pt",
+      "width": "80.2179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "Ashish Shah "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ser-Nam Lim 1",
+      "x": "840pt",
+      "y": "435pt",
+      "width": "81.7179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "Ser-Nam Lim "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "¹"
+    }
+  }
+]

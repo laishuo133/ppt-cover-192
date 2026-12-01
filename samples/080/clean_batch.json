@@ -1,0 +1,676 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "270pt",
+      "y": "37.5pt",
+      "width": "183.75pt",
+      "height": "54.37504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "37.5pt",
+      "y": "30pt",
+      "width": "177.5pt",
+      "height": "56.87504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "742.5pt",
+      "y": "37.5pt",
+      "width": "184.37504pt",
+      "height": "51.25pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "517.5pt",
+      "y": "30pt",
+      "width": "170.625pt",
+      "height": "56.87504pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "120pt",
+      "y": "277.5pt",
+      "width": "85pt",
+      "height": "85.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "435pt",
+      "y": "277.5pt",
+      "width": "86.25pt",
+      "height": "85.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "277.5pt",
+      "y": "277.5pt",
+      "width": "85pt",
+      "height": "85.625pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "757.5pt",
+      "y": "277.5pt",
+      "width": "85pt",
+      "height": "85.625pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "405pt",
+      "y": "495pt",
+      "width": "234.36pt",
+      "height": "1.25pt",
+      "geometry": "rect",
+      "fill": "#457886",
+      "line": "none",
+      "opacity": "0.58824"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "840pt",
+      "y": "420pt",
+      "width": "82.5pt",
+      "height": "81.875pt",
+      "src": "assets/09_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "600pt",
+      "y": "277.5pt",
+      "width": "85pt",
+      "height": "85.625pt",
+      "src": "assets/10_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "82.5pt",
+      "y": "150pt",
+      "width": "795pt",
+      "height": "93.4514pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos Display",
+      "size": "32pt",
+      "color": "#404040",
+      "font.cs": "Aptos Display",
+      "kern": "0",
+      "text": "Manual-PA: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos Display",
+      "size": "32pt",
+      "color": "#404040",
+      "font.cs": "Aptos Display",
+      "kern": "0",
+      "text": "Learning 3D Part Assembly from Instruction Diagrams"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiahao Zhang1",
+      "x": "127.5pt",
+      "y": "367.5pt",
+      "width": "77.1971pt",
+      "height": "18.87354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "Jiahao Zhang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Cristian Rodriguez3",
+      "x": "427.5pt",
+      "y": "367.5pt",
+      "width": "105.00575pt",
+      "height": "18.33425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "Cristian Rodriguez"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Anoop Cherian2",
+      "x": "277.5pt",
+      "y": "367.5pt",
+      "width": "88.1971pt",
+      "height": "18.87354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.18",
+      "kern": "0",
+      "text": "Anoop Cherian"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.18",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Stephen Gould1",
+      "x": "757.5pt",
+      "y": "367.5pt",
+      "width": "87.1971pt",
+      "height": "18.87354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "Stephen Gould"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1The Australian National University",
+      "x": "375pt",
+      "y": "412.5pt",
+      "width": "215.07055pt",
+      "height": "21.3353pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.09",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.09",
+      "kern": "0",
+      "text": "The Australian National University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2Mitsubishi Electric Research Labs",
+      "x": "375pt",
+      "y": "427.5pt",
+      "width": "215.5667pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "10pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "Mitsubishi Electric Research Labs"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3The Australian Institute for Machine Learning",
+      "x": "345pt",
+      "y": "442.5pt",
+      "width": "280.8617pt",
+      "height": "22.1559pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "10pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.37",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.37",
+      "kern": "0",
+      "text": "The Australian Institute for Machine Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Code & Dataset: https://github.com/DavidZhang73/Manual-PA",
+      "x": "315pt",
+      "y": "480pt",
+      "width": "328.44pt",
+      "height": "16.74pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "10pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "0.38",
+      "kern": "0",
+      "text": "Code & Dataset: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "10pt",
+      "color": "#467886",
+      "font.cs": "Aptos",
+      "spacing": "0.38",
+      "kern": "0",
+      "text": "https://github.com/DavidZhang73/Manual-PA"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster: Session 2 (Oct 21 PM)",
+      "x": "405pt",
+      "y": "495pt",
+      "width": "156.1147pt",
+      "height": "17.2324pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "0.07",
+      "kern": "0",
+      "text": "Poster: Session 2 (Oct 21 PM)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Weijian Deng1",
+      "x": "600pt",
+      "y": "367.5pt",
+      "width": "78.1971pt",
+      "height": "18.87354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[13]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "12pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "Weijian Deng"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[13]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "8pt",
+      "color": "#404040",
+      "font.cs": "Aptos",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "¹"
+    }
+  }
+]

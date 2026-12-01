@@ -1,0 +1,180 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "742.5pt",
+      "y": "15pt",
+      "width": "195.625pt",
+      "height": "83.75pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "300pt",
+      "y": "390pt",
+      "width": "226.25pt",
+      "height": "119.37504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "540pt",
+      "y": "390pt",
+      "width": "122.5pt",
+      "height": "109.37504pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "60pt",
+      "y": "405pt",
+      "width": "270pt",
+      "height": "78.125pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "735pt",
+      "y": "397.5pt",
+      "width": "85pt",
+      "height": "84.37504pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "127.5pt",
+      "y": "105pt",
+      "width": "753.79pt",
+      "height": "150.38pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "ElasticMM:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Efficient Multimodal LLMs Serving"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " with Elastic Multimodal Parallelism"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "150pt",
+      "y": "277.5pt",
+      "width": "712.7652pt",
+      "height": "27.6552pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "italic": "true",
+      "text": "Zedong Liu, Shenggan Cheng, Guangming Tan, Yang You*, Dingwen Tao*"
+    }
+  }
+]

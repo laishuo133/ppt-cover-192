@@ -1,0 +1,187 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "607.5pt",
+      "y": "360pt",
+      "width": "270pt",
+      "height": "180pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "300pt",
+      "y": "322.5pt",
+      "width": "187.5pt",
+      "height": "1.87504pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "390pt",
+      "width": "501.87504pt",
+      "height": "131.25pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "15pt",
+      "y": "120pt",
+      "width": "930pt",
+      "height": "160.407pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Recurrent Self-Attention Dynamics:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " An Energy-Agnostic Perspective from"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Jacobians"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "300pt",
+      "y": "300pt",
+      "width": "375.465pt",
+      "height": "33.1545pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Akiyoshi Tomihari & Ryo Karakida"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "210pt",
+      "y": "330pt",
+      "width": "555.8753pt",
+      "height": "33.1545pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Artificial Intelligence Research Center, AIST, Japan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "892.5pt",
+      "y": "30pt",
+      "width": "41.7158pt",
+      "height": "66.309pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#767676",
+      "font.cs": "Arial",
+      "text": "1"
+    }
+  }
+]

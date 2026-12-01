@@ -1,0 +1,441 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "7.5pt",
+      "y": "30pt",
+      "width": "281.87504pt",
+      "height": "77.5pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "667.5pt",
+      "y": "30pt",
+      "width": "273.12496pt",
+      "height": "78.125pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "360pt",
+      "y": "30pt",
+      "width": "245.625pt",
+      "height": "77.5pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "330pt",
+      "y": "472.5pt",
+      "width": "352.5pt",
+      "height": "1.25pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "180pt",
+      "width": "877.5pt",
+      "height": "97.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Diffusion in Diffusion: Cyclic One-Way Diffusion"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " for Text-Vision Conditioned Generation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "150pt",
+      "y": "300pt",
+      "width": "716.8684pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Ruoyu Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "¹,* "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": ", Yongqi Yang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "¹,* "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": ", Zhihao Qian"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "¹ "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": ", Ye Zhu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " , Yu Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "¹,†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "292.5pt",
+      "y": "345pt",
+      "width": "439.6736pt",
+      "height": "27.669pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": " School of Computer Science, Wuhan University "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "262.5pt",
+      "y": "367.5pt",
+      "width": "495.4335pt",
+      "height": "27.669pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": " Department of Computer Science, Princeton University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "420pt",
+      "y": "397.5pt",
+      "width": "193.564pt",
+      "height": "27.669pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": " Equal Contribution"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "330pt",
+      "y": "457.5pt",
+      "width": "366.636pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#0563C1",
+      "font.cs": "Arial",
+      "text": "https://wangruoyu02.github.io/cow.github.io/"
+    }
+  }
+]

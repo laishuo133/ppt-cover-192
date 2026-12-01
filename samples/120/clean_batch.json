@@ -1,0 +1,281 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "22.5pt",
+      "y": "7.5pt",
+      "width": "937.5pt",
+      "height": "40pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "780pt",
+      "y": "15pt",
+      "width": "163.75pt",
+      "height": "26.87504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "22.5pt",
+      "y": "15pt",
+      "width": "109.37504pt",
+      "height": "30pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "127.5pt",
+      "y": "277.5pt",
+      "width": "713.75pt",
+      "height": "10pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "75pt",
+      "y": "165pt",
+      "width": "53.125pt",
+      "height": "49.37504pt",
+      "src": "assets/05_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "300pt",
+      "y": "405pt",
+      "width": "251.87504pt",
+      "height": "80.625pt",
+      "src": "assets/06_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "142.5pt",
+      "y": "15pt",
+      "width": "102.5pt",
+      "height": "28.75pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "270pt",
+      "y": "7.5pt",
+      "width": "141.87504pt",
+      "height": "31.25pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "532.5pt",
+      "y": "465pt",
+      "width": "100.625pt",
+      "height": "3.12496pt",
+      "src": "assets/09_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "142.5pt",
+      "y": "150pt",
+      "width": "742.5pt",
+      "height": "120pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "ChroKnowledge"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]",
+    "type": "paragraph",
+    "props": {
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[2]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "Unveiling Chronological Knowledge of Language Models in Multiple Domains"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "195pt",
+      "y": "307.5pt",
+      "width": "577.8492pt",
+      "height": "32.1195pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "Yein Park"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": ", Chanwoong Yoon, Jungwoo Park, Donghyeon Lee,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "345pt",
+      "y": "337.5pt",
+      "width": "283.4328pt",
+      "height": "32.1195pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Minbyul Jeong, Jaewoo Kang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "540pt",
+      "y": "427.5pt",
+      "width": "115.101pt",
+      "height": "62.169pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#37414B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "2025"
+    }
+  }
+]

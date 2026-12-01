@@ -1,0 +1,168 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#BB0027"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "232.5pt",
+      "y": "97.5pt",
+      "width": "360pt",
+      "height": "32.5pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "45pt",
+      "y": "0pt",
+      "width": "83.75pt",
+      "height": "540pt",
+      "src": "assets/02_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#BB0027",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "232.5pt",
+      "y": "97.5pt",
+      "width": "360pt",
+      "height": "32.5pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_2",
+      "x": "45pt",
+      "y": "0pt",
+      "width": "83.75pt",
+      "height": "540pt",
+      "src": "assets/04_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "232.5pt",
+      "y": "367.5pt",
+      "width": "576.25pt",
+      "height": "1.87504pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "225pt",
+      "y": "240pt",
+      "width": "542.51pt",
+      "height": "97.04pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "miniCTX: Neural Theorem"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": " Proving with (Long-)Contexts"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "232.5pt",
+      "y": "390pt",
+      "width": "389.1439pt",
+      "height": "29.44pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "Jiewen Hu, Thomas Zhu, Sean Welleck"
+    }
+  }
+]

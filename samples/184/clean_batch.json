@@ -1,0 +1,135 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "397.5pt",
+      "width": "211.25pt",
+      "height": "102.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "292.5pt",
+      "y": "405pt",
+      "width": "405pt",
+      "height": "101.25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "15pt",
+      "y": "75pt",
+      "width": "927.9315pt",
+      "height": "97.6058pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#002147",
+      "font.cs": "Arial",
+      "text": "DeepLTL: Learning to Efficiently Satisfy Complex"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#002147",
+      "font.cs": "Arial",
+      "text": " LTL Specifications for Multi-Task RL"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "22.5pt",
+      "y": "202.5pt",
+      "width": "571.6399pt",
+      "height": "44.16pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Mathias Jackermeier, Alessandro Abate"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "22.5pt",
+      "y": "262.5pt",
+      "width": "319.544pt",
+      "height": "44.16pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "ICLR 2025, Singapore"
+    }
+  }
+]

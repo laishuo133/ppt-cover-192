@@ -1,0 +1,806 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "15pt",
+      "width": "161.25pt",
+      "height": "66.25pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "570pt",
+      "y": "7.5pt",
+      "width": "85pt",
+      "height": "85pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "750pt",
+      "y": "22.5pt",
+      "width": "180.625pt",
+      "height": "55.625pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "577.5pt",
+      "y": "210pt",
+      "width": "176.7pt",
+      "height": "248.75pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "577.5pt",
+      "y": "210pt",
+      "width": "178.125pt",
+      "height": "248.75pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "765pt",
+      "y": "210pt",
+      "width": "177.4125pt",
+      "height": "248.75pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "765pt",
+      "y": "210pt",
+      "width": "178.75pt",
+      "height": "248.75pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "390pt",
+      "y": "210pt",
+      "width": "176.7pt",
+      "height": "248.75pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "390pt",
+      "y": "210pt",
+      "width": "178.125pt",
+      "height": "248.75pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_504",
+      "x": "15pt",
+      "y": "210pt",
+      "width": "176.7pt",
+      "height": "248.75pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "15pt",
+      "y": "210pt",
+      "width": "178.125pt",
+      "height": "248.75pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_505",
+      "x": "202.5pt",
+      "y": "210pt",
+      "width": "176.7pt",
+      "height": "248.75pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "202.5pt",
+      "y": "210pt",
+      "width": "178.125pt",
+      "height": "248.75pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "277.5pt",
+      "y": "22.5pt",
+      "width": "158.12496pt",
+      "height": "55.625pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "22.5pt",
+      "y": "112.5pt",
+      "width": "915pt",
+      "height": "74.4343pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "Decoupled Semantic Prototypes enable learning from diverse annotation "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "types for semi-weakly segmentation in expert-driven domains"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster Session WED-PM-299",
+      "x": "352.5pt",
+      "y": "180pt",
+      "width": "259.9607pt",
+      "height": "30.8893pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Poster Session "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "WED-PM-299"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Simon Reiß",
+      "x": "60pt",
+      "y": "472.5pt",
+      "width": "95.8393pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "Simon Reiß"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Karlsruhe Institute of",
+      "x": "52.5pt",
+      "y": "487.5pt",
+      "width": "115.7179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "Karlsruhe Institute of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Technology",
+      "x": "75pt",
+      "y": "502.5pt",
+      "width": "65.9883pt",
+      "height": "19.6941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "simon.reiss@kit.edu",
+      "x": "52.5pt",
+      "y": "517.5pt",
+      "width": "113.7228pt",
+      "height": "17.5372pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "simon.reiss@kit.edu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Constantin Seibold",
+      "x": "217.5pt",
+      "y": "472.5pt",
+      "width": "152.8393pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "Constantin Seibold"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Karlsruhe Institute of",
+      "x": "240pt",
+      "y": "487.5pt",
+      "width": "116.2179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.18",
+      "kern": "0",
+      "text": "Karlsruhe Institute of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Technology",
+      "x": "262.5pt",
+      "y": "502.5pt",
+      "width": "66.4883pt",
+      "height": "19.6941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "constantin.seibold@kit.edu",
+      "x": "217.5pt",
+      "y": "517.5pt",
+      "width": "148.7228pt",
+      "height": "17.5372pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.33",
+      "kern": "0",
+      "text": "constantin.seibold@kit.edu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Dr. Alexander Freytag",
+      "x": "397.5pt",
+      "y": "472.5pt",
+      "width": "171.02646pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.27",
+      "kern": "0",
+      "text": "Dr. Alexander Freytag"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Carl Zeiss AG",
+      "x": "442.5pt",
+      "y": "487.5pt",
+      "width": "79.7179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.11",
+      "kern": "0",
+      "text": "Carl Zeiss AG"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "alexander.freytag@zeiss.com",
+      "x": "397.5pt",
+      "y": "517.5pt",
+      "width": "163.2886pt",
+      "height": "19.1314pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.18",
+      "kern": "0",
+      "text": "alexander.freytag@zeiss.com"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Prof. Erik Rodner",
+      "x": "600pt",
+      "y": "472.5pt",
+      "width": "139.3393pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.05",
+      "kern": "0",
+      "text": "Prof. Erik Rodner"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "HTW Berlin",
+      "x": "637.5pt",
+      "y": "487.5pt",
+      "width": "67.9667pt",
+      "height": "19.6333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.34",
+      "kern": "0",
+      "text": "HTW Berlin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "erik.rodner@htw-berlin.de",
+      "x": "600pt",
+      "y": "517.5pt",
+      "width": "143.2228pt",
+      "height": "17.5372pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "erik.rodner@htw-berlin.de"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Prof. Rainer Stiefelhagen",
+      "x": "765pt",
+      "y": "472.5pt",
+      "width": "196.7686pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": "Prof. Rainer Stiefelhagen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Karlsruhe Institute of",
+      "x": "802.5pt",
+      "y": "487.5pt",
+      "width": "115.7179pt",
+      "height": "18.9321pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "Karlsruhe Institute of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Technology",
+      "x": "832.5pt",
+      "y": "502.5pt",
+      "width": "65.9883pt",
+      "height": "19.6941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "rainer.stiefelhagen@kit.edu",
+      "x": "787.5pt",
+      "y": "517.5pt",
+      "width": "150.7886pt",
+      "height": "19.1314pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.16",
+      "kern": "0",
+      "text": "rainer.stiefelhagen@kit.edu"
+    }
+  }
+]

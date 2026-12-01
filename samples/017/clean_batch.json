@@ -1,0 +1,178 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "870pt",
+      "y": "15pt",
+      "width": "79.37504pt",
+      "height": "78.75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "217.5pt",
+      "width": "900pt",
+      "height": "69.05386pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Calibri Light",
+      "size": "44pt",
+      "color": "#44546A",
+      "font.cs": "Calibri Light",
+      "kern": "0",
+      "text": "Core-sets for Fair and Diverse Data Summarization"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sepideh Mahabadi",
+      "x": "142.5pt",
+      "y": "315pt",
+      "width": "241.10646pt",
+      "height": "46.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.13",
+      "kern": "0",
+      "text": "Sepideh Mahabadi"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Microsoft Research",
+      "x": "165pt",
+      "y": "360pt",
+      "width": "196.94614pt",
+      "height": "36.48465pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#EE5D30",
+      "font.cs": "Calibri",
+      "spacing": "0.21",
+      "kern": "0",
+      "text": "Microsoft Research"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Stojan Trajanovski",
+      "x": "592.5pt",
+      "y": "315pt",
+      "width": "232.5875pt",
+      "height": "45.3375pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "Stojan Trajanovski"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Microsoft",
+      "x": "660pt",
+      "y": "360pt",
+      "width": "104.94614pt",
+      "height": "36.48465pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#EE5D30",
+      "font.cs": "Calibri",
+      "spacing": "0.3",
+      "kern": "0",
+      "text": "Microsoft"
+    }
+  }
+]

@@ -1,0 +1,232 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "7.5pt",
+      "y": "0pt",
+      "width": "221.25pt",
+      "height": "95.625pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "660pt",
+      "y": "450pt",
+      "width": "158.75pt",
+      "height": "75pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "217.5pt",
+      "y": "450pt",
+      "width": "310pt",
+      "height": "70pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "682.5pt",
+      "y": "270pt",
+      "width": "119.37504pt",
+      "height": "159.375pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "435pt",
+      "y": "270pt",
+      "width": "119.37504pt",
+      "height": "159.375pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "195pt",
+      "y": "270pt",
+      "width": "123.75pt",
+      "height": "159.375pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "150pt",
+      "y": "105pt",
+      "width": "660pt",
+      "height": "127.7941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Unsupervised Deep Unrolling "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Networks for Phase Unwrapping"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zhile Chen                Yuhui Quan*",
+      "x": "187.5pt",
+      "y": "225pt",
+      "width": "395.7062pt",
+      "height": "47.08126pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Zhile Chen                Yuhui Quan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hui Ji",
+      "x": "705pt",
+      "y": "225pt",
+      "width": "82.2308pt",
+      "height": "42.9231pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.17",
+      "kern": "0",
+      "text": "Hui Ji"
+    }
+  }
+]

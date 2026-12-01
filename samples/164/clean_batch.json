@@ -1,0 +1,170 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "120pt",
+      "y": "277.5pt",
+      "width": "154.375pt",
+      "height": "2.5pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "840pt",
+      "y": "0pt",
+      "width": "120pt",
+      "height": "33.125pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "900pt",
+      "y": "510pt",
+      "width": "56.25pt",
+      "height": "28.125pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "30pt",
+      "width": "825pt",
+      "height": "80.64pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#5B9BD5",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Progressive Fourier Neural Representation for"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#5B9BD5",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Sequential Video Compilation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "187.5pt",
+      "y": "517.5pt",
+      "width": "555.006pt",
+      "height": "22.08pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#3333B3",
+      "font.cs": "Arial",
+      "text": "Progressive Fourier Neural Representation for Sequential Video Compliation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "120pt",
+      "y": "262.5pt",
+      "width": "803.282pt",
+      "height": "30.36pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#0563C1",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Haeyong Kang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": ", Jaehong Yoon, DaHyun Kim, Sungju Hwang, and Chang D. Yoo"
+    }
+  }
+]

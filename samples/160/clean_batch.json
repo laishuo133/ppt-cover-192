@@ -1,0 +1,224 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "472.5pt",
+      "y": "30pt",
+      "width": "461.25pt",
+      "height": "477.5pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "52.5pt",
+      "y": "450pt",
+      "width": "328.125pt",
+      "height": "51.25pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "135pt",
+      "y": "450pt",
+      "width": "205.625pt",
+      "height": "51.25pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "67.5pt",
+      "y": "457.5pt",
+      "width": "101.87504pt",
+      "height": "45.625pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "307.5pt",
+      "y": "457.5pt",
+      "width": "99.37504pt",
+      "height": "46.87504pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "45pt",
+      "width": "418.6935pt",
+      "height": "267.177pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "48pt",
+      "color": "#596F8D",
+      "font.cs": "Calibri Light",
+      "text": "Learning from End"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "48pt",
+      "color": "#596F8D",
+      "font.cs": "Calibri Light",
+      "text": " User Data with"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "48pt",
+      "color": "#596F8D",
+      "font.cs": "Calibri Light",
+      "text": " Shuffled Differential"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "48pt",
+      "color": "#596F8D",
+      "font.cs": "Calibri Light",
+      "text": " Privacy over Kernel"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "48pt",
+      "color": "#596F8D",
+      "font.cs": "Calibri Light",
+      "text": " Densities"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "180pt",
+      "y": "360pt",
+      "width": "125.4376pt",
+      "height": "33.189pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "Tal Wagner"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "150pt",
+      "y": "397.5pt",
+      "width": "191.4548pt",
+      "height": "33.189pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Tel Aviv University"
+    }
+  }
+]

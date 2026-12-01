@@ -1,0 +1,227 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "585pt",
+      "y": "165pt",
+      "width": "320.625pt",
+      "height": "318.75pt",
+      "src": "assets/01_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "67.5pt",
+      "y": "367.5pt",
+      "width": "124.375pt",
+      "height": "123.75pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "202.5pt",
+      "y": "367.5pt",
+      "width": "124.375pt",
+      "height": "123.75pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "337.5pt",
+      "y": "367.5pt",
+      "width": "124.375pt",
+      "height": "123.75pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "682.5pt",
+      "y": "22.5pt",
+      "width": "260.625pt",
+      "height": "33.75pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "22.5pt",
+      "y": "22.5pt",
+      "width": "177.5pt",
+      "height": "50.625pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "112.5pt",
+      "width": "579.5pt",
+      "height": "173.0778pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "YouDream "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Generating Anatomically Controllable Consistent "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Text-to-3D Animals"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sandeep Mishra*    Oindrila Saha*     Alan C. Bovik",
+      "x": "67.5pt",
+      "y": "337.5pt",
+      "width": "383.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.21",
+      "kern": "0",
+      "text": "Sandeep Mishra*    Oindrila Saha*     Alan C. Bovik"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "*equal contribution",
+      "x": "30pt",
+      "y": "517.5pt",
+      "width": "151.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.06",
+      "kern": "0",
+      "text": "*equal contribution"
+    }
+  }
+]

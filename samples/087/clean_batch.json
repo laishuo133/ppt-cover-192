@@ -1,0 +1,225 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#000000"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "127.5pt",
+      "y": "195pt",
+      "width": "145pt",
+      "height": "151.5pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "315pt",
+      "y": "195pt",
+      "width": "147.5pt",
+      "height": "151.5pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "495pt",
+      "y": "195pt",
+      "width": "150pt",
+      "height": "151.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "682.5pt",
+      "y": "195pt",
+      "width": "146.5pt",
+      "height": "151.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "22.5pt",
+      "y": "405pt",
+      "width": "288pt",
+      "height": "116.5pt",
+      "src": "assets/05_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "607.5pt",
+      "y": "427.5pt",
+      "width": "334.25pt",
+      "height": "100.25pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "22.5pt",
+      "width": "885pt",
+      "height": "66.5597pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Baskerville",
+      "size": "44pt",
+      "color": "#FFFFFF",
+      "font.cs": "Baskerville",
+      "kern": "0",
+      "text": "Differentiable Top-k Classification Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Felix Petersen",
+      "x": "150pt",
+      "y": "352.5pt",
+      "width": "114.1065pt",
+      "height": "27.073pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "18pt",
+      "color": "#FFFFFF",
+      "font.cs": "Baskerville",
+      "spacing": "0.72",
+      "kern": "0",
+      "text": "Felix Petersen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hilde Kuehne",
+      "x": "337.5pt",
+      "y": "352.5pt",
+      "width": "109.004pt",
+      "height": "26.784pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "18pt",
+      "color": "#FFFFFF",
+      "font.cs": "Baskerville",
+      "spacing": "0.19",
+      "kern": "0",
+      "text": "Hilde Kuehne"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Christian Borgelt",
+      "x": "510pt",
+      "y": "352.5pt",
+      "width": "135.4596pt",
+      "height": "25.9543pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Baskerville",
+      "spacing": "0.71",
+      "kern": "0",
+      "text": "Christian Borgelt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Oliver Deussen",
+      "x": "705pt",
+      "y": "352.5pt",
+      "width": "119.0192pt",
+      "height": "26.8269pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Baskerville",
+      "size": "18pt",
+      "color": "#FFFFFF",
+      "font.cs": "Baskerville",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "Oliver Deussen"
+    }
+  }
+]

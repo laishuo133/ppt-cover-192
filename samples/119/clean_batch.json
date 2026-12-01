@@ -1,0 +1,226 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "67.5pt",
+      "y": "375pt",
+      "width": "245.625pt",
+      "height": "2.5pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "15pt",
+      "width": "56.25pt",
+      "height": "62.5pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "877.5pt",
+      "y": "15pt",
+      "width": "67.5pt",
+      "height": "61.87504pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "105pt",
+      "y": "15pt",
+      "width": "52.5pt",
+      "height": "51.87504pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "22.5pt",
+      "y": "465pt",
+      "width": "134.37504pt",
+      "height": "58.125pt",
+      "src": "assets/06_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "97.5pt",
+      "y": "142.5pt",
+      "width": "765pt",
+      "height": "190.679pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "54pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "LLM Meets Diffusion: A Hybrid"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "54pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": " Framework for Crystal Material"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "54pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": " Generation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "67.5pt",
+      "y": "352.5pt",
+      "width": "840.9225pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#CCCCCC",
+      "font.cs": "Arial",
+      "italic": "true",
+      "text": "Subhojyoti Khastagir, Kishalay Das, Pawan Goyal, Seung-Cheol Lee, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "247.5pt",
+      "y": "375pt",
+      "width": "482.012pt",
+      "height": "36.8736pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#CCCCCC",
+      "font.cs": "Arial",
+      "italic": "true",
+      "text": "Satadeep Bhattacharjee, Niloy Ganguly"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "105pt",
+      "y": "67.5pt",
+      "width": "61.48pt",
+      "height": "18.3264pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "12pt",
+      "color": "#EEEEEE",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "CNeRG"
+    }
+  }
+]

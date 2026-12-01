@@ -1,0 +1,173 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "547.5pt",
+      "y": "0pt",
+      "width": "409.37504pt",
+      "height": "538.125pt",
+      "src": "assets/02_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "60pt",
+      "y": "90pt",
+      "width": "141.87504pt",
+      "height": "41.25pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "217.5pt",
+      "width": "744.342pt",
+      "height": "106.78pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "44pt",
+      "color": "#FFFFFF",
+      "font.cs": "Georgia",
+      "text": "Channel Vision Transformers:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "44pt",
+      "color": "#FFFFFF",
+      "font.cs": "Georgia",
+      "text": " An Image Is Worth 1 x 16 x 16 Words"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "60pt",
+      "y": "352.5pt",
+      "width": "636.63315pt",
+      "height": "31.28pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFEF00",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Yujia Bao*, Srinivasan Sivanandan*, Theofanis Karaletsos"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "60pt",
+      "y": "427.5pt",
+      "width": "116.9307pt",
+      "height": "29.44pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "ICLR 2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "810pt",
+      "y": "510pt",
+      "width": "150pt",
+      "height": "22.08pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#FFEF00",
+      "font.cs": "Roboto",
+      "text": "*equal contribution"
+    }
+  }
+]

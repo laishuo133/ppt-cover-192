@@ -1,0 +1,221 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "382.5pt",
+      "y": "457.5pt",
+      "width": "194.37504pt",
+      "height": "1.87504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "7.5pt",
+      "width": "388.125pt",
+      "height": "75.625pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "832.5pt",
+      "y": "420pt",
+      "width": "121.25pt",
+      "height": "120pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "630pt",
+      "y": "0pt",
+      "width": "330pt",
+      "height": "124.37504pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "157.5pt",
+      "width": "720pt",
+      "height": "161.88pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Common Pets in 3D: Dynamic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": " New-View Synthesis of Real-Life"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": " Deformable Categories"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "180pt",
+      "y": "337.5pt",
+      "width": "617.5102pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Samarth Sinha, Roman Shapovalov, Jeremy Reizenstein, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "127.5pt",
+      "y": "375pt",
+      "width": "716.1279pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Ignacio Rocco, Natalia Neverova, Andrea Vedaldi, David Novotny"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "345pt",
+      "y": "405pt",
+      "width": "284.60535pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Poster Session: Tuesday-PM-3772"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "382.5pt",
+      "y": "435pt",
+      "width": "209.2344pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "18pt",
+      "color": "#0563C1",
+      "font.cs": "Avenir",
+      "text": "https://cop3d.github.io/"
+    }
+  }
+]

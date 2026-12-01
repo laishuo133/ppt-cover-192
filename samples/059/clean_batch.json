@@ -1,0 +1,437 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "15pt",
+      "y": "30pt",
+      "width": "190pt",
+      "height": "67.5pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "615pt",
+      "y": "22.5pt",
+      "width": "90.625pt",
+      "height": "90pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "750pt",
+      "y": "37.5pt",
+      "width": "165.625pt",
+      "height": "53.125pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "150pt",
+      "y": "285pt",
+      "width": "90pt",
+      "height": "105.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "667.5pt",
+      "y": "285pt",
+      "width": "90pt",
+      "height": "105.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "495pt",
+      "y": "285pt",
+      "width": "90pt",
+      "height": "105.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "322.5pt",
+      "y": "285pt",
+      "width": "90pt",
+      "height": "105.625pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "142.5pt",
+      "width": "780pt",
+      "height": "132.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Shape-Constraint Recurrent Flow "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "for 6D Object Pose Estimation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Xidian University, 2Magic Leap",
+      "x": "337.5pt",
+      "y": "450pt",
+      "width": "267.786pt",
+      "height": "31.806pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "Xidian University, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "Magic Leap"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yang Hai1",
+      "x": "150pt",
+      "y": "397.5pt",
+      "width": "92.1112pt",
+      "height": "32.72244pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-1.01",
+      "kern": "0",
+      "text": "Yang Hai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-1.01",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Rui Song1",
+      "x": "322.5pt",
+      "y": "397.5pt",
+      "width": "91.81425pt",
+      "height": "31.88575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Rui Song"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiaojiao Li1",
+      "x": "495pt",
+      "y": "397.5pt",
+      "width": "99.05pt",
+      "height": "32.55pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.8",
+      "kern": "0",
+      "text": "Jiaojiao Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.8",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yinlin Hu2",
+      "x": "675pt",
+      "y": "397.5pt",
+      "width": "91.616pt",
+      "height": "32.736pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.89",
+      "kern": "0",
+      "text": "Yinlin Hu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.89",
+      "kern": "0",
+      "text": "²"
+    }
+  }
+]

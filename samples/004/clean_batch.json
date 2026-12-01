@@ -1,0 +1,199 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "375pt",
+      "y": "292.5pt",
+      "width": "159.375pt",
+      "height": "182.5pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "562.5pt",
+      "y": "292.5pt",
+      "width": "163.75pt",
+      "height": "184.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "742.5pt",
+      "y": "292.5pt",
+      "width": "141.25pt",
+      "height": "186.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "217.5pt",
+      "y": "285pt",
+      "width": "140.625pt",
+      "height": "191.87504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "52.5pt",
+      "y": "292.5pt",
+      "width": "143.75pt",
+      "height": "195pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "60pt",
+      "width": "840pt",
+      "height": "139.5647pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Adam Can Converge Without Any "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DengXian Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "DengXian Light",
+      "kern": "0",
+      "text": "Modification On Update Rules"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yushun Zhang , Congliang Chen, Naichen Shi, Ruoyu Sun, Zhi-Quan Luo",
+      "x": "60pt",
+      "y": "210pt",
+      "width": "796.2221pt",
+      "height": "38.6713pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DengXian",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "DengXian",
+      "bold": "true",
+      "spacing": "-1.19",
+      "kern": "0",
+      "text": "Yushun Zhang¹, Congliang Chen¹, Naichen Shi², Ruoyu Sun¹, Zhi-Quan Luo¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1: The Chinese University of Hong Kong, Shenzhen, China; 2: University of Michigan, US",
+      "x": "75pt",
+      "y": "247.5pt",
+      "width": "756.1828pt",
+      "height": "28.6972pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DengXian",
+      "size": "18pt",
+      "color": "#0070C0",
+      "font.cs": "DengXian",
+      "spacing": "0.23",
+      "kern": "0",
+      "text": "1: The Chinese University of Hong Kong, Shenzhen, China; 2: University of Michigan, US"
+    }
+  }
+]

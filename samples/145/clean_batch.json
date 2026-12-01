@@ -1,0 +1,124 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "60pt",
+      "width": "213.75pt",
+      "height": "41.25pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "772.5pt",
+      "y": "60pt",
+      "width": "146.25pt",
+      "height": "48.12496pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "825pt",
+      "y": "435pt",
+      "width": "100pt",
+      "height": "100pt",
+      "src": "assets/03_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "157.5pt",
+      "width": "885.3683pt",
+      "height": "124.4691pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "36pt",
+      "color": "#53585F",
+      "font.cs": "Georgia",
+      "text": "Improving Group Robustness on Spurious Correlation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Georgia",
+      "size": "36pt",
+      "color": "#53585F",
+      "font.cs": "Georgia",
+      "text": " Requires Preciser Group Inference"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "52.5pt",
+      "y": "337.5pt",
+      "width": "172.014pt",
+      "height": "22.77pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Georgia",
+      "size": "16pt",
+      "color": "#53585F",
+      "font.cs": "Georgia",
+      "text": "Yujin Han, Difan Zou"
+    }
+  }
+]

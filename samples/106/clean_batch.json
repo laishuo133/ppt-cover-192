@@ -1,0 +1,564 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#F2F2F2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "300pt",
+      "y": "0pt",
+      "width": "360pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#4472C4",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "105pt",
+      "width": "960pt",
+      "height": "353.125pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_2",
+      "x": "0pt",
+      "y": "105pt",
+      "width": "960pt",
+      "height": "337.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "165pt",
+      "y": "352.5pt",
+      "width": "74.375pt",
+      "height": "74.37504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "735pt",
+      "y": "0pt",
+      "width": "158.12496pt",
+      "height": "101.87504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "270pt",
+      "y": "352.5pt",
+      "width": "75pt",
+      "height": "75pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "465pt",
+      "y": "352.5pt",
+      "width": "126.87504pt",
+      "height": "21.25pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "375pt",
+      "y": "352.5pt",
+      "width": "75pt",
+      "height": "75pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "480pt",
+      "y": "360pt",
+      "width": "168.75pt",
+      "height": "56.875pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "660pt",
+      "y": "360pt",
+      "width": "158.12496pt",
+      "height": "65.625pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "253.75pt",
+      "height": "101.87504pt",
+      "src": "assets/09_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "247.5pt",
+      "y": "157.5pt",
+      "width": "465pt",
+      "height": "44.1pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#42556C",
+      "font.cs": "Arial",
+      "text": "Referring Multi-Object Tracking"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "240pt",
+      "y": "210pt",
+      "width": "495.669pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "Dongming Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": ", Wencheng Han"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "²*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": ", Tiancai Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": ", Xingping Dong"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "⁴"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": ", Xiangyu Zhang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "³,⁵"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": ", Jianbing Shen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "²+"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "277.5pt",
+      "y": "232.5pt",
+      "width": "425.9501pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "Beijing Institute of Technology, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "SKL-IOTSC, University of Macau, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "MEGVII Technology,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "337.5pt",
+      "y": "255pt",
+      "width": "305.1673pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "Wuhan University, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "5"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "12pt",
+      "color": "#7F7F7F",
+      "font.cs": "Calibri Light",
+      "text": "Beijing Academy of Artificial Intelligence"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "412.5pt",
+      "y": "277.5pt",
+      "width": "145.3784pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Poster: WED-PM-218"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "345pt",
+      "y": "300pt",
+      "width": "279.542pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Project Page: https://referringmot.github.io/"
+    }
+  }
+]

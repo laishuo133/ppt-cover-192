@@ -1,0 +1,439 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "0pt",
+      "y": "127.5pt",
+      "width": "960pt",
+      "height": "116.5263pt",
+      "geometry": "rect",
+      "fill": "#63065F",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "22.5pt",
+      "y": "22.5pt",
+      "width": "173.125pt",
+      "height": "55.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "742.5pt",
+      "y": "15pt",
+      "width": "219.37504pt",
+      "height": "71.25pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "712.5pt",
+      "y": "270pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "412.5pt",
+      "y": "270pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "120pt",
+      "y": "270pt",
+      "width": "106.25pt",
+      "height": "142.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "262.5pt",
+      "y": "270pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "120pt",
+      "y": "442.5pt",
+      "width": "90pt",
+      "height": "2.5pt",
+      "geometry": "rect",
+      "fill": "#31022F",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "562.5pt",
+      "y": "270pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "15pt",
+      "y": "142.5pt",
+      "width": "930pt",
+      "height": "85.2829pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "UniAP: Unifying Inter- and Intra-Layer Automatic Parallelism "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "by Mixed Integer Quadratic Programming"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR 2025 Award Candidate",
+      "x": "330pt",
+      "y": "465pt",
+      "width": "283.4607pt",
+      "height": "30.8893pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.08",
+      "kern": "0",
+      "text": "CVPR 2025 Award Candidate"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hao Lin*",
+      "x": "127.5pt",
+      "y": "420pt",
+      "width": "101.8pt",
+      "height": "40.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.5",
+      "kern": "0",
+      "text": "Hao Lin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.5",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ke Wu*",
+      "x": "277.5pt",
+      "y": "412.5pt",
+      "width": "90.3pt",
+      "height": "40.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.69",
+      "kern": "0",
+      "text": "Ke Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.69",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jie Li*",
+      "x": "435pt",
+      "y": "420pt",
+      "width": "75.8pt",
+      "height": "40.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.34",
+      "kern": "0",
+      "text": "Jie Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.34",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jun Li",
+      "x": "585pt",
+      "y": "420pt",
+      "width": "75.2pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "text": "Jun Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Wu-Jun Li †",
+      "x": "705pt",
+      "y": "420pt",
+      "width": "134.9333pt",
+      "height": "39.2667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "Wu-Jun Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#31022F",
+      "font.cs": "Arial",
+      "spacing": "-0.21",
+      "kern": "0",
+      "text": "†"
+    }
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "45pt",
+      "y": "180pt",
+      "width": "383.125pt",
+      "height": "176.25pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "487.5pt",
+      "y": "165pt",
+      "width": "372.5pt",
+      "height": "132.39685pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Weakly Coupled "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Deep Q-Networks"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ibrahim El Shar1,2, Daniel Jiang1,3",
+      "x": "495pt",
+      "y": "307.5pt",
+      "width": "330.2pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": "Ibrahim El Shar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": ", "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": "Daniel Jiang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": "¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1University of Pittsburgh",
+      "x": "495pt",
+      "y": "345pt",
+      "width": "220.37504pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.47",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.47",
+      "kern": "0",
+      "text": "University of Pittsburgh"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2Hitachi America, Ltd.",
+      "x": "495pt",
+      "y": "367.5pt",
+      "width": "196.54pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.62",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.62",
+      "kern": "0",
+      "text": "Hitachi America, Ltd."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3Meta",
+      "x": "495pt",
+      "y": "390pt",
+      "width": "63.76756pt",
+      "height": "35.9814pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-1.27",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-1.27",
+      "kern": "0",
+      "text": "Meta"
+    }
+  }
+]

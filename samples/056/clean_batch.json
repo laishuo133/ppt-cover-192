@@ -1,0 +1,518 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "75pt",
+      "y": "142.5pt",
+      "width": "816.25pt",
+      "height": "36.25pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "75pt",
+      "y": "180pt",
+      "width": "816.25pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.66275"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "75pt",
+      "y": "142.5pt",
+      "width": "816.25pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.22353"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_504",
+      "x": "277.5pt",
+      "y": "180pt",
+      "width": "408.75pt",
+      "height": "36.25pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_505",
+      "x": "277.5pt",
+      "y": "217.5pt",
+      "width": "408.75pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.54118"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_506",
+      "x": "277.5pt",
+      "y": "180pt",
+      "width": "408.75pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.34118"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "15pt",
+      "width": "75.625pt",
+      "height": "75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "97.5pt",
+      "y": "15pt",
+      "width": "57.5pt",
+      "height": "74.37504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "675pt",
+      "y": "0pt",
+      "width": "285.625pt",
+      "height": "88.75pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "142.5pt",
+      "y": "292.5pt",
+      "width": "118.125pt",
+      "height": "123.125pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "322.5pt",
+      "y": "292.5pt",
+      "width": "120.625pt",
+      "height": "123.125pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "510pt",
+      "y": "292.5pt",
+      "width": "128.125pt",
+      "height": "128.125pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "697.5pt",
+      "y": "292.5pt",
+      "width": "120.625pt",
+      "height": "126.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster tag: TUE-AM-040",
+      "x": "390pt",
+      "y": "217.5pt",
+      "width": "176.5806pt",
+      "height": "27pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.07",
+      "kern": "0",
+      "text": "Poster tag: TUE-AM-040"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "142.5pt",
+      "width": "825pt",
+      "height": "83.5586pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "28pt",
+      "color": "#1F497D",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "kern": "0",
+      "text": "Implicit Neural Head Synthesis via Controllable "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "28pt",
+      "color": "#1F497D",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "kern": "0",
+      "text": "Local Deformation Field"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chuhan Chen1,2   Matthew  O’Toole1   Gaurav Bharaj2   Pablo Garrido2",
+      "x": "127.5pt",
+      "y": "255pt",
+      "width": "712.1pt",
+      "height": "34.1pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "Chuhan Chen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "   Matthew  O’Toole"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "   Gaurav Bharaj"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "   Pablo Garrido"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Carnegie Mellon University       2Flawless AI",
+      "x": "262.5pt",
+      "y": "427.5pt",
+      "width": "440.988pt",
+      "height": "29.5572pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "spacing": "-0.96",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "spacing": "-0.96",
+      "kern": "0",
+      "text": "Carnegie Mellon University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.96",
+      "kern": "0",
+      "text": "       "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "spacing": "-0.96",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "spacing": "-0.96",
+      "kern": "0",
+      "text": "Flawless AI"
+    }
+  }
+]

@@ -1,0 +1,324 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "780pt",
+      "y": "97.5pt",
+      "width": "109.37504pt",
+      "height": "109.37504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "82.5pt",
+      "y": "112.5pt",
+      "width": "829.37504pt",
+      "height": "361.25pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "15pt",
+      "y": "7.5pt",
+      "width": "165pt",
+      "height": "53.125pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "322.5pt",
+      "y": "337.5pt",
+      "width": "135pt",
+      "height": "134.37504pt",
+      "src": "assets/04_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "240pt",
+      "y": "292.5pt",
+      "width": "388.75pt",
+      "height": "1.25pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "21.87504pt",
+      "height": "21.25pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "82.5pt",
+      "y": "75pt",
+      "width": "625.21094pt",
+      "height": "120.78425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#44546A",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "HelixSurf: A Robust and Efficient Neural Implicit"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#44546A",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": " Surface Learning of Indoor Scenes with Iterative"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#44546A",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": " Intertwined Regularization"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "202.5pt",
+      "y": "202.5pt",
+      "width": "392.855pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": "Zhihao Liang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": ", Zhangjin Huang*, Changxing Ding and Kui Jia"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "277.5pt",
+      "y": "225pt",
+      "width": "246.7803pt",
+      "height": "20.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": "South China University of Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "870pt",
+      "y": "510pt",
+      "width": "65.5033pt",
+      "height": "24.87315pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "ID 970"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "150pt",
+      "y": "270pt",
+      "width": "498.45055pt",
+      "height": "27.6552pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": "Code Link: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#0563C1",
+      "font.cs": "Times New Roman",
+      "text": "https://github.com/Gorilla-Lab-SCUT/HelixSurf"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "210pt",
+      "y": "307.5pt",
+      "width": "370.2891pt",
+      "height": "27.6552pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#404040",
+      "font.cs": "Times New Roman",
+      "text": "Contact us: eezhihaoliang@mail.scut.edu.cn"
+    }
+  }
+]

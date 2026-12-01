@@ -1,0 +1,522 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "847.5pt",
+      "y": "15pt",
+      "width": "106.87504pt",
+      "height": "28.125pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "847.5pt",
+      "y": "45pt",
+      "width": "106.87504pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.61961"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "847.5pt",
+      "y": "15pt",
+      "width": "106.87504pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.92549"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "81.875pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_504",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "55.625pt",
+      "geometry": "rect",
+      "fill": "#404040",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_505",
+      "x": "0pt",
+      "y": "52.5pt",
+      "width": "960pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#3F3F3F",
+      "line": "none",
+      "opacity": "0.37647"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "0pt",
+      "width": "43.125pt",
+      "height": "43.125pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "607.5pt",
+      "y": "307.5pt",
+      "width": "126.25pt",
+      "height": "126.87504pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "607.5pt",
+      "y": "307.5pt",
+      "width": "121.87504pt",
+      "height": "121.87504pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "225pt",
+      "y": "315pt",
+      "width": "126.87504pt",
+      "height": "126.25pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "225pt",
+      "y": "315pt",
+      "width": "121.87504pt",
+      "height": "122.5pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "420pt",
+      "y": "307.5pt",
+      "width": "130.625pt",
+      "height": "126.87504pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "420pt",
+      "y": "307.5pt",
+      "width": "126.25pt",
+      "height": "121.87504pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "795pt",
+      "y": "0pt",
+      "width": "158.12496pt",
+      "height": "50.625pt",
+      "src": "assets/10_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR",
+      "x": "877.5pt",
+      "y": "15pt",
+      "width": "81.1347pt",
+      "height": "40.89386pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "-1.98",
+      "kern": "0",
+      "text": "CVPR"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "120pt",
+      "width": "780pt",
+      "height": "95.12126pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "kern": "0",
+      "text": "Actionlet-Dependent Contrastive Learning for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "kern": "0",
+      "text": "Unsupervised Skeleton-Based Action Recognition"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "STRUCT @ PKU",
+      "x": "52.5pt",
+      "y": "7.5pt",
+      "width": "113pt",
+      "height": "21.1364pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#00B0F0",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "0.290001",
+      "kern": "0",
+      "text": "STRUCT"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#FFFFFF",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "0.290001",
+      "kern": "0",
+      "text": " @ PKU"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Spatial and Temporal Restoration, Understanding and Compression",
+      "x": "52.5pt",
+      "y": "22.5pt",
+      "width": "385.3pt",
+      "height": "21.9818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#D9D9D9",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.07",
+      "kern": "0",
+      "text": "Spatial and Temporal Restoration, Understanding and Compression"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Lilang Lin",
+      "x": "247.5pt",
+      "y": "450pt",
+      "width": "86.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Lilang Lin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiahang Zhang",
+      "x": "435pt",
+      "y": "450pt",
+      "width": "114.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Jiahang Zhang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiaying Liu",
+      "x": "645pt",
+      "y": "450pt",
+      "width": "91.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Jiaying Liu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Wangxuan Institute of Computer Technology, Peking University",
+      "x": "255pt",
+      "y": "225pt",
+      "width": "473.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Wangxuan Institute of Computer Technology, Peking University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR 2023 Highlight",
+      "x": "412.5pt",
+      "y": "255pt",
+      "width": "167.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "italic": "true",
+      "text": "CVPR 2023 Highlight"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster ID: TUE-AM-226",
+      "x": "397.5pt",
+      "y": "285pt",
+      "width": "189.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Poster ID: TUE-AM-226"
+    }
+  }
+]

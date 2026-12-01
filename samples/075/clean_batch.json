@@ -1,0 +1,211 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "15pt",
+      "width": "152.5pt",
+      "height": "55pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "180pt",
+      "y": "15pt",
+      "width": "80pt",
+      "height": "42.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "765pt",
+      "y": "0pt",
+      "width": "196.87504pt",
+      "height": "73.75pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "637.5pt",
+      "y": "300pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "427.5pt",
+      "y": "300pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "217.5pt",
+      "y": "300pt",
+      "width": "113.75pt",
+      "height": "113.75pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "675pt",
+      "y": "7.5pt",
+      "width": "69.37504pt",
+      "height": "72.5pt",
+      "src": "assets/07_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "885pt",
+      "y": "472.5pt",
+      "width": "53.125pt",
+      "height": "42.5pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "112.5pt",
+      "y": "90pt",
+      "width": "735pt",
+      "height": "128.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "kern": "0",
+      "text": "Correlational Image Modeling for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "kern": "0",
+      "text": "Self-Supervised Visual Pre-Training"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Wei Li, Jiahao Xie, Chen Change Loy",
+      "x": "292.5pt",
+      "y": "225pt",
+      "width": "417.1594pt",
+      "height": "42.7219pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.18",
+      "kern": "0",
+      "text": "Wei Li, Jiahao Xie, Chen Change Loy"
+    }
+  }
+]

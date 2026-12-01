@@ -1,0 +1,274 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "15pt",
+      "width": "960pt",
+      "height": "58.125pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "840pt",
+      "y": "15pt",
+      "width": "51.87504pt",
+      "height": "50.625pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "0pt",
+      "y": "67.5pt",
+      "width": "960pt",
+      "height": "469.375pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "67.5pt",
+      "width": "960pt",
+      "height": "435pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "0pt",
+      "y": "435pt",
+      "width": "960pt",
+      "height": "74.37504pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "0pt",
+      "y": "397.5pt",
+      "width": "960pt",
+      "height": "35pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "0pt",
+      "y": "255pt",
+      "width": "960pt",
+      "height": "143.125pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "862.5pt",
+      "y": "502.5pt",
+      "width": "96.25pt",
+      "height": "35pt",
+      "src": "assets/08_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "112.5pt",
+      "y": "300pt",
+      "width": "735pt",
+      "height": "83.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": "Quantifying and Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": " Linear Symmetry-Based Disentanglement"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "45pt",
+      "y": "472.5pt",
+      "width": "138.46795pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "text": "* Equal Contribution"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "90pt",
+      "y": "412.5pt",
+      "width": "792.4084pt",
+      "height": "22.0248pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": "Loek Tonnaer, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "bold": "true",
+      "text": "Luis A. Pérez Rey, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Verdana",
+      "text": "Vlado Menkovski, Mike Holenderski, Jacobus W. Portegies"
+    }
+  }
+]

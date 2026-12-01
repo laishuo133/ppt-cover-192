@@ -1,0 +1,321 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "0pt",
+      "y": "15pt",
+      "width": "188.75pt",
+      "height": "59.37504pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "90pt",
+      "y": "442.5pt",
+      "width": "187.5pt",
+      "height": "60pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "705pt",
+      "y": "435pt",
+      "width": "135pt",
+      "height": "58.75pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "435pt",
+      "y": "202.5pt",
+      "width": "103.125pt",
+      "height": "102.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "667.5pt",
+      "y": "202.5pt",
+      "width": "102.5pt",
+      "height": "103.125pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "195pt",
+      "y": "202.5pt",
+      "width": "103.125pt",
+      "height": "103.125pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "75pt",
+      "y": "127.5pt",
+      "width": "810pt",
+      "height": "41.6944pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Verdana",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "kern": "0",
+      "text": "Behavioral Analysis of Vision-and-Language Navigation Agents"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Session id: TUE-AM-245",
+      "x": "352.5pt",
+      "y": "397.5pt",
+      "width": "277.4483pt",
+      "height": "33.67244pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.17",
+      "kern": "0",
+      "text": "Session id: TUE-AM-245"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zijiao Yang",
+      "x": "195pt",
+      "y": "307.5pt",
+      "width": "95.2686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Zijiao Yang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Oregon State University",
+      "x": "157.5pt",
+      "y": "330pt",
+      "width": "175.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.08",
+      "kern": "0",
+      "text": "Oregon State University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Arjun Majumdar",
+      "x": "420pt",
+      "y": "307.5pt",
+      "width": "139.3pt",
+      "height": "24.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.06",
+      "kern": "0",
+      "text": "Arjun Majumdar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Georgia Institute of Technology",
+      "x": "375pt",
+      "y": "330pt",
+      "width": "227.2pt",
+      "height": "21.7pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Georgia Institute of Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Stefan Lee",
+      "x": "682.5pt",
+      "y": "307.5pt",
+      "width": "92.8758pt",
+      "height": "25.0138pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "-0.13",
+      "kern": "0",
+      "text": "Stefan Lee"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Oregon State University",
+      "x": "637.5pt",
+      "y": "330pt",
+      "width": "175.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Verdana",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Verdana",
+      "spacing": "0.08",
+      "kern": "0",
+      "text": "Oregon State University"
+    }
+  }
+]

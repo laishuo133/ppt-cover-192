@@ -1,0 +1,211 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "539.89465pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "37.5pt",
+      "y": "37.5pt",
+      "width": "169.37504pt",
+      "height": "78.1098pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "7.5pt",
+      "y": "270pt",
+      "width": "940pt",
+      "height": "227.4556pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "15pt",
+      "y": "270pt",
+      "width": "936.87504pt",
+      "height": "225.58094pt",
+      "src": "assets/03_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "142.5pt",
+      "width": "911.5pt",
+      "height": "39.0971pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Provably Safe Neural Network Controllers via Differential Dynamic Logic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2024",
+      "x": "37.5pt",
+      "y": "195pt",
+      "width": "112.1928pt",
+      "height": "25.9072pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.26",
+      "kern": "0",
+      "text": "NeurIPS 2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Samuel Teuber, Stefan Mitsch, André Platzer | 2024",
+      "x": "37.5pt",
+      "y": "225pt",
+      "width": "389.5514pt",
+      "height": "25.5086pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "Samuel Teuber"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": ", Stefan Mitsch, André Platzer | 2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "KIT – The Research University in the Helmholtz Association",
+      "x": "15pt",
+      "y": "510pt",
+      "width": "268.82354pt",
+      "height": "16.4117pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.26",
+      "kern": "0",
+      "text": "KIT – The Research University in the Helmholtz Association"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "www.kit.edu",
+      "x": "832.5pt",
+      "y": "502.5pt",
+      "width": "126.3667pt",
+      "height": "32.0333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "www.kit.edu"
+    }
+  }
+]

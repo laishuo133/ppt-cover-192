@@ -1,0 +1,199 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#F2F2F2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "7.5pt",
+      "y": "450pt",
+      "width": "272.5pt",
+      "height": "85.625pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "795pt",
+      "y": "15pt",
+      "width": "164.37504pt",
+      "height": "54.37504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "885pt",
+      "y": "472.5pt",
+      "width": "53.125pt",
+      "height": "42.5pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "165pt",
+      "width": "840pt",
+      "height": "121.08pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#262626",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "LANIT: Language-Driven Image-to-Image"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "48pt",
+      "color": "#262626",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": " Translation for Unlabeled Data"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "405pt",
+      "y": "285pt",
+      "width": "158.12315pt",
+      "height": "44.16pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#262626",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "text": "CVPR 2023"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "285pt",
+      "y": "352.5pt",
+      "width": "423.3937pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Jihye Park*, Sunwoo Kim*, Soohyun Kim*,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "217.5pt",
+      "y": "382.5pt",
+      "width": "551.5414pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Seokju Cho, Jaejun Yoo, Youngjung Uh, Seungryong Kim"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "405pt",
+      "y": "405pt",
+      "width": "174.492pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Korea University"
+    }
+  }
+]

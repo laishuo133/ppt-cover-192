@@ -1,0 +1,526 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "885pt",
+      "y": "465pt",
+      "width": "41.25pt",
+      "height": "41.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "270pt",
+      "y": "510pt",
+      "width": "122.5pt",
+      "height": "2.5pt",
+      "geometry": "rect",
+      "fill": "#0076FF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "645pt",
+      "y": "262.5pt",
+      "width": "142.5pt",
+      "height": "145pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "487.5pt",
+      "y": "262.5pt",
+      "width": "143.125pt",
+      "height": "145pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "52.5pt",
+      "y": "82.5pt",
+      "width": "854.37504pt",
+      "height": "42.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "52.5pt",
+      "y": "82.5pt",
+      "width": "854.37504pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.60784"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_504",
+      "x": "52.5pt",
+      "y": "127.5pt",
+      "width": "854.37504pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.51765"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_505",
+      "x": "82.5pt",
+      "y": "135pt",
+      "width": "793.125pt",
+      "height": "43.125pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_506",
+      "x": "82.5pt",
+      "y": "127.5pt",
+      "width": "793.125pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.11765"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "165pt",
+      "y": "0pt",
+      "width": "62.5pt",
+      "height": "62.5pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "330pt",
+      "y": "255pt",
+      "width": "145pt",
+      "height": "145pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "30pt",
+      "y": "22.5pt",
+      "width": "125.625pt",
+      "height": "18.75pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "172.5pt",
+      "y": "255pt",
+      "width": "144.37504pt",
+      "height": "145pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "765pt",
+      "y": "7.5pt",
+      "width": "164.37504pt",
+      "height": "53.75pt",
+      "src": "assets/08_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Bitdefender, Romania         2Politehnica, Bucharest",
+      "x": "270pt",
+      "y": "465pt",
+      "width": "419.3634pt",
+      "height": "30.61504pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Bitdefender, Romania         "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Politehnica, Bucharest"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "bit-ml.github.io",
+      "x": "270pt",
+      "y": "487.5pt",
+      "width": "129.36pt",
+      "height": "26.3782pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "18pt",
+      "color": "#006EFF",
+      "font.cs": "Roboto",
+      "spacing": "0.72",
+      "kern": "0",
+      "text": "bit-ml.github.io"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "82.5pt",
+      "width": "885pt",
+      "height": "102.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Circumventing shortcuts in audio-visual deepfake "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "detection datasets with unsupervised learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ștefan Smeu1, Dragoș-Alexandru Boldișor1, Dan Oneață2, Elisabeta Oneață1,",
+      "x": "67.5pt",
+      "y": "187.5pt",
+      "width": "822.91354pt",
+      "height": "39.2108pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "Ștefan Smeu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": ", Dragoș-Alexandru Boldișor"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": ", Dan Oneață"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": ", Elisabeta Oneață"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": ","
+    }
+  }
+]

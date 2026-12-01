@@ -1,0 +1,347 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "345pt",
+      "y": "450pt",
+      "width": "90pt",
+      "height": "90pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "165pt",
+      "y": "345pt",
+      "width": "146.875pt",
+      "height": "2.5pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "187.5pt",
+      "y": "45pt",
+      "width": "162.5pt",
+      "height": "76.875pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "22.5pt",
+      "y": "37.5pt",
+      "width": "178.75pt",
+      "height": "101.25pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "457.5pt",
+      "y": "480pt",
+      "width": "63.75pt",
+      "height": "33.75pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "547.5pt",
+      "y": "487.5pt",
+      "width": "180pt",
+      "height": "28.125pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "802.5pt",
+      "y": "37.5pt",
+      "width": "127.5pt",
+      "height": "127.5pt",
+      "src": "assets/07_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "742.5pt",
+      "y": "465pt",
+      "width": "211.87504pt",
+      "height": "66.875pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "0pt",
+      "y": "225pt",
+      "width": "960pt",
+      "height": "57.48pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "MAP: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#3498DB",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "M"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "ulti-Human-Value "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#3498DB",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "A"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "lignment "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#3498DB",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "P"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "alette"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "165pt",
+      "y": "322.5pt",
+      "width": "657.0731pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "italic": "true",
+      "text": "Xinran Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "text": ", Qi Le, Ammar Ahmed, Enmao Diao, Yi Zhou, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "270pt",
+      "y": "352.5pt",
+      "width": "431.2223pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "italic": "true",
+      "text": "Nathalie Baracaldo, Jie Ding, Ali Anwar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "330pt",
+      "y": "420pt",
+      "width": "330.0456pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "ICLR 2025 Oral Presentation "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "772.5pt",
+      "y": "7.5pt",
+      "width": "187.5pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "text": "Interact with paper"
+    }
+  }
+]

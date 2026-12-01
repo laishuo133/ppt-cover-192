@@ -1,0 +1,1304 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "127.5pt",
+      "height": "111.25pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "420pt",
+      "y": "270pt",
+      "width": "116.25pt",
+      "height": "155pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "607.5pt",
+      "y": "270pt",
+      "width": "116.25pt",
+      "height": "155pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "232.5pt",
+      "y": "270pt",
+      "width": "116.25pt",
+      "height": "155pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "667.5pt",
+      "y": "0pt",
+      "width": "293.125pt",
+      "height": "111.25pt",
+      "src": "assets/05_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "840pt",
+      "y": "435pt",
+      "width": "103.125pt",
+      "height": "103.125pt",
+      "src": "assets/06_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "817.5pt",
+      "y": "457.5pt",
+      "width": "38.75pt",
+      "height": "37.5pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Qiaole Dong*,",
+      "x": "240pt",
+      "y": "427.5pt",
+      "width": "106.7686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.4",
+      "kern": "0",
+      "text": "Qiaole Dong*,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chenjie Cao*,",
+      "x": "435pt",
+      "y": "427.5pt",
+      "width": "104.7686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "Chenjie Cao*,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yanwei Fu",
+      "x": "630pt",
+      "y": "427.5pt",
+      "width": "79.32465pt",
+      "height": "24.86945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.88",
+      "kern": "0",
+      "text": "Yanwei Fu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "School of Data Science, Fudan University",
+      "x": "315pt",
+      "y": "465pt",
+      "width": "311.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "School of Data Science, Fudan University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "{qldong18,20110980001,yanweifu}@fudan.edu.cn",
+      "x": "285pt",
+      "y": "487.5pt",
+      "width": "377.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "{qldong18,20110980001,yanweifu}@fudan.edu.cn"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Paper Tag: TUE-AM-127",
+      "x": "375pt",
+      "y": "517.5pt",
+      "width": "196.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": "Paper Tag:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#7030A0",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": " TUE-AM-127"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Codes:",
+      "x": "780pt",
+      "y": "510pt",
+      "width": "60.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Codes:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "75pt",
+      "y": "105pt",
+      "width": "810pt",
+      "height": "174.08496pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#88D054",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "R"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#82D057",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7ECE5C",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7AC76D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "h"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#76C17D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#71B990",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "n"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#6DB39F",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "k"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#67AAB5",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#64A5C1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "n"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#5E9DD5",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "g"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#5599D3",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4F96D2",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "O"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#418FCF",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "p"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#3A8CCD",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#3388CB",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#2682C8",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "c"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#1C7DC6",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "a"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#157AC4",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "l"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#0B75C2",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#0572C0",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "F"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#1264BA",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "l"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#215CB6",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "o"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#394DAF",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "w"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4845AB",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#6138A5",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "f"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7231A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "r"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7130A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "o"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7130A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "m "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#88D054",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "G"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#82D057",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7ECD5D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "o"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7AC76D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "m"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#76C07D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#72BA8D",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#6EB59B",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "r"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#6AADAD",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#66A8BA",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "c"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#62A2CA",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#5F9DD4",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "M"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#5498D3",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "a"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4792D0",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#408ECE",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "c"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#378ACC",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "h"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#2B84C9",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#2280C7",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "n"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#187BC5",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "g"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#0D76C2",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#0873C1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "C"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#066CBE",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "o"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#1762B9",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "n"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#2B57B4",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "s"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#3D4CAE",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4F41A9",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "s"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#6238A5",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7231A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7231A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "n"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7130A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7DCC60",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "P"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#72BA8C",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#68ACB1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "r"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#609ED3",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "s"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4591CF",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "p"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#3288CB",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#1D7EC6",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "c"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#0B75C2",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "t"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#1463BA",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "i"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#4A45AA",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "v"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Cooper Black",
+      "size": "44pt",
+      "color": "#7131A1",
+      "font.cs": "Cooper Black",
+      "bold": "true",
+      "kern": "0",
+      "text": "e"
+    }
+  }
+]

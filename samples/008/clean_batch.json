@@ -1,0 +1,252 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#F3F3F3",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "22.5pt",
+      "y": "15pt",
+      "width": "200pt",
+      "height": "86.25pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "817.5pt",
+      "y": "30pt",
+      "width": "115pt",
+      "height": "41.25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "825pt",
+      "y": "307.5pt",
+      "width": "103.75pt",
+      "height": "122.5pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "435pt",
+      "y": "367.5pt",
+      "width": "123.125pt",
+      "height": "122.5pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "442.5pt",
+      "y": "367.5pt",
+      "width": "115pt",
+      "height": "115pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "277.5pt",
+      "y": "367.5pt",
+      "width": "122.5pt",
+      "height": "122.5pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "277.5pt",
+      "y": "367.5pt",
+      "width": "115pt",
+      "height": "115pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "825pt",
+      "y": "97.5pt",
+      "width": "114.37504pt",
+      "height": "30pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "825pt",
+      "y": "262.5pt",
+      "width": "112.5pt",
+      "height": "20pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "825pt",
+      "y": "157.5pt",
+      "width": "106.25pt",
+      "height": "76.875pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "847.5pt",
+      "y": "450pt",
+      "width": "58.75pt",
+      "height": "63.125pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "135pt",
+      "y": "172.5pt",
+      "width": "583.75pt",
+      "height": "126.6176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Soft-unification in "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "Deep Probabilistic Logic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jaron Maene & Luc De Raedt",
+      "x": "217.5pt",
+      "y": "307.5pt",
+      "width": "437.9714pt",
+      "height": "47.8286pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.62",
+      "kern": "0",
+      "text": "Jaron Maene & Luc De Raedt"
+    }
+  }
+]

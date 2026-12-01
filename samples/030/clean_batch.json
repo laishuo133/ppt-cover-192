@@ -1,0 +1,517 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "780pt",
+      "y": "0pt",
+      "width": "86.87504pt",
+      "height": "86.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "675pt",
+      "y": "0pt",
+      "width": "81.25pt",
+      "height": "81.25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "570pt",
+      "y": "0pt",
+      "width": "83.125pt",
+      "height": "83.125pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "45pt",
+      "y": "0pt",
+      "width": "176.87504pt",
+      "height": "75pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "97.5pt",
+      "y": "255pt",
+      "width": "95.625pt",
+      "height": "92.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "772.5pt",
+      "y": "247.5pt",
+      "width": "100pt",
+      "height": "96.25pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "615pt",
+      "y": "247.5pt",
+      "width": "99.37504pt",
+      "height": "96.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "442.5pt",
+      "y": "247.5pt",
+      "width": "95.625pt",
+      "height": "92.5pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "270pt",
+      "y": "247.5pt",
+      "width": "95.625pt",
+      "height": "92.5pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "© Copyright IIT Delhi and PGIMER Chandigarh. All rights reserved.",
+      "x": "45pt",
+      "y": "517.5pt",
+      "width": "281.5914pt",
+      "height": "14.3486pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#999999",
+      "font.cs": "Arial",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "© Copyright IIT Delhi and PGIMER Chandigarh. All rights reserved."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "127.5pt",
+      "width": "840pt",
+      "height": "83.363pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "FocusMAE: Gallbladder Cancer Detection from Ultrasound "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "Videos with Focused Masked Autoencoders"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Soumen Basu 1*     Mayuna Gupta 1*        Chetan Madan 1       Pankaj Gupta 2            Chetan Arora 1",
+      "x": "90pt",
+      "y": "352.5pt",
+      "width": "804.6187pt",
+      "height": "35.5618pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "Soumen Basu "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "     Mayuna Gupta "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "        Chetan Madan "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "       Pankaj Gupta "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "           Chetan Arora "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1 Indian Institute of Technology, Delhi",
+      "x": "330pt",
+      "y": "427.5pt",
+      "width": "311.1045pt",
+      "height": "34.1127pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "1 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Indian Institute of Technology, Delhi"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2 Postgraduate Institute of Medical Education & Research, Chandigarh",
+      "x": "195pt",
+      "y": "457.5pt",
+      "width": "574.0952pt",
+      "height": "34.0865pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.84",
+      "kern": "0",
+      "text": "2 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.84",
+      "kern": "0",
+      "text": "Postgraduate Institute of Medical Education & Research, Chandigarh"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "* Joint first-authors",
+      "x": "420pt",
+      "y": "487.5pt",
+      "width": "121.5667pt",
+      "height": "22.7333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#595959",
+      "font.cs": "Calibri",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": "* Joint first-authors"
+    }
+  }
+]

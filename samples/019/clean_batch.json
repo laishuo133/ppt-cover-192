@@ -1,0 +1,300 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "420pt",
+      "y": "277.5pt",
+      "width": "125pt",
+      "height": "36.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "225pt",
+      "y": "52.5pt",
+      "width": "510pt",
+      "height": "116.1257pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "36pt",
+      "color": "#4472C4",
+      "font.cs": "Candara",
+      "kern": "0",
+      "text": "Barely Random Algorithms and "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "36pt",
+      "color": "#4472C4",
+      "font.cs": "Candara",
+      "kern": "0",
+      "text": "Collective Metrical Task Systems"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Romain Cosson Laurent Massoulié",
+      "x": "330pt",
+      "y": "195pt",
+      "width": "306.75354pt",
+      "height": "28.89646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "0.27",
+      "kern": "0",
+      "text": "Romain Cosson Laurent Massoulié"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2024",
+      "x": "420pt",
+      "y": "240pt",
+      "width": "123.2467pt",
+      "height": "30.2862pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#4472C4",
+      "font.cs": "Candara",
+      "bold": "true",
+      "spacing": "-1.02",
+      "kern": "0",
+      "text": "NeurIPS 2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Keywords: decision-making, online algorithm,",
+      "x": "285pt",
+      "y": "337.5pt",
+      "width": "393.0647pt",
+      "height": "31.1824pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#00B050",
+      "font.cs": "Candara",
+      "bold": "true",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "Keywords: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "decision-making, online algorithm,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "randomness, collective algorithms",
+      "x": "337.5pt",
+      "y": "382.5pt",
+      "width": "298.0647pt",
+      "height": "31.1824pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-0.44",
+      "kern": "0",
+      "text": "randomness, collective algorithms"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "5 mins",
+      "x": "450pt",
+      "y": "435pt",
+      "width": "62.2853pt",
+      "height": "30.3949pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "italic": "true",
+      "spacing": "-1.03",
+      "kern": "0",
+      "text": "5 mins"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "09/11/2024",
+      "x": "75pt",
+      "y": "510pt",
+      "width": "57.3473pt",
+      "height": "17.8879pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "12pt",
+      "color": "#898989",
+      "font.cs": "Candara",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "09/11/2024"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Barely Random Algorithms and Collective MTS",
+      "x": "360pt",
+      "y": "510pt",
+      "width": "239.00575pt",
+      "height": "18.33425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "12pt",
+      "color": "#898989",
+      "font.cs": "Candara",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "Barely Random Algorithms and Collective MTS"
+    }
+  }
+]

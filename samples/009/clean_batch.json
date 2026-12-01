@@ -1,0 +1,319 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "slide_bg",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#243A5E",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "37.5pt",
+      "y": "37.5pt",
+      "width": "124.9704pt",
+      "height": "37.8947pt",
+      "src": "assets/01_logo_row.png",
+      "crop": "3.945,7.018,83.037,85.965"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "900pt",
+      "y": "0pt",
+      "width": "53.75pt",
+      "height": "42.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "52.5pt",
+      "y": "420pt",
+      "width": "180pt",
+      "height": "75pt",
+      "src": "assets/03_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "727.5pt",
+      "y": "420pt",
+      "width": "87.5pt",
+      "height": "85.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "855pt",
+      "y": "420pt",
+      "width": "75pt",
+      "height": "85.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "292.5pt",
+      "y": "420pt",
+      "width": "75.625pt",
+      "height": "75pt",
+      "src": "assets/06_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "52.5pt",
+      "y": "180pt",
+      "width": "752.5pt",
+      "height": "97.6037pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Segoe UI",
+      "size": "36pt",
+      "color": "#FFB900",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "kern": "0",
+      "text": "Scattering Vision Transformer:  Spectral Mixing "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Segoe UI",
+      "size": "36pt",
+      "color": "#FFB900",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "kern": "0",
+      "text": "Matters"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Badri Patro and Vijay Agneeswaran",
+      "x": "52.5pt",
+      "y": "300pt",
+      "width": "274.6356pt",
+      "height": "27.1547pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#00B0F0",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.83",
+      "kern": "0",
+      "text": "Badri Patro and Vijay Agneeswaran"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Microsoft",
+      "x": "52.5pt",
+      "y": "322.5pt",
+      "width": "78.3926pt",
+      "height": "26.47016pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#00B0F0",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.86",
+      "kern": "0",
+      "text": "Microsoft"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Project Page",
+      "x": "292.5pt",
+      "y": "495pt",
+      "width": "78.19244pt",
+      "height": "20.2697pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#00B0F0",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.65",
+      "kern": "0",
+      "text": "Project Page"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "SVT Model",
+      "x": "97.5pt",
+      "y": "495pt",
+      "width": "70.5809pt",
+      "height": "21.3643pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#00B0F0",
+      "font.cs": "Segoe UI",
+      "bold": "true",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "SVT Model"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Badri N. Patro",
+      "x": "727.5pt",
+      "y": "502.5pt",
+      "width": "91.6553pt",
+      "height": "22.9831pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#FFFFFF",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "Badri N. Patro"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Vijay Agneeswaran",
+      "x": "840pt",
+      "y": "502.5pt",
+      "width": "125.6529pt",
+      "height": "22.97646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#FFFFFF",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "Vijay Agneeswaran"
+    }
+  }
+]

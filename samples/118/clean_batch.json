@@ -1,0 +1,241 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#003462"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "45pt",
+      "y": "375pt",
+      "width": "89.37504pt",
+      "height": "80.625pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "562.5pt",
+      "y": "375pt",
+      "width": "88.75pt",
+      "height": "80.625pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "322.5pt",
+      "y": "375pt",
+      "width": "61.25pt",
+      "height": "80.625pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "825pt",
+      "y": "375pt",
+      "width": "76.875pt",
+      "height": "80.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "697.5pt",
+      "y": "375pt",
+      "width": "80pt",
+      "height": "80.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "442.5pt",
+      "y": "375pt",
+      "width": "72.5pt",
+      "height": "80.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_7",
+      "x": "187.5pt",
+      "y": "375pt",
+      "width": "75.625pt",
+      "height": "80.625pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "112.5pt",
+      "width": "862.554pt",
+      "height": "178.0439pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "Semi-supervised learning made"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": " simple with self-supervised"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": " clustering"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "52.5pt",
+      "y": "472.5pt",
+      "width": "869.3676pt",
+      "height": "23.598pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "Fini Enrico*, Astolfi Pietro*, Alahari Karteek, Alameda-Pineda Xavier, Mairal Julien, Nabi Moon, Ricci Elisa"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "52.5pt",
+      "y": "292.5pt",
+      "width": "353.2226pt",
+      "height": "37.95pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "28pt",
+      "color": "#00A2FF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "CVPR 2023 - TUE-AM-303"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "52.5pt",
+      "y": "495pt",
+      "width": "252.792pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "12pt",
+      "color": "#D5D5D5",
+      "font.cs": "Helvetica Neue",
+      "text": "University of Trento, INRIA, SAP AI research "
+    }
+  }
+]

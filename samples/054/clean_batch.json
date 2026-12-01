@@ -1,0 +1,510 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "802.5pt",
+      "y": "105pt",
+      "width": "130pt",
+      "height": "38.12496pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "705pt",
+      "y": "37.5pt",
+      "width": "226.87504pt",
+      "height": "49.37504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "52.5pt",
+      "y": "427.5pt",
+      "width": "205.625pt",
+      "height": "65pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "615pt",
+      "y": "225pt",
+      "width": "75.625pt",
+      "height": "92.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "615pt",
+      "y": "225pt",
+      "width": "79.37504pt",
+      "height": "96.25pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "262.5pt",
+      "y": "225pt",
+      "width": "91.87504pt",
+      "height": "91.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "255pt",
+      "y": "225pt",
+      "width": "95.625pt",
+      "height": "95pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "495pt",
+      "y": "225pt",
+      "width": "91.25pt",
+      "height": "91.25pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "495pt",
+      "y": "225pt",
+      "width": "95pt",
+      "height": "95pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "390pt",
+      "y": "225pt",
+      "width": "75pt",
+      "height": "90pt",
+      "src": "assets/11_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "382.5pt",
+      "y": "225pt",
+      "width": "78.75pt",
+      "height": "93.75pt",
+      "src": "assets/12_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "45pt",
+      "width": "646.5pt",
+      "height": "125.9244pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Montserrat",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "kern": "0",
+      "text": "Fake it till you make it: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Montserrat",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "kern": "0",
+      "text": "Learning transferable representations "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Montserrat",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "kern": "0",
+      "text": "from synthetic ImageNet clones"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR Poster ID:",
+      "x": "772.5pt",
+      "y": "442.5pt",
+      "width": "168.1686pt",
+      "height": "30.0659pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "1.01",
+      "kern": "0",
+      "text": "CVPR Poster ID:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "TUE-PM-372",
+      "x": "787.5pt",
+      "y": "465pt",
+      "width": "134.5pt",
+      "height": "31pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.88",
+      "kern": "0",
+      "text": "TUE-PM-372"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Mert Bulent",
+      "x": "247.5pt",
+      "y": "315pt",
+      "width": "120.89pt",
+      "height": "30.69pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.99",
+      "kern": "0",
+      "text": "Mert Bulent"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sariyildiz",
+      "x": "262.5pt",
+      "y": "345pt",
+      "width": "90.6828pt",
+      "height": "28.6972pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "18pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.77",
+      "kern": "0",
+      "text": "Sariyildiz"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yannis",
+      "x": "622.5pt",
+      "y": "315pt",
+      "width": "72.1333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.91",
+      "kern": "0",
+      "text": "Yannis"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kalantidis",
+      "x": "607.5pt",
+      "y": "337.5pt",
+      "width": "100.6333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.87",
+      "kern": "0",
+      "text": "Kalantidis"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Diane",
+      "x": "510pt",
+      "y": "315pt",
+      "width": "63.6333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "1.03",
+      "kern": "0",
+      "text": "Diane"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Larlus",
+      "x": "510pt",
+      "y": "337.5pt",
+      "width": "64.1333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.5",
+      "kern": "0",
+      "text": "Larlus"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Karteek",
+      "x": "382.5pt",
+      "y": "315pt",
+      "width": "81.6333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.91",
+      "kern": "0",
+      "text": "Karteek"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Alahari",
+      "x": "390pt",
+      "y": "337.5pt",
+      "width": "75.1333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "20pt",
+      "color": "#FFFFFF",
+      "font.cs": "Montserrat",
+      "spacing": "0.9",
+      "kern": "0",
+      "text": "Alahari"
+    }
+  }
+]

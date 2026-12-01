@@ -1,0 +1,383 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "30pt",
+      "width": "71.87504pt",
+      "height": "26.25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "180pt",
+      "width": "840pt",
+      "height": "32.364pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Comic Sans MS",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "On the Role of Attention Heads in Large Language Model Safety"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "300pt",
+      "y": "405pt",
+      "width": "373.0169pt",
+      "height": "24.1845pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Thonburi",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Thonburi",
+      "text": "24.03.2025 | Tongyi Lab | Zhenhong Zhou"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "202.5pt",
+      "y": "255pt",
+      "width": "610.339pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "Zhenhong Zhou"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Haiyang Yu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Xinghua Zhang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Rongwu Xu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Kun Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "⁴"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "292.5pt",
+      "y": "277.5pt",
+      "width": "421.31504pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "Yang Liu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "⁴"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Fei Huang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Junfeng Fang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": ", Yongbin Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "262.5pt",
+      "y": "292.5pt",
+      "width": "482.39795pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Comic Sans MS",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Comic Sans MS",
+      "bold": "true",
+      "text": "1 Tongyi Lab, 2 NUS, 3 Tsinghua University, 4 NTU"
+    }
+  }
+]

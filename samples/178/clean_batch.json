@@ -1,0 +1,202 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#F9F9F9"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "285pt",
+      "y": "472.5pt",
+      "width": "240.625pt",
+      "height": "38.75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "570pt",
+      "y": "472.5pt",
+      "width": "105.625pt",
+      "height": "42.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "105pt",
+      "y": "232.5pt",
+      "width": "750pt",
+      "height": "96.16614pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": "Reward Design for Justifiable Sequential"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Avenir",
+      "text": " Decision-Making"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "315pt",
+      "y": "352.5pt",
+      "width": "348.1539pt",
+      "height": "29.44pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": "Aleksa Sukovic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": "¹,²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": ", Goran Radanovic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "225pt",
+      "y": "390pt",
+      "width": "526.3547pt",
+      "height": "25.76pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "18pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": "Max Planck Institute for Software Systems, Saarland University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "352.5pt",
+      "y": "420pt",
+      "width": "267.544pt",
+      "height": "22.08pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "16pt",
+      "color": "#595959",
+      "font.cs": "Avenir",
+      "text": "{asukovic,gradanovic}@mpi-sws.org"
+    }
+  }
+]

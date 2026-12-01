@@ -1,0 +1,679 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "15pt",
+      "width": "75pt",
+      "height": "75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "825pt",
+      "y": "495pt",
+      "width": "115.625pt",
+      "height": "40.62496pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "0pt",
+      "y": "142.5pt",
+      "width": "960pt",
+      "height": "104.37504pt",
+      "geometry": "rect",
+      "fill": "#314865",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "277.5pt",
+      "y": "30pt",
+      "width": "116.87504pt",
+      "height": "65.625pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "750pt",
+      "y": "15pt",
+      "width": "181.25pt",
+      "height": "77.5pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "112.5pt",
+      "y": "22.5pt",
+      "width": "153.125pt",
+      "height": "66.25pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "7.5pt",
+      "y": "150pt",
+      "width": "945pt",
+      "height": "97.92pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Black",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial Black",
+      "text": "A Simple Image Segmentation Framework"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Black",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial Black",
+      "text": " via In-Context Examples"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "105pt",
+      "y": "292.5pt",
+      "width": "85.515pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Yang Liu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "105pt",
+      "y": "315pt",
+      "width": "170.4644pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "105pt",
+      "y": "337.5pt",
+      "width": "162.7812pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "yangliu9610@zju.edu.cn "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "712.5pt",
+      "y": "292.5pt",
+      "width": "106.0026pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Muzhi Zhu "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "712.5pt",
+      "y": "315pt",
+      "width": "170.4644pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "712.5pt",
+      "y": "337.5pt",
+      "width": "145.7446pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "zhumuzhi@zju.edu.cn "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_7",
+      "x": "510pt",
+      "y": "292.5pt",
+      "width": "101.5045pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Hengtao Li"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_8",
+      "x": "510pt",
+      "y": "315pt",
+      "width": "170.4644pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_9",
+      "x": "510pt",
+      "y": "337.5pt",
+      "width": "107.37205pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "liht@zju.edu.cn "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_10",
+      "x": "142.5pt",
+      "y": "382.5pt",
+      "width": "97.0008pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Hao Chen "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_11",
+      "x": "142.5pt",
+      "y": "405pt",
+      "width": "170.4644pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_12",
+      "x": "142.5pt",
+      "y": "420pt",
+      "width": "164.9988pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "haochen.cad@zju.edu.cn "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_13",
+      "x": "367.5pt",
+      "y": "382.5pt",
+      "width": "129.6816pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Xinlong Wang "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_14",
+      "x": "367.5pt",
+      "y": "405pt",
+      "width": "254.9601pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Beijing Academy of Artificial Intelligence "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_15",
+      "x": "367.5pt",
+      "y": "420pt",
+      "width": "158.556pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "wangxinlong@baai.ac.cn"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_16",
+      "x": "660pt",
+      "y": "382.5pt",
+      "width": "134.0052pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Chunhua Shen "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_17",
+      "x": "660pt",
+      "y": "405pt",
+      "width": "166.9308pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_18",
+      "x": "660pt",
+      "y": "420pt",
+      "width": "78.7504pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Ant Group "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_19",
+      "x": "660pt",
+      "y": "435pt",
+      "width": "169.74614pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "chunhuashen@zju.edu.cn "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_20",
+      "x": "307.5pt",
+      "y": "300pt",
+      "width": "129.50165pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "text": "Chenchen Jing"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_21",
+      "x": "307.5pt",
+      "y": "315pt",
+      "width": "170.4644pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Zhejiang University, China "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_22",
+      "x": "307.5pt",
+      "y": "337.5pt",
+      "width": "167.8716pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "jingchenchen@zju.edu.cn "
+    }
+  }
+]

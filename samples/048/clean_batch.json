@@ -1,0 +1,234 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "7.5pt",
+      "width": "298.75pt",
+      "height": "57.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "690pt",
+      "y": "0pt",
+      "width": "266.87504pt",
+      "height": "83.75pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "352.5pt",
+      "y": "322.5pt",
+      "width": "443.125pt",
+      "height": "152.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "195pt",
+      "y": "330pt",
+      "width": "157.5pt",
+      "height": "143.125pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "480pt",
+      "y": "337.5pt",
+      "width": "140.625pt",
+      "height": "141.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "337.5pt",
+      "y": "37.5pt",
+      "width": "261.87504pt",
+      "height": "27.5pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "52.5pt",
+      "y": "135pt",
+      "width": "855pt",
+      "height": "87.653pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "bold": "true",
+      "kern": "0",
+      "text": "MDQE: Mining Discriminative Query Embeddings to Segment "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "bold": "true",
+      "kern": "0",
+      "text": "Occluded Instances on Challenging Videos"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Minghan LI,   Shuai LI,   Wangmeng Xiang,   and  Lei Zhang*",
+      "x": "195pt",
+      "y": "247.5pt",
+      "width": "601.3681pt",
+      "height": "37.6737pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-1.01",
+      "kern": "0",
+      "text": "Minghan LI,   Shuai LI,   Wangmeng Xiang,   and  Lei Zhang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-1.01",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster ID: WED-AM-219",
+      "x": "337.5pt",
+      "y": "37.5pt",
+      "width": "272.2pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Poster ID: WED-AM-219"
+    }
+  }
+]

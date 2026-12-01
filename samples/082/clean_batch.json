@@ -1,0 +1,352 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "787.5pt",
+      "y": "7.5pt",
+      "width": "161.87504pt",
+      "height": "44.37504pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}_2",
+      "x": "787.5pt",
+      "y": "7.5pt",
+      "width": "161.87504pt",
+      "height": "44.37504pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "7.5pt",
+      "width": "65pt",
+      "height": "55.625pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "330pt",
+      "y": "277.5pt",
+      "width": "85pt",
+      "height": "85.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "330pt",
+      "y": "277.5pt",
+      "width": "86.87504pt",
+      "height": "86.87504pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "525pt",
+      "y": "277.5pt",
+      "width": "86.87504pt",
+      "height": "85.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "525pt",
+      "y": "277.5pt",
+      "width": "88.125pt",
+      "height": "86.87504pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "435pt",
+      "y": "405pt",
+      "width": "88.125pt",
+      "height": "17.5pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "142.5pt",
+      "y": "150pt",
+      "width": "675pt",
+      "height": "81.7714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos Display",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Aptos Display",
+      "kern": "0",
+      "text": "LaRender: Training-Free Occlusion Control in Image "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos Display",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Aptos Display",
+      "kern": "0",
+      "text": "Generation via Latent Rendering"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "ICCV 2025 (Oral & Award Candidate)",
+      "x": "337.5pt",
+      "y": "247.5pt",
+      "width": "298.02646pt",
+      "height": "25.4383pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "ICCV 2025 ("
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#E56F31",
+      "font.cs": "Aptos",
+      "bold": "true",
+      "italic": "true",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "Oral & Award Candidate"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": ")"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Speaker: Xiaohang Zhan",
+      "x": "390pt",
+      "y": "472.5pt",
+      "width": "193.2686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.52",
+      "kern": "0",
+      "text": "Speaker: Xiaohang Zhan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "(Tencent => Adobe)",
+      "x": "405pt",
+      "y": "495pt",
+      "width": "156.02646pt",
+      "height": "25.4383pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "(Tencent => Adobe)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Xiaohang Zhan",
+      "x": "315pt",
+      "y": "367.5pt",
+      "width": "122.02646pt",
+      "height": "25.4383pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.34",
+      "kern": "0",
+      "text": "Xiaohang Zhan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Dingming Liu",
+      "x": "525pt",
+      "y": "367.5pt",
+      "width": "107.02646pt",
+      "height": "25.4383pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "spacing": "0.290001",
+      "kern": "0",
+      "text": "Dingming Liu"
+    }
+  }
+]

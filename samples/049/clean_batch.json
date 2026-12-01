@@ -1,0 +1,483 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "495pt",
+      "y": "232.5pt",
+      "width": "88.125pt",
+      "height": "108.125pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "225pt",
+      "y": "232.5pt",
+      "width": "88.125pt",
+      "height": "108.125pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "15pt",
+      "y": "7.5pt",
+      "width": "66.87504pt",
+      "height": "74.37504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "360pt",
+      "y": "232.5pt",
+      "width": "88.125pt",
+      "height": "107.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "105pt",
+      "y": "22.5pt",
+      "width": "122.5pt",
+      "height": "44.37504pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "247.5pt",
+      "y": "22.5pt",
+      "width": "131.87504pt",
+      "height": "44.37504pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "750pt",
+      "y": "15pt",
+      "width": "180.625pt",
+      "height": "57.5pt",
+      "src": "assets/07_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "630pt",
+      "y": "225pt",
+      "width": "83.75pt",
+      "height": "115pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "180pt",
+      "y": "135pt",
+      "width": "600pt",
+      "height": "69.6944pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Tahoma",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Tahoma",
+      "kern": "0",
+      "text": "Privacy-Preserving Representations are not Enough -"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Tahoma",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Tahoma",
+      "kern": "0",
+      "text": "Recovering Scene Content from Camera Poses."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kunal Chelani1    Torsten Sattler3    Fredrik Kahl1     Zuzana Kukelova2",
+      "x": "217.5pt",
+      "y": "345pt",
+      "width": "538.04646pt",
+      "height": "26.90354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "Kunal Chelani"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "    Torsten Sattler"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "    Fredrik Kahl"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "¹     "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "Zuzana Kukelova"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.31",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Chalmers University of Technology",
+      "x": "375pt",
+      "y": "390pt",
+      "width": "217.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Chalmers University of Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2Visual Recognition Group, Department of Electrical Engineering, CTU in Prague",
+      "x": "240pt",
+      "y": "405pt",
+      "width": "482.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Visual Recognition Group, Department of Electrical Engineering, CTU in Prague"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3Czech Institute of Informatics, Robotics and Cybernetics, CTU in Prague",
+      "x": "262.5pt",
+      "y": "420pt",
+      "width": "442.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "Czech Institute of Informatics, Robotics and Cybernetics, CTU in Prague"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "WED-PM-074",
+      "x": "405pt",
+      "y": "465pt",
+      "width": "167.5667pt",
+      "height": "38.2333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.21",
+      "kern": "0",
+      "text": "WED-PM-074"
+    }
+  }
+]

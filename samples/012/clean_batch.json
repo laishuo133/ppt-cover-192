@@ -1,0 +1,149 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "390pt",
+      "width": "104.37504pt",
+      "height": "103.75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jing Yu Koh, Daniel Fried, Ruslan Salakhutdinov",
+      "x": "30pt",
+      "y": "270pt",
+      "width": "628.1228pt",
+      "height": "45.4372pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "28pt",
+      "color": "#595959",
+      "font.cs": "Roboto",
+      "spacing": "-0.36",
+      "kern": "0",
+      "text": "Jing Yu Koh, Daniel Fried, Ruslan Salakhutdinov"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2023",
+      "x": "30pt",
+      "y": "307.5pt",
+      "width": "196.0572pt",
+      "height": "43.8428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "28pt",
+      "color": "#B42B36",
+      "font.cs": "Roboto",
+      "bold": "true",
+      "spacing": "0.19",
+      "kern": "0",
+      "text": "NeurIPS 2023"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "142.5pt",
+      "width": "675pt",
+      "height": "125.7912pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Open Sans",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Open Sans",
+      "bold": "true",
+      "kern": "0",
+      "text": "Generating Images with "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Open Sans",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Open Sans",
+      "bold": "true",
+      "kern": "0",
+      "text": "Multimodal Language Models"
+    }
+  }
+]

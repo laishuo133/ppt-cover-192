@@ -1,0 +1,317 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "86.25pt",
+      "height": "86.25pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "360pt",
+      "y": "270pt",
+      "width": "118.75pt",
+      "height": "139.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "360pt",
+      "y": "270pt",
+      "width": "119.37504pt",
+      "height": "140pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "720pt",
+      "y": "0pt",
+      "width": "233.75pt",
+      "height": "66.25pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "495pt",
+      "y": "270pt",
+      "width": "132.5pt",
+      "height": "211.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "120pt",
+      "width": "900pt",
+      "height": "57.5843pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Calibri",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Fair-VPT: Fair Visual Prompt Tuning for Image Classification"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sungho Park *      Hyeran Byun *",
+      "x": "352.5pt",
+      "y": "187.5pt",
+      "width": "257.5656pt",
+      "height": "34.00315pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "Sungho Park"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "*      "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "Hyeran Byun"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Presented by Sungho Park",
+      "x": "382.5pt",
+      "y": "457.5pt",
+      "width": "196.98575pt",
+      "height": "23.91425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Malgun Gothic",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Malgun Gothic",
+      "bold": "true",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "Presented by Sungho Park"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Contact: yunisomi@naver.com",
+      "x": "375pt",
+      "y": "480pt",
+      "width": "222.48575pt",
+      "height": "23.91425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Malgun Gothic",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Malgun Gothic",
+      "bold": "true",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "Contact: yunisomi@naver.com"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Department of Computer Science and Engineering, Yonsei University",
+      "x": "195pt",
+      "y": "232.5pt",
+      "width": "577.1375pt",
+      "height": "31.3875pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "spacing": "-0.09",
+      "kern": "0",
+      "text": "Department of Computer Science and Engineering, Yonsei University"
+    }
+  }
+]

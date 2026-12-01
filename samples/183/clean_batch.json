@@ -1,0 +1,239 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "45pt",
+      "y": "22.5pt",
+      "width": "83.125pt",
+      "height": "83.125pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "757.5pt",
+      "y": "30pt",
+      "width": "177.5pt",
+      "height": "76.875pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "60pt",
+      "width": "720pt",
+      "height": "172.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "48pt",
+      "color": "#1C2833",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "SYMPHONY"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]",
+    "type": "paragraph",
+    "props": {
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[2]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "28pt",
+      "color": "#6C757D",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "Synergistic Multi-agent Planning with Heterogeneous"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]",
+    "type": "paragraph",
+    "props": {
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[3]",
+    "type": "run",
+    "props": {
+      "font": "Avenir",
+      "size": "28pt",
+      "color": "#6C757D",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": " Language Model Assembly"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "322.5pt",
+      "y": "262.5pt",
+      "width": "329.03244pt",
+      "height": "31.05pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#333333",
+      "font.cs": "Avenir",
+      "text": "Wei Zhu, Zhiwen Tang*, Kun Yue"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "202.5pt",
+      "y": "330pt",
+      "width": "573.24614pt",
+      "height": "26.91pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#6C757D",
+      "font.cs": "Avenir",
+      "text": "School of Information Science and Engineering, Yunnan University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "225pt",
+      "y": "367.5pt",
+      "width": "527.3821pt",
+      "height": "26.91pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#6C757D",
+      "font.cs": "Avenir",
+      "text": "Yunnan Key Laboratory of Intelligent System and Computing"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "240pt",
+      "y": "397.5pt",
+      "width": "492.39906pt",
+      "height": "26.91pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "20pt",
+      "color": "#6C757D",
+      "font.cs": "Avenir",
+      "text": "zhuwei@stu.ynu.edu.cn, {zhiwen.tang, kyue}@ynu.edu.cn"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "397.5pt",
+      "y": "457.5pt",
+      "width": "174.8399pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Avenir",
+      "size": "24pt",
+      "color": "#68448B",
+      "font.cs": "Avenir",
+      "bold": "true",
+      "text": "NeurIPS 2025"
+    }
+  }
+]

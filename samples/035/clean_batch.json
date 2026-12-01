@@ -1,0 +1,422 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "532.5pt",
+      "y": "300pt",
+      "width": "89.37504pt",
+      "height": "112.5pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "532.5pt",
+      "y": "300pt",
+      "width": "90.625pt",
+      "height": "114.37504pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "337.5pt",
+      "y": "300pt",
+      "width": "87.5pt",
+      "height": "111.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "337.5pt",
+      "y": "300pt",
+      "width": "89.37504pt",
+      "height": "113.12496pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "185.625pt",
+      "height": "61.25pt",
+      "src": "assets/05_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "847.5pt",
+      "y": "15pt",
+      "width": "102.5pt",
+      "height": "52.5pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "757.5pt",
+      "y": "45pt",
+      "width": "76.875pt",
+      "height": "22.5pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "750pt",
+      "y": "15pt",
+      "width": "89.37504pt",
+      "height": "14.37504pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "135pt",
+      "width": "840pt",
+      "height": "108.13575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "bold": "true",
+      "kern": "0",
+      "text": "Classifier-guided CLIP Distillation for Unsupervised "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "bold": "true",
+      "kern": "0",
+      "text": "Multi-label Classification"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "† indicates a corresponding author.",
+      "x": "757.5pt",
+      "y": "480pt",
+      "width": "189.727pt",
+      "height": "20.367pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": " indicates a corresponding author."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1Samsung Electronics,",
+      "x": "405pt",
+      "y": "457.5pt",
+      "width": "143.42pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "Samsung Electronics,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2Korea Advanced Institute of Science & Technology",
+      "x": "322.5pt",
+      "y": "472.5pt",
+      "width": "323.2028pt",
+      "height": "23.1172pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Korea Advanced Institute of Science & Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Dongseob Kim*1",
+      "x": "315pt",
+      "y": "412.5pt",
+      "width": "133.9824pt",
+      "height": "29.5412pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Dongseob Kim"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "*¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hyunjung Shim†2",
+      "x": "510pt",
+      "y": "412.5pt",
+      "width": "140.96575pt",
+      "height": "29.49425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.34",
+      "kern": "0",
+      "text": "Hyunjung Shim"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SamsungOne",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "SamsungOne",
+      "spacing": "-0.34",
+      "kern": "0",
+      "text": "†²"
+    }
+  }
+]

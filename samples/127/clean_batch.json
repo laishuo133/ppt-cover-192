@@ -1,0 +1,307 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#C9B991"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "787.5pt",
+      "y": "0pt",
+      "width": "172.5pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "0pt",
+      "y": "480pt",
+      "width": "92.5pt",
+      "height": "50pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "165pt",
+      "y": "480pt",
+      "width": "36.25pt",
+      "height": "52.5pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "285pt",
+      "y": "480pt",
+      "width": "44.37504pt",
+      "height": "52.5pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "217.5pt",
+      "y": "480pt",
+      "width": "53.125pt",
+      "height": "53.125pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "97.5pt",
+      "y": "480pt",
+      "width": "43.125pt",
+      "height": "52.5pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "225pt",
+      "y": "292.5pt",
+      "width": "93.125pt",
+      "height": "2.5pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "622.5pt",
+      "y": "472.5pt",
+      "width": "160pt",
+      "height": "67.5pt",
+      "src": "assets/08_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "52.5pt",
+      "width": "825pt",
+      "height": "176.25pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "italic": "true",
+      "text": "PRIMT: Preference-based Reinforcement Learning with"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "italic": "true",
+      "text": " Multimodal Feedback and Trajectory Synthesis from"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Narrow",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "italic": "true",
+      "text": " Foundation Models"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "825pt",
+      "y": "510pt",
+      "width": "59.82276pt",
+      "height": "13.731pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "text": "12/3/2025"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "45pt",
+      "y": "262.5pt",
+      "width": "787.5pt",
+      "height": "38.571pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "center",
+      "font": "Arial Narrow",
+      "size": "20pt",
+      "color": "#262626",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": "Ruiqi Wang, Dezhong Zhao, Ziqin Yuan, Tianyu Shao, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "45pt",
+      "y": "307.5pt",
+      "width": "787.5pt",
+      "height": "38.571pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "center",
+      "font": "Arial Narrow",
+      "size": "20pt",
+      "color": "#262626",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": "Guohua Chen, Dominic Kao, Sungeun Hong, Byung-Cheol Min"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "285pt",
+      "y": "352.5pt",
+      "width": "316.8389pt",
+      "height": "27.669pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial Narrow",
+      "size": "20pt",
+      "color": "#262626",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": "Purdue University, Indiana University Bloomington,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "330pt",
+      "y": "390pt",
+      "width": "237.1072pt",
+      "height": "27.669pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial Narrow",
+      "size": "20pt",
+      "color": "#262626",
+      "font.cs": "Arial Narrow",
+      "bold": "true",
+      "text": "UIUC, BUCT, Sungkyunkwan University"
+    }
+  }
+]

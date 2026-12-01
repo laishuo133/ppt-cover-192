@@ -1,0 +1,515 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#F8F8F8",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "195pt",
+      "y": "360pt",
+      "width": "122.5pt",
+      "height": "59.37504pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "195pt",
+      "y": "240pt",
+      "width": "115.625pt",
+      "height": "115.625pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "630pt",
+      "y": "360pt",
+      "width": "123.75pt",
+      "height": "59.37504pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "637.5pt",
+      "y": "240pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "337.5pt",
+      "y": "360pt",
+      "width": "123.75pt",
+      "height": "59.37504pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "345pt",
+      "y": "240pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "480pt",
+      "y": "360pt",
+      "width": "123.75pt",
+      "height": "59.37504pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "487.5pt",
+      "y": "240pt",
+      "width": "116.25pt",
+      "height": "116.25pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "22.5pt",
+      "y": "30pt",
+      "width": "109.37504pt",
+      "height": "56.87504pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "135pt",
+      "y": "22.5pt",
+      "width": "115pt",
+      "height": "88.125pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "750pt",
+      "y": "15pt",
+      "width": "186.25pt",
+      "height": "58.75pt",
+      "src": "assets/12_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "172.5pt",
+      "y": "90pt",
+      "width": "615pt",
+      "height": "151.0176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "kern": "0",
+      "text": "Learning 3D Scene Priors "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "kern": "0",
+      "text": "with 2D Supervision"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yinyu Nie1, Angela Dai1, Xiaoguang Han2, Matthias Nießner1",
+      "x": "142.5pt",
+      "y": "367.5pt",
+      "width": "688.2781pt",
+      "height": "44.4656pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Yinyu Nie"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": ", Angela Dai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": ", Xiaoguang Han"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": ", Matthias Nießner"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1 Technical University of Munich",
+      "x": "352.5pt",
+      "y": "457.5pt",
+      "width": "268.31614pt",
+      "height": "33.3pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "1 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "Technical University of Munich"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2 The Chinese University of Hong Kong (Shenzhen)",
+      "x": "277.5pt",
+      "y": "487.5pt",
+      "width": "413.6pt",
+      "height": "31.2818pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "2 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "The Chinese University of Hong Kong (Shenzhen)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "https://yinyunie.github.io/sceneprior-page/",
+      "x": "270pt",
+      "y": "412.5pt",
+      "width": "438.6125pt",
+      "height": "38.3625pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.28",
+      "kern": "0",
+      "text": "https://yinyunie.github.io/sceneprior-page/"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster Session: TUE-AM-075",
+      "x": "472.5pt",
+      "y": "37.5pt",
+      "width": "254.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Poster Session: TUE-AM-075"
+    }
+  }
+]

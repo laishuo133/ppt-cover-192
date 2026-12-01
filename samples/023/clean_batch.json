@@ -1,0 +1,421 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "45pt",
+      "y": "495pt",
+      "width": "110.625pt",
+      "height": "27.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "750pt",
+      "y": "487.5pt",
+      "width": "135.625pt",
+      "height": "45pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "892.5pt",
+      "y": "487.5pt",
+      "width": "46.87504pt",
+      "height": "47.5pt",
+      "src": "assets/03_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "337.5pt",
+      "y": "247.5pt",
+      "width": "79.37504pt",
+      "height": "79.375pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "112.5pt",
+      "y": "247.5pt",
+      "width": "79.37504pt",
+      "height": "79.375pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "562.5pt",
+      "y": "247.5pt",
+      "width": "79.37504pt",
+      "height": "79.375pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "795pt",
+      "y": "247.5pt",
+      "width": "78.75pt",
+      "height": "79.375pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "135pt",
+      "y": "367.5pt",
+      "width": "79.37504pt",
+      "height": "78.75pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "750pt",
+      "y": "367.5pt",
+      "width": "78.75pt",
+      "height": "78.75pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_7",
+      "x": "442.5pt",
+      "y": "367.5pt",
+      "width": "80pt",
+      "height": "78.75pt",
+      "src": "assets/10_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "90pt",
+      "width": "913.5pt",
+      "height": "115.2976pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "A Unified Model for Compressed Sensing "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "MRI Across Undersampling Patterns"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Armeet Jatyani*",
+      "x": "67.5pt",
+      "y": "217.5pt",
+      "width": "181.7286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.45",
+      "kern": "0",
+      "text": "Armeet Jatyani*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiayun Wang*",
+      "x": "300pt",
+      "y": "217.5pt",
+      "width": "159.2286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.580001",
+      "kern": "0",
+      "text": "Jiayun Wang*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Aditi Chandrashekar",
+      "x": "495pt",
+      "y": "217.5pt",
+      "width": "230.7286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.43",
+      "kern": "0",
+      "text": "Aditi Chandrashekar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zihui Wu",
+      "x": "780pt",
+      "y": "217.5pt",
+      "width": "105.7pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Zihui Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Miguel Liu-Schiaffini",
+      "x": "67.5pt",
+      "y": "337.5pt",
+      "width": "224.7286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.41",
+      "kern": "0",
+      "text": "Miguel Liu-Schiaffini"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Bahareh Tolooshams",
+      "x": "367.5pt",
+      "y": "337.5pt",
+      "width": "239.7pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.23",
+      "kern": "0",
+      "text": "Bahareh Tolooshams"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Anima Anandkumar",
+      "x": "675pt",
+      "y": "337.5pt",
+      "width": "224.2pt",
+      "height": "37.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.07",
+      "kern": "0",
+      "text": "Anima Anandkumar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "* equal contribution",
+      "x": "75pt",
+      "y": "457.5pt",
+      "width": "144.2686pt",
+      "height": "24.7114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#5E5E5E",
+      "font.cs": "Arial",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "* equal contribution"
+    }
+  }
+]

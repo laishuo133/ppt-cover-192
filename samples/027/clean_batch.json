@@ -1,0 +1,1036 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "787.5pt",
+      "y": "262.5pt",
+      "width": "102.5pt",
+      "height": "28.75pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "787.5pt",
+      "y": "172.5pt",
+      "width": "103.75pt",
+      "height": "103.75pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "795pt",
+      "y": "172.5pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "795pt",
+      "y": "172.5pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "75pt",
+      "y": "270pt",
+      "width": "94.37504pt",
+      "height": "26.87504pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "75pt",
+      "y": "172.5pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "75pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_6",
+      "x": "502.5pt",
+      "y": "270pt",
+      "width": "94.37504pt",
+      "height": "26.25pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_7",
+      "x": "502.5pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/09_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "502.5pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/10_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_8",
+      "x": "645pt",
+      "y": "270pt",
+      "width": "94.37504pt",
+      "height": "26.87504pt",
+      "src": "assets/11_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_9",
+      "x": "645pt",
+      "y": "172.5pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/12_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "645pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/13_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_10",
+      "x": "360pt",
+      "y": "270pt",
+      "width": "94.37504pt",
+      "height": "26.25pt",
+      "src": "assets/14_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_11",
+      "x": "360pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/15_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "360pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/16_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_12",
+      "x": "217.5pt",
+      "y": "270pt",
+      "width": "95.625pt",
+      "height": "26.87504pt",
+      "src": "assets/17_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_13",
+      "x": "217.5pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/18_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "217.5pt",
+      "y": "172.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/19_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "832.5pt",
+      "y": "7.5pt",
+      "width": "121.25pt",
+      "height": "41.87504pt",
+      "src": "assets/20_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "0pt",
+      "y": "480pt",
+      "width": "109.37504pt",
+      "height": "52.5pt",
+      "src": "assets/21_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "810pt",
+      "y": "480pt",
+      "width": "151.25pt",
+      "height": "58.75pt",
+      "src": "assets/22_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "360pt",
+      "y": "457.5pt",
+      "width": "238.125pt",
+      "height": "78.125pt",
+      "src": "assets/23_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "37.5pt",
+      "width": "840pt",
+      "height": "110.4385pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "bold": "true",
+      "kern": "0",
+      "text": "Sketch Down the FLOPs"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "kern": "0",
+      "text": ": "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "kern": "0",
+      "text": "Towards Efficient Networks for Human Sketch"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ayan Kumar",
+      "x": "652.5pt",
+      "y": "285pt",
+      "width": "87.71724pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "Ayan Kumar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Bhunia 1",
+      "x": "667.5pt",
+      "y": "300pt",
+      "width": "60.6384pt",
+      "height": "25.75386pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "Bhunia"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Subhajit",
+      "x": "240pt",
+      "y": "285pt",
+      "width": "61.1625pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.13",
+      "kern": "0",
+      "text": "Subhajit"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Maity 2*",
+      "x": "240pt",
+      "y": "300pt",
+      "width": "58.0806pt",
+      "height": "27pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Maity"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "²*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yi-Zhe",
+      "x": "817.5pt",
+      "y": "285pt",
+      "width": "48.2577pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.03",
+      "kern": "0",
+      "text": "Yi-Zhe"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Song 1",
+      "x": "817.5pt",
+      "y": "300pt",
+      "width": "48.0806pt",
+      "height": "27pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "Song"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1. SketchX, CVSSP, University of Surrey, United Kingdom",
+      "x": "240pt",
+      "y": "345pt",
+      "width": "489.7562pt",
+      "height": "33.13126pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.12",
+      "kern": "0",
+      "text": "1. "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.12",
+      "kern": "0",
+      "text": "SketchX, CVSSP, University of Surrey, United Kingdom"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2. Department of Computer Science, University of Central Florida, United States",
+      "x": "135pt",
+      "y": "375pt",
+      "width": "697.1355pt",
+      "height": "34.2pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.25",
+      "kern": "0",
+      "text": "2. "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.25",
+      "kern": "0",
+      "text": "Department of Computer Science, University of Central Florida, United States"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Aneeshan",
+      "x": "90pt",
+      "y": "285pt",
+      "width": "71.7577pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.04",
+      "kern": "0",
+      "text": "Aneeshan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sain 1",
+      "x": "105pt",
+      "y": "300pt",
+      "width": "43.1384pt",
+      "height": "25.75386pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.15",
+      "kern": "0",
+      "text": "Sain"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.15",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "0.15",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Pinaki Nath",
+      "x": "367.5pt",
+      "y": "285pt",
+      "width": "80.7577pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.01",
+      "kern": "0",
+      "text": "Pinaki Nath"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chowdhury 1",
+      "x": "367.5pt",
+      "y": "300pt",
+      "width": "91.26126pt",
+      "height": "26.1pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.17",
+      "kern": "0",
+      "text": "Chowdhury"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.17",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.17",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Subhadeep",
+      "x": "517.5pt",
+      "y": "285pt",
+      "width": "80.942pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.15",
+      "kern": "0",
+      "text": "Subhadeep"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Koley 1",
+      "x": "532.5pt",
+      "y": "300pt",
+      "width": "51.26126pt",
+      "height": "26.1pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[16]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "Koley"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[16]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[16]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Calibri",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "* Work done during an internship at SketchX before joining UCF",
+      "x": "300pt",
+      "y": "412.5pt",
+      "width": "369pt",
+      "height": "21.1364pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri",
+      "size": "14pt",
+      "color": "#A5A5A5",
+      "font.cs": "Calibri",
+      "spacing": "0.2",
+      "kern": "0",
+      "text": "* Work done during an internship at SketchX before joining UCF"
+    }
+  }
+]

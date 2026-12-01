@@ -1,0 +1,419 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "247.5pt",
+      "y": "45pt",
+      "width": "258.125pt",
+      "height": "43.75pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "30pt",
+      "y": "352.5pt",
+      "width": "113.75pt",
+      "height": "151.87504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "525pt",
+      "y": "30pt",
+      "width": "86.87504pt",
+      "height": "86.87504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "352.5pt",
+      "y": "352.5pt",
+      "width": "109.37504pt",
+      "height": "151.87504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "652.5pt",
+      "y": "352.5pt",
+      "width": "114.37504pt",
+      "height": "151.87504pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "810pt",
+      "y": "352.5pt",
+      "width": "113.75pt",
+      "height": "151.87504pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "510pt",
+      "y": "352.5pt",
+      "width": "101.25pt",
+      "height": "151.87504pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "187.5pt",
+      "y": "352.5pt",
+      "width": "114.37504pt",
+      "height": "151.87504pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "22.5pt",
+      "y": "30pt",
+      "width": "206.87504pt",
+      "height": "68.75pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "780pt",
+      "y": "30pt",
+      "width": "144.37504pt",
+      "height": "72.5pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "630pt",
+      "y": "37.5pt",
+      "width": "128.125pt",
+      "height": "68.75pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "30pt",
+      "y": "150pt",
+      "width": "80.625pt",
+      "height": "81.25pt",
+      "src": "assets/12_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Songyou Peng",
+      "x": "37.5pt",
+      "y": "322.5pt",
+      "width": "108.48575pt",
+      "height": "23.91425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Songyou Peng"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Andrea Tagliasacchi",
+      "x": "487.5pt",
+      "y": "322.5pt",
+      "width": "150.52646pt",
+      "height": "25.4383pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.22",
+      "kern": "0",
+      "text": "Andrea Tagliasacchi"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Marc Pollefeys",
+      "x": "660pt",
+      "y": "322.5pt",
+      "width": "111.0514pt",
+      "height": "25.5086pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "Marc Pollefeys"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tom Funkhouser",
+      "x": "810pt",
+      "y": "322.5pt",
+      "width": "129.1667pt",
+      "height": "25.8333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "Tom Funkhouser"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chiyu “Max” Jiang",
+      "x": "345pt",
+      "y": "322.5pt",
+      "width": "133.83425pt",
+      "height": "26.30575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.68",
+      "kern": "0",
+      "text": "Chiyu “Max” Jiang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "CVPR 2023",
+      "x": "412.5pt",
+      "y": "270pt",
+      "width": "154.85pt",
+      "height": "41.85pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.12",
+      "kern": "0",
+      "text": "CVPR 2023"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kyle Genova",
+      "x": "202.5pt",
+      "y": "322.5pt",
+      "width": "94.0514pt",
+      "height": "25.5086pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "Kyle Genova"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "142.5pt",
+      "width": "870pt",
+      "height": "124.6486pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "kern": "0",
+      "text": "OpenScene "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Roboto",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "kern": "0",
+      "text": "3D Scene Understanding with Open Vocabularies"
+    }
+  }
+]

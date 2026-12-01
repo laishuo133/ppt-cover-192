@@ -1,0 +1,463 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "720pt",
+      "y": "15pt",
+      "width": "234.37504pt",
+      "height": "73.75pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "142.5pt",
+      "y": "487.5pt",
+      "width": "209.56pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.87059"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "142.5pt",
+      "y": "487.5pt",
+      "width": "209.56pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.57255"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "382.5pt",
+      "y": "487.5pt",
+      "width": "220.72pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.87059"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_504",
+      "x": "382.5pt",
+      "y": "487.5pt",
+      "width": "220.72pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.57255"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_505",
+      "x": "630pt",
+      "y": "487.5pt",
+      "width": "191.25pt",
+      "height": "1.25pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "none",
+      "opacity": "0.90588"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "202.5pt",
+      "y": "330pt",
+      "width": "113.125pt",
+      "height": "112.5pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "435pt",
+      "y": "330pt",
+      "width": "112.5pt",
+      "height": "112.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "667.5pt",
+      "y": "330pt",
+      "width": "112.5pt",
+      "height": "112.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "22.5pt",
+      "width": "111.25pt",
+      "height": "55.625pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "90pt",
+      "width": "874.5pt",
+      "height": "128.5059pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Re-IQA: Unsupervised Learning for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Image Quality Assessment in the Wild"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "IEEE/CVF CVPR’2023 Poster ID # TUE-PM-164",
+      "x": "52.5pt",
+      "y": "232.5pt",
+      "width": "516.87504pt",
+      "height": "34.87504pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.28",
+      "kern": "0",
+      "text": "IEEE/CVF CVPR’2023 Poster ID # TUE-PM-164"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Vancouver, BC, Canada, June 18-22, 2023",
+      "x": "52.5pt",
+      "y": "262.5pt",
+      "width": "465.6pt",
+      "height": "35.50906pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.06",
+      "kern": "0",
+      "text": "Vancouver, BC, Canada, June 18-22, 2023"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Avinab Saha*",
+      "x": "187.5pt",
+      "y": "450pt",
+      "width": "123.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "Avinab Saha*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "avinab.saha@utexas.edu",
+      "x": "142.5pt",
+      "y": "472.5pt",
+      "width": "219.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "avinab.saha@utexas.edu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sandeep Mishra*",
+      "x": "420pt",
+      "y": "450pt",
+      "width": "155.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "Sandeep Mishra*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "sandy.mishra@utexas.edu",
+      "x": "382.5pt",
+      "y": "472.5pt",
+      "width": "230.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "sandy.mishra@utexas.edu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Alan C. Bovik",
+      "x": "667.5pt",
+      "y": "450pt",
+      "width": "124.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "Alan C. Bovik"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "bovik@ece.utexas.edu",
+      "x": "630pt",
+      "y": "472.5pt",
+      "width": "198.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "bovik@ece.utexas.edu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Laboratory of Image and Video Engineering, The University of Texas at Austin",
+      "x": "150pt",
+      "y": "502.5pt",
+      "width": "669.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Laboratory of Image and Video Engineering, The University of Texas at Austin"
+    }
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "67.5pt",
+      "y": "60pt",
+      "width": "821.76pt",
+      "height": "181.8947pt",
+      "geometry": "rect",
+      "fill": "#07897C",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "450pt",
+      "y": "382.5pt",
+      "width": "441.87504pt",
+      "height": "88.125pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "82.5pt",
+      "y": "397.5pt",
+      "width": "301.25pt",
+      "height": "88.75pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "75pt",
+      "y": "90pt",
+      "width": "590pt",
+      "height": "128.1363pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "44pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Unprocessing Seven Years of "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "44pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Algorithmic Fairness"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "André F. Cruz and Moritz Hardt",
+      "x": "75pt",
+      "y": "262.5pt",
+      "width": "257.07pt",
+      "height": "26.97pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "André F. Cruz"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": " and Moritz Hardt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Max Planck Institute for Intelligent Systems, Tübingen and Tübingen AI Center",
+      "x": "75pt",
+      "y": "292.5pt",
+      "width": "619.1172pt",
+      "height": "27.1028pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Max Planck Institute for Intelligent Systems, Tübingen and Tübingen AI Center"
+    }
+  }
+]

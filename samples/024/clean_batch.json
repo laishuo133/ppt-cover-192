@@ -1,0 +1,747 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "539.8793pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "240pt",
+      "y": "7.5pt",
+      "width": "126.87504pt",
+      "height": "80.607pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "15pt",
+      "y": "7.5pt",
+      "width": "137.5pt",
+      "height": "46.2397pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "7.5pt",
+      "y": "60pt",
+      "width": "179.37504pt",
+      "height": "43.7402pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "180pt",
+      "y": "15pt",
+      "width": "65.625pt",
+      "height": "61.8612pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "112.5pt",
+      "y": "270pt",
+      "width": "87.5pt",
+      "height": "88.73016pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "247.5pt",
+      "y": "360pt",
+      "width": "88.125pt",
+      "height": "90.6047pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "510pt",
+      "y": "360pt",
+      "width": "91.25pt",
+      "height": "91.8545pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "645pt",
+      "y": "277.5pt",
+      "width": "88.125pt",
+      "height": "88.73016pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "780pt",
+      "y": "360pt",
+      "width": "91.25pt",
+      "height": "91.2296pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "375pt",
+      "y": "270pt",
+      "width": "90.625pt",
+      "height": "89.97984pt",
+      "src": "assets/10_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "615pt",
+      "y": "0pt",
+      "width": "334.37504pt",
+      "height": "81.2318pt",
+      "src": "assets/11_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1VinAI Research, Vietnam",
+      "x": "82.5pt",
+      "y": "495pt",
+      "width": "142.0258pt",
+      "height": "19.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "VinAI Research, Vietnam"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2MBZUAI, UAE",
+      "x": "262.5pt",
+      "y": "487.5pt",
+      "width": "82.86835pt",
+      "height": "19.3564pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.69",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.69",
+      "kern": "0",
+      "text": "MBZUAI, UAE"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3Posts & Telecommunications Inst. of Tech., Vietnam",
+      "x": "390pt",
+      "y": "487.5pt",
+      "width": "289.8248pt",
+      "height": "20.6427pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "Posts & Telecommunications Inst. of Tech., Vietnam"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "4University of Adelaide, Australia",
+      "x": "712.5pt",
+      "y": "495pt",
+      "width": "182.77945pt",
+      "height": "20.5147pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.51",
+      "kern": "0",
+      "text": "4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.51",
+      "kern": "0",
+      "text": "University of Adelaide, Australia"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Bang-Dang Pham1",
+      "x": "97.5pt",
+      "y": "367.5pt",
+      "width": "124.68205pt",
+      "height": "24.4676pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.83",
+      "kern": "0",
+      "text": "Bang-Dang Pham"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.83",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Phong Tran2",
+      "x": "375pt",
+      "y": "367.5pt",
+      "width": "86.2353pt",
+      "height": "24.6176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "Phong Tran"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Anh Tran1",
+      "x": "660pt",
+      "y": "367.5pt",
+      "width": "70.3pt",
+      "height": "24.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Anh Tran"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Cuong Pham1,3",
+      "x": "240pt",
+      "y": "457.5pt",
+      "width": "102.98575pt",
+      "height": "23.91425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "Cuong Pham"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Rang Nguyen1",
+      "x": "510pt",
+      "y": "457.5pt",
+      "width": "97.73165pt",
+      "height": "24.6073pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.81",
+      "kern": "0",
+      "text": "Rang Nguyen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.81",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Minh Hoai1,4",
+      "x": "787.5pt",
+      "y": "457.5pt",
+      "width": "83.8pt",
+      "height": "24.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "Minh Hoai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "¹,⁴"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "https://zero1778.github.io/blur2blur/",
+      "x": "360pt",
+      "y": "517.5pt",
+      "width": "241.42pt",
+      "height": "22.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Product Sans",
+      "size": "14pt",
+      "color": "#002060",
+      "font.cs": "Product Sans",
+      "italic": "true",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "https://zero1778.github.io/blur2blur/"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "112.5pt",
+      "y": "82.5pt",
+      "width": "735pt",
+      "height": "180.5148pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#DF8880",
+      "font.cs": "Arial",
+      "bold": "true",
+      "italic": "true",
+      "kern": "0",
+      "text": "Blur"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#5571D0",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#77A779",
+      "font.cs": "Arial",
+      "bold": "true",
+      "italic": "true",
+      "kern": "0",
+      "text": "Blur "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "kern": "0",
+      "text": "Blur Conversion for Unsupervised Image Deblurring "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Product Sans",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Product Sans",
+      "kern": "0",
+      "text": "on Unknown Domains"
+    }
+  }
+]

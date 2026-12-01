@@ -1,0 +1,654 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#E2E6EE",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "642.5pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "667.5pt",
+      "y": "22.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "450pt",
+      "y": "0pt",
+      "width": "112.5pt",
+      "height": "514.37504pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "832.5pt",
+      "y": "22.5pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "832.5pt",
+      "y": "195pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "667.5pt",
+      "y": "367.5pt",
+      "width": "94.37504pt",
+      "height": "95pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "667.5pt",
+      "y": "195pt",
+      "width": "95pt",
+      "height": "94.37504pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "832.5pt",
+      "y": "367.5pt",
+      "width": "94.37504pt",
+      "height": "94.37504pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "15pt",
+      "y": "30pt",
+      "width": "179.37504pt",
+      "height": "51.25pt",
+      "src": "assets/09_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "855pt",
+      "y": "435pt",
+      "width": "32.5pt",
+      "height": "31.87504pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "15pt",
+      "y": "142.5pt",
+      "width": "313.5pt",
+      "height": "145.9169pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Microsoft Sans Serif",
+      "size": "24pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "kern": "0",
+      "text": "DejaVu: Conditional "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Microsoft Sans Serif",
+      "size": "24pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "kern": "0",
+      "text": "Regenerative "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Microsoft Sans Serif",
+      "size": "24pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "kern": "0",
+      "text": "Learning to Enhance "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Microsoft Sans Serif",
+      "size": "24pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "kern": "0",
+      "text": "Dense Prediction"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "THU-AM-284",
+      "x": "22.5pt",
+      "y": "307.5pt",
+      "width": "180.9pt",
+      "height": "43.4pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#13171F",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "THU-AM-284"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Qualcomm AI Research",
+      "x": "22.5pt",
+      "y": "390pt",
+      "width": "268.1552pt",
+      "height": "29pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "24pt",
+      "color": "#13171F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "Qualcomm AI Research"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Qualcomm AI Research is an initiative of",
+      "x": "22.5pt",
+      "y": "420pt",
+      "width": "260.3517pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#13171F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "Qualcomm AI Research is an initiative of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Qualcomm Technologies, Inc.",
+      "x": "22.5pt",
+      "y": "435pt",
+      "width": "191.1372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#13171F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.06",
+      "kern": "0",
+      "text": "Qualcomm Technologies, Inc."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Shubhankar Borse",
+      "x": "645pt",
+      "y": "127.5pt",
+      "width": "142.3393pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.09",
+      "kern": "0",
+      "text": "Shubhankar Borse"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Senior Engineer",
+      "x": "667.5pt",
+      "y": "142.5pt",
+      "width": "109.42pt",
+      "height": "22.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.09",
+      "kern": "0",
+      "text": "Senior Engineer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hyojin Park",
+      "x": "840pt",
+      "y": "127.5pt",
+      "width": "91.52646pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0",
+      "kern": "0",
+      "text": "Hyojin Park"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Senior Engineer",
+      "x": "832.5pt",
+      "y": "142.5pt",
+      "width": "108.92pt",
+      "height": "22.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.13",
+      "kern": "0",
+      "text": "Senior Engineer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hong (Herbert) Cai",
+      "x": "817.5pt",
+      "y": "300pt",
+      "width": "143.2686pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.15",
+      "kern": "0",
+      "text": "Hong (Herbert) Cai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Staff Engineer",
+      "x": "840pt",
+      "y": "315pt",
+      "width": "97.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.19",
+      "kern": "0",
+      "text": "Staff Engineer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Risheek Garrepalli",
+      "x": "645pt",
+      "y": "480pt",
+      "width": "140.2686pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.15",
+      "kern": "0",
+      "text": "Risheek Garrepalli"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Senior Engineer",
+      "x": "667.5pt",
+      "y": "495pt",
+      "width": "109.1372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.17",
+      "kern": "0",
+      "text": "Senior Engineer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Debasmit Das",
+      "x": "667.5pt",
+      "y": "300pt",
+      "width": "110.1667pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.12",
+      "kern": "0",
+      "text": "Debasmit Das"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Staff Engineer",
+      "x": "667.5pt",
+      "y": "315pt",
+      "width": "97.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.19",
+      "kern": "0",
+      "text": "Staff Engineer"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Fatih Porikli",
+      "x": "840pt",
+      "y": "480pt",
+      "width": "92.6667pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "16pt",
+      "color": "#16405F",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "Fatih Porikli"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Senior Dir, Technology",
+      "x": "810pt",
+      "y": "495pt",
+      "width": "150.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Microsoft Sans Serif",
+      "size": "14pt",
+      "color": "#4E9BD6",
+      "font.cs": "Microsoft Sans Serif",
+      "spacing": "0.12",
+      "kern": "0",
+      "text": "Senior Dir, Technology"
+    }
+  }
+]

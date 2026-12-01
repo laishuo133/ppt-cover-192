@@ -1,0 +1,203 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "412.5pt",
+      "width": "235pt",
+      "height": "63.125pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "277.5pt",
+      "y": "412.5pt",
+      "width": "297.5pt",
+      "height": "63.125pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "742.5pt",
+      "y": "412.5pt",
+      "width": "212.5pt",
+      "height": "63.125pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "585pt",
+      "y": "382.5pt",
+      "width": "130pt",
+      "height": "122.5pt",
+      "geometry": "rect",
+      "fill": "#000000",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "592.5pt",
+      "y": "382.5pt",
+      "width": "121.25pt",
+      "height": "121.87504pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "75pt",
+      "width": "900pt",
+      "height": "95.4931pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": "Unlocking State-Tracking in Linear RNNs through"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "text": " Negative Eigenvalues"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "262.5pt",
+      "y": "240pt",
+      "width": "459.12496pt",
+      "height": "30.912pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Times New Roman",
+      "text": "Riccardo Grazzi*, Julien Siems*, Arbër Zela, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "232.5pt",
+      "y": "262.5pt",
+      "width": "511.3393pt",
+      "height": "30.912pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Times New Roman",
+      "text": "Jörg KH Franke, Frank Hutter, Massimiliano Pontil"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "382.5pt",
+      "y": "285pt",
+      "width": "215.368pt",
+      "height": "30.912pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Times New Roman",
+      "text": "(*equal contribution)"
+    }
+  }
+]

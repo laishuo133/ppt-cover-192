@@ -1,0 +1,391 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "210pt",
+      "width": "960pt",
+      "height": "329.37504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "0pt",
+      "y": "210pt",
+      "width": "960pt",
+      "height": "331.25pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none",
+      "opacity": "0.10196"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "150pt",
+      "y": "315pt",
+      "width": "121.25pt",
+      "height": "160.625pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "697.5pt",
+      "y": "315pt",
+      "width": "116.87504pt",
+      "height": "162.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "562.5pt",
+      "y": "315pt",
+      "width": "121.87504pt",
+      "height": "162.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "427.5pt",
+      "y": "315pt",
+      "width": "119.37504pt",
+      "height": "162.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "285pt",
+      "y": "315pt",
+      "width": "120.625pt",
+      "height": "161.25pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "15pt",
+      "y": "112.5pt",
+      "width": "931.25pt",
+      "height": "177.5pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "22.5pt",
+      "y": "15pt",
+      "width": "243.12496pt",
+      "height": "50pt",
+      "src": "assets/08_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "862.5pt",
+      "y": "0pt",
+      "width": "85pt",
+      "height": "84.37504pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "780pt",
+      "y": "7.5pt",
+      "width": "78.125pt",
+      "height": "78.125pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jiehui Xu",
+      "x": "450pt",
+      "y": "487.5pt",
+      "width": "79.7667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.71",
+      "kern": "0",
+      "text": "Jiehui Xu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Haixu Wu",
+      "x": "172.5pt",
+      "y": "487.5pt",
+      "width": "84.2667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.54",
+      "kern": "0",
+      "text": "Haixu Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Mingsheng Long",
+      "x": "690pt",
+      "y": "487.5pt",
+      "width": "141.9824pt",
+      "height": "29.5412pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.55",
+      "kern": "0",
+      "text": "Mingsheng Long"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jianmin Wang",
+      "x": "570pt",
+      "y": "487.5pt",
+      "width": "119.9824pt",
+      "height": "29.5412pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.78",
+      "kern": "0",
+      "text": "Jianmin Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jialong Wu",
+      "x": "307.5pt",
+      "y": "487.5pt",
+      "width": "96.9824pt",
+      "height": "29.5412pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.62",
+      "kern": "0",
+      "text": "Jialong Wu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Thirty-ninth International Conference on Machine Learning",
+      "x": "37.5pt",
+      "y": "60pt",
+      "width": "473.6828pt",
+      "height": "28.6972pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#5A5B5B",
+      "font.cs": "Segoe UI",
+      "spacing": "-0.25",
+      "kern": "0",
+      "text": "Thirty-ninth International Conference on Machine Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "150pt",
+      "width": "900pt",
+      "height": "40.59094pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "kern": "0",
+      "text": "Flowformer: Linearizing Transformers with Conservation Flows"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Haixu Wu ¹   Jialong Wu ¹   Jiehui Xu ¹   Jianmin Wang ¹   Mingsheng Long ¹",
+      "x": "180pt",
+      "y": "247.5pt",
+      "width": "595.2534pt",
+      "height": "30.65724pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "bold": "true",
+      "spacing": "-0.79",
+      "kern": "0",
+      "text": "Haixu Wu ¹   Jialong Wu ¹   Jiehui Xu ¹   Jianmin Wang ¹   Mingsheng Long ¹"
+    }
+  }
+]

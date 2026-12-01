@@ -1,0 +1,256 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "60pt",
+      "y": "457.5pt",
+      "width": "181.87504pt",
+      "height": "36.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "817.5pt",
+      "y": "457.5pt",
+      "width": "86.25pt",
+      "height": "36.25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "187.5pt",
+      "y": "112.5pt",
+      "width": "585pt",
+      "height": "74.8343pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#314864",
+      "font.cs": "Calibri",
+      "text": "Improved StyleGAN-v2 based Inversion for"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri",
+      "size": "32pt",
+      "color": "#314864",
+      "font.cs": "Calibri",
+      "text": " Out-of-Distribution Images"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "307.5pt",
+      "y": "240pt",
+      "width": "333.815pt",
+      "height": "31.0665pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#5C86B9",
+      "font.cs": "Palatino",
+      "bold": "true",
+      "text": "Rakshith Subramanyam (ASU)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "315pt",
+      "y": "270pt",
+      "width": "317.1301pt",
+      "height": "31.05pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#5C86B9",
+      "font.cs": "Palatino",
+      "text": "Vivek Narayanaswamy (ASU)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "367.5pt",
+      "y": "307.5pt",
+      "width": "210.18756pt",
+      "height": "31.05pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#5C86B9",
+      "font.cs": "Palatino",
+      "text": "Mark Naufel (ASU)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "345pt",
+      "y": "337.5pt",
+      "width": "249.91276pt",
+      "height": "31.0665pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#5C86B9",
+      "font.cs": "Palatino",
+      "text": "Andreas Spanias (ASU)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "300pt",
+      "y": "375pt",
+      "width": "344.98496pt",
+      "height": "31.05pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#5C86B9",
+      "font.cs": "Palatino",
+      "text": "Jayaraman J. Thiagarajan (LLNL)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "60pt",
+      "y": "45pt",
+      "width": "116.9082pt",
+      "height": "28.9965pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#324863",
+      "font.cs": "Palatino",
+      "text": "ICML 2022"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_7",
+      "x": "817.5pt",
+      "y": "45pt",
+      "width": "90.831pt",
+      "height": "28.98pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Palatino",
+      "size": "20pt",
+      "color": "#324863",
+      "font.cs": "Palatino",
+      "text": "ID: 7578"
+    }
+  }
+]

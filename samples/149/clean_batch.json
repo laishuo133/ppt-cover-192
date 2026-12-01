@@ -1,0 +1,220 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "180pt",
+      "height": "70pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "772.5pt",
+      "y": "7.5pt",
+      "width": "187.5pt",
+      "height": "70pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "705pt",
+      "y": "15pt",
+      "width": "64.37504pt",
+      "height": "60.625pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "202.5pt",
+      "width": "720pt",
+      "height": "74.5382pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Segoe UI",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "Learning Affinity with Hyperbolic Representation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Segoe UI",
+      "size": "32pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": " for Spatial Propagation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "247.5pt",
+      "y": "315pt",
+      "width": "483.0001pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "Jin-Hwi Park, Jaesung Choe, Inhwan Bae and Hae-Gon Jeon"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "427.5pt",
+      "y": "345pt",
+      "width": "127.416pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "ICML 2023"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "195pt",
+      "y": "15pt",
+      "width": "366.0981pt",
+      "height": "20.0376pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "Fortieth International Conference on Machine Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "195pt",
+      "y": "37.5pt",
+      "width": "142.2998pt",
+      "height": "20.0376pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "July 23rd - July 29th"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "195pt",
+      "y": "60pt",
+      "width": "181.44425pt",
+      "height": "20.0376pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Segoe UI",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Segoe UI",
+      "text": "Hawaii Convention Center"
+    }
+  }
+]

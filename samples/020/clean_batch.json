@@ -1,0 +1,170 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeuriPS 2025",
+      "x": "375pt",
+      "y": "345pt",
+      "width": "123.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#B51700",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "text": "NeuriPS 2025"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "97.5pt",
+      "width": "807.5pt",
+      "height": "130.0059pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Explaining the Law and Supply and "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "48pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Demand via Online Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Stratis Skoulakis Aarhus University",
+      "x": "255pt",
+      "y": "277.5pt",
+      "width": "440.9914pt",
+      "height": "42.2486pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.1",
+      "kern": "0",
+      "text": "Stratis Skoulakis"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "spacing": "0.1",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "28pt",
+      "color": "#004D7F",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.1",
+      "kern": "0",
+      "text": "Aarhus University"
+    }
+  }
+]

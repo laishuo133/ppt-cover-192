@@ -1,0 +1,19 @@
+{
+  "samples": 192,
+  "officecli_version": "1.0.163",
+  "structural_match_count": 192,
+  "exact_rgb_match_count": 192,
+  "renderer": "LibreOfficeDev 26.8.0.0.alpha0 to PDF; Poppler pdftoppm 26.09.0 at 96 dpi, page 1, RGB",
+  "raw_commands": 7272,
+  "clean_commands": 4630,
+  "assets": 1220,
+  "textboxes": 1189,
+  "raw_bytes": 92958215,
+  "clean_bytes": 1485159,
+  "pixel_count": 177086721,
+  "raw_xml_fallbacks": 0,
+  "asset_bytes": 62749733,
+  "schema_valid_count": 192,
+  "geometry_unit": "pt",
+  "max_geometry_decimals": 5
+}

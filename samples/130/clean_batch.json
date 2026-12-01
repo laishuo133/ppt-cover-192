@@ -1,0 +1,184 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "570pt",
+      "y": "442.5pt",
+      "width": "68.75pt",
+      "height": "66.875pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "645pt",
+      "y": "465pt",
+      "width": "161.87504pt",
+      "height": "25pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "165pt",
+      "y": "442.5pt",
+      "width": "226.87504pt",
+      "height": "65.625pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "112.5pt",
+      "width": "720pt",
+      "height": "149.46pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": "Visual Exemplar Driven Task-Prompting"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": " for Unified Perception in Autonomous"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Calibri Light",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": " Driving"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "247.5pt",
+      "y": "285pt",
+      "width": "480.4585pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri Light",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": "Xiwen Liang, Minzhe Niu, Jianhua Han, Hang Xu, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "345pt",
+      "y": "322.5pt",
+      "width": "285.357pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri Light",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": "Chunjing Xu, Xiaodan Liang†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "412.5pt",
+      "y": "397.5pt",
+      "width": "153.56724pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Calibri Light",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Calibri Light",
+      "text": "Paper Tag: WED-AM-132"
+    }
+  }
+]

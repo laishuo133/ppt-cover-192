@@ -1,0 +1,377 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "75pt",
+      "y": "240pt",
+      "width": "146.875pt",
+      "height": "146.875pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "690pt",
+      "y": "240pt",
+      "width": "156.87504pt",
+      "height": "156.87504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "480pt",
+      "y": "240pt",
+      "width": "156.87504pt",
+      "height": "156.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "45pt",
+      "y": "30pt",
+      "width": "217.5pt",
+      "height": "63.125pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "555pt",
+      "y": "45pt",
+      "width": "205.625pt",
+      "height": "41.25pt",
+      "src": "assets/05_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "780pt",
+      "y": "45pt",
+      "width": "120.625pt",
+      "height": "40.625pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "277.5pt",
+      "y": "240pt",
+      "width": "150pt",
+      "height": "150pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "270pt",
+      "y": "45pt",
+      "width": "251.25pt",
+      "height": "38.75pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "52.5pt",
+      "y": "135pt",
+      "width": "855pt",
+      "height": "59.8838pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Avenir Next",
+      "size": "36pt",
+      "color": "#555555",
+      "font.cs": "Avenir Next",
+      "kern": "0",
+      "text": "Robust Learning via Over-parameterization"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Sheng Liu",
+      "x": "105pt",
+      "y": "427.5pt",
+      "width": "98.6828pt",
+      "height": "28.6972pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.07",
+      "kern": "0",
+      "text": "Sheng Liu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NYU",
+      "x": "127.5pt",
+      "y": "450pt",
+      "width": "33.3333pt",
+      "height": "20.6667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.15",
+      "kern": "0",
+      "text": "NYU"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Zhihui Zhu",
+      "x": "300pt",
+      "y": "427.5pt",
+      "width": "104.2667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Zhihui Zhu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "University of Denver",
+      "x": "292.5pt",
+      "y": "450pt",
+      "width": "126.85425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "University of Denver"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Qing Qu",
+      "x": "517.5pt",
+      "y": "427.5pt",
+      "width": "82.1828pt",
+      "height": "28.6972pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.09",
+      "kern": "0",
+      "text": "Qing Qu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "UMich",
+      "x": "540pt",
+      "y": "450pt",
+      "width": "43.3333pt",
+      "height": "20.6667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.07",
+      "kern": "0",
+      "text": "UMich"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chong You",
+      "x": "727.5pt",
+      "y": "427.5pt",
+      "width": "106.1828pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.11",
+      "kern": "0",
+      "text": "Chong You"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Google Research",
+      "x": "742.5pt",
+      "y": "450pt",
+      "width": "79.8395pt",
+      "height": "16.4569pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.53",
+      "kern": "0",
+      "text": "Google Research"
+    }
+  }
+]

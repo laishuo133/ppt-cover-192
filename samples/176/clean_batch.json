@@ -1,0 +1,147 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "30pt",
+      "y": "412.5pt",
+      "width": "64.37504pt",
+      "height": "95.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "127.5pt",
+      "y": "420pt",
+      "width": "230pt",
+      "height": "83.75pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "157.5pt",
+      "width": "825pt",
+      "height": "106.0396pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "text": "A "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#6AA84F",
+      "font.cs": "Helvetica",
+      "text": "State-Distribution Matching"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "text": " Approach to"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#6AA84F",
+      "font.cs": "Helvetica",
+      "text": " Non-Episodic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Helvetica",
+      "text": " Reinforcement Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "225pt",
+      "y": "315pt",
+      "width": "519.2952pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Helvetica",
+      "text": "Archit Sharma*, Rehaan Ahmad*, Chelsea Finn"
+    }
+  }
+]

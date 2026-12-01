@@ -1,0 +1,239 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "180pt",
+      "y": "142.5pt",
+      "width": "164.37504pt",
+      "height": "203.75pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "555pt",
+      "y": "142.5pt",
+      "width": "203.125pt",
+      "height": "203.75pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "360pt",
+      "y": "142.5pt",
+      "width": "181.87504pt",
+      "height": "203.75pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "352.5pt",
+      "y": "405pt",
+      "width": "200pt",
+      "height": "65.625pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "30pt",
+      "width": "900pt",
+      "height": "109.7412pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "40pt",
+      "color": "#990000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Meaningfully Debugging Model Mistakes using "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "40pt",
+      "color": "#990000",
+      "font.cs": "Helvetica Neue",
+      "bold": "true",
+      "kern": "0",
+      "text": "Conceptual Counterfactual Explanations"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Abubakar Abid",
+      "x": "195pt",
+      "y": "352.5pt",
+      "width": "133.2667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.01",
+      "kern": "0",
+      "text": "Abubakar Abid"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Mert Yuksekgonul",
+      "x": "375pt",
+      "y": "352.5pt",
+      "width": "157.1912pt",
+      "height": "28.72055pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.09",
+      "kern": "0",
+      "text": "Mert Yuksekgonul"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "James Zou",
+      "x": "607.5pt",
+      "y": "352.5pt",
+      "width": "101.7667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.03",
+      "kern": "0",
+      "text": "James Zou"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "merty@stanford.edu",
+      "x": "772.5pt",
+      "y": "502.5pt",
+      "width": "175.9pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.35",
+      "kern": "0",
+      "text": "merty@stanford.edu"
+    }
+  }
+]

@@ -1,0 +1,646 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "52.5pt",
+      "y": "217.5pt",
+      "width": "113.75pt",
+      "height": "140.625pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "202.5pt",
+      "y": "217.5pt",
+      "width": "120pt",
+      "height": "140.625pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "637.5pt",
+      "y": "217.5pt",
+      "width": "111.25pt",
+      "height": "140.625pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "780pt",
+      "y": "217.5pt",
+      "width": "111.87504pt",
+      "height": "140.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "345pt",
+      "y": "217.5pt",
+      "width": "111.87504pt",
+      "height": "140.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "495pt",
+      "y": "217.5pt",
+      "width": "111.25pt",
+      "height": "140.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "375pt",
+      "y": "7.5pt",
+      "width": "205pt",
+      "height": "67.5pt",
+      "src": "assets/07_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "592.5pt",
+      "y": "495pt",
+      "width": "45.625pt",
+      "height": "45.625pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "817.5pt",
+      "y": "495pt",
+      "width": "97.5pt",
+      "height": "36.87504pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "52.5pt",
+      "y": "487.5pt",
+      "width": "120pt",
+      "height": "45.625pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "315pt",
+      "y": "495pt",
+      "width": "97.5pt",
+      "height": "36.25pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "0pt",
+      "y": "480pt",
+      "width": "960pt",
+      "height": "3.75pt",
+      "src": "assets/12_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chinedu Nwoye1,3",
+      "x": "75pt",
+      "y": "360pt",
+      "width": "94.1172pt",
+      "height": "18.6484pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "bold": "true",
+      "spacing": "-0.580001",
+      "kern": "0",
+      "text": "Chinedu Nwoye"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.580001",
+      "kern": "0",
+      "text": "¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kareem Elgohary1",
+      "x": "217.5pt",
+      "y": "367.5pt",
+      "width": "91.0263pt",
+      "height": "18.3922pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "Kareem Elgohary"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Anvita Srinivas1",
+      "x": "367.5pt",
+      "y": "367.5pt",
+      "width": "79.51614pt",
+      "height": "18.3637pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "Anvita Srinivas"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.49",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Fauzan Zaid1",
+      "x": "517.5pt",
+      "y": "367.5pt",
+      "width": "68.09835pt",
+      "height": "18.5954pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "Fauzan Zaid"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Joel Lavanchy2",
+      "x": "667.5pt",
+      "y": "367.5pt",
+      "width": "78.6167pt",
+      "height": "18.6471pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.55",
+      "kern": "0",
+      "text": "Joel Lavanchy"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.55",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Nicolas Padoy1,3",
+      "x": "810pt",
+      "y": "367.5pt",
+      "width": "83.7897pt",
+      "height": "19.13465pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.51",
+      "kern": "0",
+      "text": "Nicolas Padoy"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "8pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.51",
+      "kern": "0",
+      "text": "¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1 University of Strasbourg, CNRS, INSERM, ICube, UMR7357, Strasbourg, France",
+      "x": "307.5pt",
+      "y": "412.5pt",
+      "width": "344.1408pt",
+      "height": "15.8968pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "6pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "1 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "University of Strasbourg, CNRS, INSERM, ICube, UMR7357, Strasbourg, France"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2 University of Basel, University Digestive Health Care Center, Clarunis, Switzerland",
+      "x": "307.5pt",
+      "y": "435pt",
+      "width": "350.6668pt",
+      "height": "15.9699pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "6pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "2 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.41",
+      "kern": "0",
+      "text": "University of Basel, University Digestive Health Care Center, Clarunis, Switzerland"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3 IHU Strasbourg, France",
+      "x": "427.5pt",
+      "y": "450pt",
+      "width": "109.72pt",
+      "height": "16.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "6pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "3 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Browallia New",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Browallia New",
+      "spacing": "-0.45",
+      "kern": "0",
+      "text": "IHU Strasbourg, France"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "52.5pt",
+      "y": "90pt",
+      "width": "855pt",
+      "height": "111.889pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Trebuchet MS",
+      "size": "32pt",
+      "color": "#125782",
+      "font.cs": "Trebuchet MS",
+      "bold": "true",
+      "italic": "true",
+      "kern": "0",
+      "text": "CholecTrack20 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#125782",
+      "font.cs": "Arial",
+      "bold": "true",
+      "kern": "0",
+      "text": "A Multi-Perspective Tracking Dataset for Surgical Tools"
+    }
+  }
+]

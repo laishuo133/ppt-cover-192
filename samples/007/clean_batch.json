@@ -1,0 +1,427 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540.00016pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "52.5pt",
+      "y": "30pt",
+      "width": "852.48pt",
+      "height": "99.4737pt",
+      "geometry": "rect",
+      "fill": "#5C9F80",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "180pt",
+      "y": "330pt",
+      "width": "125.625pt",
+      "height": "168.75pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "412.5pt",
+      "y": "330pt",
+      "width": "141.25pt",
+      "height": "168.75pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "637.5pt",
+      "y": "330pt",
+      "width": "150.625pt",
+      "height": "168.75pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "45pt",
+      "width": "780pt",
+      "height": "66.2271pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Latin Modern Roman",
+      "kern": "0",
+      "text": "A novel notion of barycenter for probability distributions based on optimal "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Latin Modern Roman",
+      "kern": "0",
+      "text": "weak mass transport"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Elsa Cazelles1, Felipe Tobar2,3 and Joaquin Fontbona2",
+      "x": "247.5pt",
+      "y": "157.5pt",
+      "width": "476.9383pt",
+      "height": "33.6441pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "Elsa Cazelles"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": ", Felipe Tobar"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "²,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "and Joaquin Fontbona"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1IRIT, Université de Toulouse, CNRS",
+      "x": "315pt",
+      "y": "195pt",
+      "width": "333.6844pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.81",
+      "kern": "0",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.81",
+      "kern": "0",
+      "text": "IRIT, Université de Toulouse, CNRS"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2Center for Mathematical Modeling, Universidad de Chile",
+      "x": "232.5pt",
+      "y": "217.5pt",
+      "width": "506.4383pt",
+      "height": "21.5pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.23",
+      "kern": "0",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.23",
+      "kern": "0",
+      "text": "Center for Mathematical Modeling, Universidad de Chile"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3Initiative for Data & Artificial Intelligence, Universidad de Chile",
+      "x": "202.5pt",
+      "y": "240pt",
+      "width": "572.4383pt",
+      "height": "33.6441pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Latin Modern Roman",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.06",
+      "kern": "0",
+      "text": "Initiative for Data & Artificial Intelligence, Universidad de Chile"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2021",
+      "x": "420pt",
+      "y": "277.5pt",
+      "width": "126.7897pt",
+      "height": "28.9982pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Latin Modern Roman",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "0.95",
+      "kern": "0",
+      "text": "NeurIPS 2021"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1/13",
+      "x": "915pt",
+      "y": "525pt",
+      "width": "34.816pt",
+      "height": "23.436pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Latin Modern Roman",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Latin Modern Roman",
+      "spacing": "-0.27",
+      "kern": "0",
+      "text": "1/13"
+    }
+  }
+]

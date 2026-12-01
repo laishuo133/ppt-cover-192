@@ -1,0 +1,476 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "555pt",
+      "y": "75pt",
+      "width": "392.5pt",
+      "height": "226.25pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}",
+      "x": "870pt",
+      "y": "105pt",
+      "width": "79.37504pt",
+      "height": "79.37504pt",
+      "src": "assets/01_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_2",
+      "x": "862.5pt",
+      "y": "210pt",
+      "width": "83.75pt",
+      "height": "83.75pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_2",
+      "x": "870pt",
+      "y": "210pt",
+      "width": "79.37504pt",
+      "height": "79.37504pt",
+      "src": "assets/02_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_3",
+      "x": "660pt",
+      "y": "195pt",
+      "width": "101.25pt",
+      "height": "107.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_3",
+      "x": "660pt",
+      "y": "202.5pt",
+      "width": "97.5pt",
+      "height": "97.5pt",
+      "src": "assets/03_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_4",
+      "x": "562.5pt",
+      "y": "195pt",
+      "width": "101.875pt",
+      "height": "107.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_4",
+      "x": "675pt",
+      "y": "195pt",
+      "width": "63.75pt",
+      "height": "5.625pt",
+      "src": "assets/04_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_5",
+      "x": "562.5pt",
+      "y": "202.5pt",
+      "width": "96.875pt",
+      "height": "97.5pt",
+      "src": "assets/05_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_6",
+      "x": "585pt",
+      "y": "195pt",
+      "width": "53.75pt",
+      "height": "5.625pt",
+      "src": "assets/06_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_5",
+      "x": "660pt",
+      "y": "90pt",
+      "width": "101.25pt",
+      "height": "107.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_7",
+      "x": "660pt",
+      "y": "97.5pt",
+      "width": "96.875pt",
+      "height": "97.5pt",
+      "src": "assets/07_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_6",
+      "x": "562.5pt",
+      "y": "90pt",
+      "width": "101.87504pt",
+      "height": "107.5pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_8",
+      "x": "675pt",
+      "y": "90pt",
+      "width": "63.75pt",
+      "height": "5.625pt",
+      "src": "assets/08_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_9",
+      "x": "562.5pt",
+      "y": "97.5pt",
+      "width": "96.875pt",
+      "height": "97.5pt",
+      "src": "assets/09_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_10",
+      "x": "585pt",
+      "y": "90pt",
+      "width": "53.75pt",
+      "height": "5.625pt",
+      "src": "assets/10_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_7",
+      "x": "765pt",
+      "y": "202.5pt",
+      "width": "92.5pt",
+      "height": "91.87504pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_11",
+      "x": "772.5pt",
+      "y": "210pt",
+      "width": "87.5pt",
+      "height": "86.87504pt",
+      "src": "assets/11_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect_8",
+      "x": "765pt",
+      "y": "97.5pt",
+      "width": "92.5pt",
+      "height": "91.87504pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{TEASER_IMG}}_12",
+      "x": "765pt",
+      "y": "97.5pt",
+      "width": "87.5pt",
+      "height": "87.5pt",
+      "src": "assets/12_teaser_img.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "495pt",
+      "y": "450pt",
+      "width": "275.625pt",
+      "height": "90pt",
+      "src": "assets/13_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "472.5pt",
+      "width": "199.375pt",
+      "height": "58.125pt",
+      "src": "assets/14_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "232.5pt",
+      "y": "480pt",
+      "width": "165pt",
+      "height": "55.625pt",
+      "src": "assets/15_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "60pt",
+      "y": "135pt",
+      "width": "506.25pt",
+      "height": "155.25pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "60pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "StarCraftImage:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]",
+    "type": "paragraph",
+    "props": {
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[2]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "A Dataset For Prototyping Spatial Reasoning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]",
+    "type": "paragraph",
+    "props": {
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[9]/paragraph[3]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": " Methods for Multi-Agent Environments"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "75pt",
+      "y": "345pt",
+      "width": "845.99465pt",
+      "height": "36.8pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "Sean Kulinski, Nicholas R. Waytowich, James Z. Hare, David I. Inouye"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "502.5pt",
+      "y": "435pt",
+      "width": "260.3798pt",
+      "height": "25.76pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#3C3C3C",
+      "font.cs": "Arial",
+      "text": "Poster Session: THU-PM-133"
+    }
+  }
+]

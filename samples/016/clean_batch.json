@@ -1,0 +1,185 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "180pt",
+      "y": "495pt",
+      "width": "121.25pt",
+      "height": "30.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "832.5pt",
+      "y": "502.5pt",
+      "width": "116.87504pt",
+      "height": "29.37504pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "180pt",
+      "y": "30pt",
+      "width": "130pt",
+      "height": "30.625pt",
+      "src": "assets/04_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "172.5pt",
+      "y": "270pt",
+      "width": "636pt",
+      "height": "111.55386pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "kern": "0",
+      "text": "Spontaneous Symmetry Breaking in "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Times New Roman",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "kern": "0",
+      "text": "Generative Diffusion Models"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Gabriel Raya & Luca Ambrogioni",
+      "x": "180pt",
+      "y": "367.5pt",
+      "width": "397.6pt",
+      "height": "43.9636pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "28pt",
+      "color": "#BE311A",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.11",
+      "kern": "0",
+      "text": "Gabriel Raya & Luca Ambrogioni"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Accepted at NeurIPS 2023",
+      "x": "495pt",
+      "y": "510pt",
+      "width": "119.5pt",
+      "height": "16.90906pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Times New Roman",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Times New Roman",
+      "spacing": "-0.1",
+      "kern": "0",
+      "text": "Accepted at NeurIPS 2023"
+    }
+  }
+]

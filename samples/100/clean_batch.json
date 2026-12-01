@@ -1,0 +1,442 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "43.125pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "202.5pt",
+      "y": "517.5pt",
+      "width": "463.125pt",
+      "height": "20pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "0pt",
+      "y": "517.5pt",
+      "width": "198.75pt",
+      "height": "20pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "660pt",
+      "y": "517.5pt",
+      "width": "169.37504pt",
+      "height": "20pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "shape_rect",
+      "x": "120pt",
+      "y": "150pt",
+      "width": "730pt",
+      "height": "107.5pt",
+      "geometry": "rect",
+      "fill": "#001F5B",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "832.5pt",
+      "y": "517.5pt",
+      "width": "127.5pt",
+      "height": "20pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "352.5pt",
+      "y": "405pt",
+      "width": "83.75pt",
+      "height": "82.5pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "585pt",
+      "y": "405pt",
+      "width": "61.87504pt",
+      "height": "82.5pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "667.5pt",
+      "y": "405pt",
+      "width": "56.875pt",
+      "height": "81.87504pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "457.5pt",
+      "y": "457.5pt",
+      "width": "95pt",
+      "height": "26.87504pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "457.5pt",
+      "y": "405pt",
+      "width": "100pt",
+      "height": "50pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "255pt",
+      "y": "405pt",
+      "width": "81.875pt",
+      "height": "82.5pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "727.5pt",
+      "y": "52.5pt",
+      "width": "229.37504pt",
+      "height": "64.37504pt",
+      "src": "assets/12_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "120pt",
+      "y": "165pt",
+      "width": "720pt",
+      "height": "87.428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "GeSubNet: Gene Interaction Inference for"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "36pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": " Disease Subtype Network Generation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "262.5pt",
+      "y": "525pt",
+      "width": "345.9801pt",
+      "height": "16.5945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "text": "GeSubNet: Disease Subtype Network Generation (ICLR 2025)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "22.5pt",
+      "y": "525pt",
+      "width": "174.1772pt",
+      "height": "16.5945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "text": "Ziwei Yang (Kyoto University) "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "720pt",
+      "y": "525pt",
+      "width": "74.8245pt",
+      "height": "16.5945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "text": "2025.04.24"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "135pt",
+      "y": "315pt",
+      "width": "718.4787pt",
+      "height": "33.189pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "Ziwei Yang, Zheng Chen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": ", Xin Liu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": ", Rikuto Kotoge, Peng Chen,"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "210pt",
+      "y": "345pt",
+      "width": "572.35724pt",
+      "height": "33.1545pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "24pt",
+      "color": "#001F5B",
+      "font.cs": "Helvetica",
+      "bold": "true",
+      "text": "Yasuko Matsubara, Yasushi Sakurai, Jimeng Sun"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "877.5pt",
+      "y": "525pt",
+      "width": "52.9659pt",
+      "height": "16.5945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica",
+      "text": "Page 1"
+    }
+  }
+]

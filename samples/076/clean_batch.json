@@ -1,0 +1,404 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#191919",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#C9D2D7",
+      "line": "none"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "637.5pt",
+      "y": "7.5pt",
+      "width": "318.125pt",
+      "height": "100.625pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "230pt",
+      "height": "100.625pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "165pt",
+      "y": "277.5pt",
+      "width": "140.625pt",
+      "height": "171.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "397.5pt",
+      "y": "270pt",
+      "width": "177.5pt",
+      "height": "171.25pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "660pt",
+      "y": "270pt",
+      "width": "165pt",
+      "height": "171.25pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "105pt",
+      "y": "112.5pt",
+      "width": "750pt",
+      "height": "171.2103pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DM Sans",
+      "size": "36pt",
+      "color": "#0054D5",
+      "font.cs": "DM Sans",
+      "kern": "0",
+      "text": "Towards Building Self-Aware Object "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DM Sans",
+      "size": "36pt",
+      "color": "#0054D5",
+      "font.cs": "DM Sans",
+      "kern": "0",
+      "text": "Detectors via Reliable Uncertainty "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "DM Sans",
+      "size": "36pt",
+      "color": "#0054D5",
+      "font.cs": "DM Sans",
+      "kern": "0",
+      "text": "Quantification and Calibration"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Paper Tag: WED-AM-099",
+      "x": "337.5pt",
+      "y": "502.5pt",
+      "width": "298.1853pt",
+      "height": "38.5676pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "spacing": "0.33",
+      "kern": "0",
+      "text": "Paper Tag: WED-AM-099"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Puneet Dokania",
+      "x": "682.5pt",
+      "y": "450pt",
+      "width": "128.8pt",
+      "height": "14pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.14",
+      "kern": "0",
+      "text": "Puneet Dokania"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Director of Research @ Five AI",
+      "x": "645pt",
+      "y": "465pt",
+      "width": "201.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0",
+      "kern": "0",
+      "text": "Director of Research @ Five AI"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Senior Researcher @ Oxford University",
+      "x": "622.5pt",
+      "y": "487.5pt",
+      "width": "258.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Senior Researcher @ Oxford University"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kemal Oksuz",
+      "x": "180pt",
+      "y": "450pt",
+      "width": "106.48575pt",
+      "height": "23.91425pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.2",
+      "kern": "0",
+      "text": "Kemal Oksuz"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Research Scientist @ Five AI",
+      "x": "142.5pt",
+      "y": "472.5pt",
+      "width": "189.85425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.02",
+      "kern": "0",
+      "text": "Research Scientist @ Five AI"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tom Joy",
+      "x": "457.5pt",
+      "y": "450pt",
+      "width": "74.2353pt",
+      "height": "24.6176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.25",
+      "kern": "0",
+      "text": "Tom Joy"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Research Scientist @ Five AI",
+      "x": "397.5pt",
+      "y": "472.5pt",
+      "width": "190.35425pt",
+      "height": "20.72575pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "DM Sans",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "DM Sans",
+      "bold": "true",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "Research Scientist @ Five AI"
+    }
+  }
+]

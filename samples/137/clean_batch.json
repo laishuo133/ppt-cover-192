@@ -1,0 +1,204 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "225pt",
+      "width": "960pt",
+      "height": "311.87504pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "22.5pt",
+      "y": "15pt",
+      "width": "156.25pt",
+      "height": "41.87504pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "697.5pt",
+      "y": "22.5pt",
+      "width": "236.87504pt",
+      "height": "33.125pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "285pt",
+      "y": "495pt",
+      "width": "394.37504pt",
+      "height": "26.25pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "157.5pt",
+      "y": "135pt",
+      "width": "638.75pt",
+      "height": "1.25pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "157.5pt",
+      "y": "270pt",
+      "width": "638.75pt",
+      "height": "1.25pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_6",
+      "x": "480pt",
+      "y": "510pt",
+      "width": "7.5pt",
+      "height": "7.5pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "142.5pt",
+      "width": "862.5pt",
+      "height": "120pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "54pt",
+      "color": "#C8161E",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "On Collective Robustness of"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "54pt",
+      "color": "#C8161E",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": " Bagging Against Data Poisoning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "67.5pt",
+      "y": "330pt",
+      "width": "850.0201pt",
+      "height": "44.08276pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#44546A",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Ruoxin Chen, Zenan Li, Jie Li, Chentao Wu, Junchi Yan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "255pt",
+      "y": "397.5pt",
+      "width": "478.5741pt",
+      "height": "44.0496pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "32pt",
+      "color": "#44546A",
+      "font.cs": "Arial",
+      "bold": "true",
+      "text": "Shanghai Jiao Tong University"
+    }
+  }
+]

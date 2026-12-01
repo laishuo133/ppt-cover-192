@@ -1,0 +1,577 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "67.5pt",
+      "y": "472.5pt",
+      "width": "185pt",
+      "height": "52.5pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "405pt",
+      "y": "480pt",
+      "width": "168.75pt",
+      "height": "42.5pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "690pt",
+      "y": "487.5pt",
+      "width": "211.87504pt",
+      "height": "33.75pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "180pt",
+      "y": "240pt",
+      "width": "101.25pt",
+      "height": "125.625pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "690pt",
+      "y": "240pt",
+      "width": "91.25pt",
+      "height": "125.625pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "435pt",
+      "y": "240pt",
+      "width": "94.37504pt",
+      "height": "125.625pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "337.5pt",
+      "y": "15pt",
+      "width": "290pt",
+      "height": "100pt",
+      "src": "assets/07_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_501",
+      "x": "375pt",
+      "y": "435pt",
+      "width": "251.25pt",
+      "height": "1.25pt",
+      "geometry": "rect",
+      "fill": "#0464C0",
+      "line": "none",
+      "opacity": "0.63922"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_502",
+      "x": "367.5pt",
+      "y": "457.5pt",
+      "width": "216.25pt",
+      "height": "1.25pt",
+      "geometry": "rect",
+      "fill": "#0463C1",
+      "line": "none",
+      "opacity": "0.66275"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "decor_rect_503",
+      "x": "367.5pt",
+      "y": "457.5pt",
+      "width": "214.52pt",
+      "height": "0.625pt",
+      "geometry": "rect",
+      "fill": "#0563C0",
+      "line": "none",
+      "opacity": "0.9451"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "135pt",
+      "y": "135pt",
+      "width": "690pt",
+      "height": "93.9629pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "NaQ: Leveraging Narrations as Queries to "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "Supervise Episodic Memory"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Santhosh Kumar Ramakrishnan1",
+      "x": "135pt",
+      "y": "367.5pt",
+      "width": "208.7786pt",
+      "height": "21.9214pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.05",
+      "kern": "0",
+      "text": "Santhosh Kumar Ramakrishnan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.05",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1",
+      "x": "52.5pt",
+      "y": "465pt",
+      "width": "9.4731pt",
+      "height": "18.2423pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Montserrat",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2",
+      "x": "390pt",
+      "y": "472.5pt",
+      "width": "13.3892pt",
+      "height": "19.4151pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Montserrat",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3",
+      "x": "682.5pt",
+      "y": "480pt",
+      "width": "12.6pt",
+      "height": "18.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Montserrat",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Montserrat",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ziad Al-Halah2",
+      "x": "442.5pt",
+      "y": "360pt",
+      "width": "91.0667pt",
+      "height": "22.7333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "Ziad Al-Halah"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[10]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kristen Grauman1,3",
+      "x": "675pt",
+      "y": "367.5pt",
+      "width": "124.7786pt",
+      "height": "21.9214pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.23",
+      "kern": "0",
+      "text": "Kristen Grauman"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[11]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "10pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "0.23",
+      "kern": "0",
+      "text": "¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Poster session: TUE-PM-245",
+      "x": "360pt",
+      "y": "390pt",
+      "width": "196.0667pt",
+      "height": "22.7333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "-0.38",
+      "kern": "0",
+      "text": "Poster session: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "spacing": "-0.38",
+      "kern": "0",
+      "text": "TUE-PM-245"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Project page: https://vision.cs.utexas.edu/projects/naq/",
+      "x": "285pt",
+      "y": "420pt",
+      "width": "350.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[13]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "Project page:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[13]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#0563C1",
+      "font.cs": "Arial",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": " https://vision.cs.utexas.edu/projects/naq/"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Code: https://github.com/srama2512/NaQ",
+      "x": "322.5pt",
+      "y": "442.5pt",
+      "width": "266.6372pt",
+      "height": "21.5228pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "bold": "true",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "Code: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "14pt",
+      "color": "#0563C1",
+      "font.cs": "Arial",
+      "spacing": "0.04",
+      "kern": "0",
+      "text": "https://github.com/srama2512/NaQ"
+    }
+  }
+]

@@ -1,0 +1,253 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "172.5pt",
+      "y": "270pt",
+      "width": "151.25pt",
+      "height": "151.25pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "412.5pt",
+      "y": "270pt",
+      "width": "130pt",
+      "height": "151.25pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "637.5pt",
+      "y": "270pt",
+      "width": "130pt",
+      "height": "151.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "22.5pt",
+      "y": "82.5pt",
+      "width": "915pt",
+      "height": "112.4857pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "bold": "true",
+      "kern": "0",
+      "text": "End-to-End Balancing for "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Candara",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "bold": "true",
+      "kern": "0",
+      "text": "Causal Continuous Treatment-Effect Estimation"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "ICML 2022",
+      "x": "420pt",
+      "y": "195pt",
+      "width": "130.0821pt",
+      "height": "36.8679pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "0.580001",
+      "kern": "0",
+      "text": "ICML 2022"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Taha Bahadori",
+      "x": "150pt",
+      "y": "427.5pt",
+      "width": "156.3333pt",
+      "height": "36.1667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-0.46",
+      "kern": "0",
+      "text": "Taha Bahadori"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Eric Tchetgen Tchetgen",
+      "x": "337.5pt",
+      "y": "427.5pt",
+      "width": "245.6853pt",
+      "height": "38.5676pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-1.1",
+      "kern": "0",
+      "text": "Eric Tchetgen Tchetgen"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "David Heckerman",
+      "x": "630pt",
+      "y": "427.5pt",
+      "width": "187.8333pt",
+      "height": "36.1667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "spacing": "-0.56",
+      "kern": "0",
+      "text": "David Heckerman"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Amazon",
+      "x": "435pt",
+      "y": "465pt",
+      "width": "94.2333pt",
+      "height": "33.0667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Candara",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Candara",
+      "bold": "true",
+      "spacing": "0.14",
+      "kern": "0",
+      "text": "Amazon"
+    }
+  }
+]

@@ -1,0 +1,450 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "645pt",
+      "y": "30pt",
+      "width": "275pt",
+      "height": "87.5pt",
+      "src": "assets/01_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "240pt",
+      "y": "262.5pt",
+      "width": "113.75pt",
+      "height": "114.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "427.5pt",
+      "y": "262.5pt",
+      "width": "113.75pt",
+      "height": "114.37504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "615pt",
+      "y": "262.5pt",
+      "width": "113.75pt",
+      "height": "114.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "810pt",
+      "y": "262.5pt",
+      "width": "114.37504pt",
+      "height": "114.37504pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "75pt",
+      "y": "442.5pt",
+      "width": "76.875pt",
+      "height": "95.625pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "420pt",
+      "y": "472.5pt",
+      "width": "106.87504pt",
+      "height": "26.87504pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "225pt",
+      "y": "472.5pt",
+      "width": "124.375pt",
+      "height": "26.87504pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "600pt",
+      "y": "457.5pt",
+      "width": "64.37504pt",
+      "height": "65pt",
+      "src": "assets/09_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "53.75pt",
+      "height": "43.125pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "52.5pt",
+      "y": "262.5pt",
+      "width": "115pt",
+      "height": "114.37504pt",
+      "src": "assets/11_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "742.5pt",
+      "y": "472.5pt",
+      "width": "137.5pt",
+      "height": "22.5pt",
+      "src": "assets/12_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "7.5pt",
+      "y": "157.5pt",
+      "width": "945pt",
+      "height": "44.7938pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center",
+      "font": "Meiryo",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "bold": "true",
+      "kern": "0",
+      "text": "AgroBench: Vision-Language Model Benchmark in Agriculture"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Risa Shinoda",
+      "x": "45pt",
+      "y": "382.5pt",
+      "width": "120.75354pt",
+      "height": "28.89646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Meiryo",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "spacing": "0.11",
+      "kern": "0",
+      "text": "Risa Shinoda¹,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Nakamasa Inoue",
+      "x": "225pt",
+      "y": "382.5pt",
+      "width": "157.1333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Meiryo",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "spacing": "0.16",
+      "kern": "0",
+      "text": "Nakamasa Inoue²,³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hirokatsu Kataoka",
+      "x": "420pt",
+      "y": "382.5pt",
+      "width": "167.6333pt",
+      "height": "29.9667pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Meiryo",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "spacing": "0.08",
+      "kern": "0",
+      "text": "Hirokatsu Kataoka³,⁴"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Masaki Onishi",
+      "x": "615pt",
+      "y": "382.5pt",
+      "width": "127.75354pt",
+      "height": "28.89646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Meiryo",
+      "size": "18pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "spacing": "0.21",
+      "kern": "0",
+      "text": "Masaki Onishi³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yoshitaka Ushiku",
+      "x": "787.5pt",
+      "y": "382.5pt",
+      "width": "160.3667pt",
+      "height": "32.0333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Meiryo",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Meiryo",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Yoshitaka Ushiku⁵"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1",
+      "x": "75pt",
+      "y": "450pt",
+      "width": "12.6081pt",
+      "height": "22.8501pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "2",
+      "x": "225pt",
+      "y": "450pt",
+      "width": "14.99614pt",
+      "height": "22.53465pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "3",
+      "x": "420pt",
+      "y": "450pt",
+      "width": "15.0667pt",
+      "height": "22.7333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "4",
+      "x": "577.5pt",
+      "y": "450pt",
+      "width": "16.008pt",
+      "height": "22.568pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "14pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "text": "4"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "5",
+      "x": "727.5pt",
+      "y": "442.5pt",
+      "width": "15.3769pt",
+      "height": "23.6077pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Aptos",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Aptos",
+      "text": "5"
+    }
+  }
+]

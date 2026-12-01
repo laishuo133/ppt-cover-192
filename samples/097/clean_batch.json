@@ -1,0 +1,664 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#F8D9BB"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "240pt",
+      "y": "225pt",
+      "width": "103.75pt",
+      "height": "142.5pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "240pt",
+      "y": "225pt",
+      "width": "105.625pt",
+      "height": "143.75pt",
+      "src": "assets/03_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "420pt",
+      "y": "225pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "420pt",
+      "y": "225pt",
+      "width": "108.75pt",
+      "height": "143.75pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "615pt",
+      "y": "225pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "615pt",
+      "y": "225pt",
+      "width": "108.75pt",
+      "height": "143.75pt",
+      "src": "assets/07_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "52.5pt",
+      "y": "225pt",
+      "width": "106.87504pt",
+      "height": "142.5pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "52.5pt",
+      "y": "225pt",
+      "width": "109.37504pt",
+      "height": "143.75pt",
+      "src": "assets/09_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "795pt",
+      "y": "210pt",
+      "width": "136.25pt",
+      "height": "46.25pt",
+      "src": "assets/10_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "795pt",
+      "y": "375pt",
+      "width": "143.75pt",
+      "height": "44.37504pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "802.5pt",
+      "y": "300pt",
+      "width": "133.125pt",
+      "height": "38.12496pt",
+      "src": "assets/12_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "825pt",
+      "y": "37.5pt",
+      "width": "72.5pt",
+      "height": "54.37504pt",
+      "src": "assets/13_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "780pt",
+      "y": "127.5pt",
+      "width": "163.75pt",
+      "height": "41.25pt",
+      "src": "assets/14_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_6",
+      "x": "832.5pt",
+      "y": "457.5pt",
+      "width": "67.5pt",
+      "height": "66.25pt",
+      "src": "assets/15_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "22.5pt",
+      "y": "97.5pt",
+      "width": "711.9663pt",
+      "height": "92.58pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "40pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Near-Exact Recovery for Tomographic"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "40pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": " Inverse Problems via Deep Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "45pt",
+      "y": "375pt",
+      "width": "137.952pt",
+      "height": "27.3281pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "20pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Martin Genzel"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "22.5pt",
+      "y": "405pt",
+      "width": "176.9412pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "14pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Helmholtz-Zentrum Berlin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "52.5pt",
+      "y": "435pt",
+      "width": "124.0572pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "12pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "(work done while at "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "60pt",
+      "y": "450pt",
+      "width": "114.35276pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "12pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Utrecht University)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "277.5pt",
+      "y": "472.5pt",
+      "width": "420.1142pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "18pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "italic": "true",
+      "text": "39"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "18pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "italic": "true",
+      "text": "th"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "18pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "italic": "true",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Fira Sans",
+      "size": "18pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "italic": "true",
+      "text": "International Conference on Machine Learning"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "375pt",
+      "y": "495pt",
+      "width": "222.2466pt",
+      "height": "22.08pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "16pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "italic": "true",
+      "text": "Baltimore, Jul 17 – Jul 23, 2022"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_7",
+      "x": "592.5pt",
+      "y": "375pt",
+      "width": "159.364pt",
+      "height": "27.3281pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "20pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Maximilian März"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_8",
+      "x": "637.5pt",
+      "y": "405pt",
+      "width": "71.9331pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "14pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "TU Berlin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_9",
+      "x": "592.5pt",
+      "y": "435pt",
+      "width": "153.513pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "12pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "(Institute of Mathematics)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_10",
+      "x": "232.5pt",
+      "y": "375pt",
+      "width": "129.806pt",
+      "height": "27.3281pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "20pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Ingo Gühring"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_11",
+      "x": "262.5pt",
+      "y": "405pt",
+      "width": "71.933pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "14pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "TU Berlin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_12",
+      "x": "217.5pt",
+      "y": "435pt",
+      "width": "152.46835pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "12pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "(Machine Learning Group)"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_13",
+      "x": "412.5pt",
+      "y": "375pt",
+      "width": "146.952pt",
+      "height": "27.3281pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "20pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "Jan Macdonald"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_14",
+      "x": "450pt",
+      "y": "405pt",
+      "width": "71.933pt",
+      "height": "19.32pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "14pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "TU Berlin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_15",
+      "x": "405pt",
+      "y": "435pt",
+      "width": "153.474pt",
+      "height": "16.56pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Fira Sans",
+      "size": "12pt",
+      "color": "#F9FAF9",
+      "font.cs": "Fira Sans",
+      "text": "(Institute of Mathematics)"
+    }
+  }
+]

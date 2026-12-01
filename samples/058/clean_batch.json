@@ -1,0 +1,433 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "705pt",
+      "height": "207.5pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "195pt",
+      "y": "232.5pt",
+      "width": "103.125pt",
+      "height": "102.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "352.5pt",
+      "y": "232.5pt",
+      "width": "103.125pt",
+      "height": "102.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "660pt",
+      "y": "232.5pt",
+      "width": "103.125pt",
+      "height": "102.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "540pt",
+      "y": "472.5pt",
+      "width": "160.625pt",
+      "height": "45.625pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "697.5pt",
+      "y": "472.5pt",
+      "width": "148.12496pt",
+      "height": "50.625pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "502.5pt",
+      "y": "232.5pt",
+      "width": "103.125pt",
+      "height": "102.5pt",
+      "src": "assets/08_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "22.5pt",
+      "y": "442.5pt",
+      "width": "224.37504pt",
+      "height": "96.25pt",
+      "src": "assets/09_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "817.5pt",
+      "y": "15pt",
+      "width": "128.75pt",
+      "height": "32.5pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "105pt",
+      "y": "127.5pt",
+      "width": "750pt",
+      "height": "72.3967pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Source Sans Pro",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Source Sans Pro",
+      "bold": "true",
+      "italic": "true",
+      "kern": "0",
+      "text": "Watch or Listen: Robust Audio-Visual Speech Recognition with "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Source Sans Pro",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Source Sans Pro",
+      "bold": "true",
+      "italic": "true",
+      "kern": "0",
+      "text": "Visual Corruption Modeling and Reliability Scoring"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Ψ",
+      "x": "15pt",
+      "y": "0pt",
+      "width": "86.58pt",
+      "height": "111.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria Math",
+      "size": "72pt",
+      "color": "#214867",
+      "font.cs": "Cambria Math",
+      "text": "Ψ"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "THU-AM-220",
+      "x": "832.5pt",
+      "y": "22.5pt",
+      "width": "102.1667pt",
+      "height": "25.8333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Source Sans Pro",
+      "size": "16pt",
+      "color": "#DADADA",
+      "font.cs": "Source Sans Pro",
+      "spacing": "-0.52",
+      "kern": "0",
+      "text": "THU-AM-220"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Joanna Hong¹*",
+      "x": "202.5pt",
+      "y": "345pt",
+      "width": "106.42244pt",
+      "height": "25.1452pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Cambria",
+      "bold": "true",
+      "spacing": "-0.81",
+      "kern": "0",
+      "text": "Joanna Hong¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Minsu Kim¹*",
+      "x": "367.5pt",
+      "y": "345pt",
+      "width": "92.3713pt",
+      "height": "25.0011pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Cambria",
+      "bold": "true",
+      "spacing": "-0.84",
+      "kern": "0",
+      "text": "Minsu Kim¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jeongsoo Choi¹",
+      "x": "517.5pt",
+      "y": "345pt",
+      "width": "107.8009pt",
+      "height": "24.8025pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Cambria",
+      "bold": "true",
+      "spacing": "-0.76",
+      "kern": "0",
+      "text": "Jeongsoo Choi¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Yong Man Ro¹†",
+      "x": "667.5pt",
+      "y": "345pt",
+      "width": "108.45504pt",
+      "height": "25.23685pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria",
+      "size": "16pt",
+      "color": "#FFFFFF",
+      "font.cs": "Cambria",
+      "bold": "true",
+      "spacing": "-0.83",
+      "kern": "0",
+      "text": "Yong Man Ro¹†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "1 Image and Video Systems Lab, School of Electrical Engineering, KAIST, South Korea",
+      "x": "255pt",
+      "y": "375pt",
+      "width": "474.583pt",
+      "height": "22.77945pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria Math",
+      "size": "14pt",
+      "color": "#F2F2F2",
+      "font.cs": "Cambria Math",
+      "spacing": "-0.570001",
+      "kern": "0",
+      "text": "1 Image and Video Systems Lab, School of Electrical Engineering, KAIST, South Korea"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "∗equally contributed",
+      "x": "315pt",
+      "y": "397.5pt",
+      "width": "125.5226pt",
+      "height": "24.0183pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria Math",
+      "size": "16pt",
+      "color": "#F2F2F2",
+      "font.cs": "Cambria Math",
+      "spacing": "-0.62",
+      "kern": "0",
+      "text": "∗equally contributed"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "† Corresponding Author",
+      "x": "525pt",
+      "y": "397.5pt",
+      "width": "142.6147pt",
+      "height": "22.86874pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Cambria Math",
+      "size": "14pt",
+      "color": "#F2F2F2",
+      "font.cs": "Cambria Math",
+      "spacing": "-0.64",
+      "kern": "0",
+      "text": "† Corresponding Author"
+    }
+  }
+]

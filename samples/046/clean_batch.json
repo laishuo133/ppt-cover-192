@@ -1,0 +1,250 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#57068C",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "231.25pt",
+      "height": "36.87504pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "825pt",
+      "y": "7.5pt",
+      "width": "128.125pt",
+      "height": "35.625pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "75pt",
+      "y": "217.5pt",
+      "width": "125.625pt",
+      "height": "166.87504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "592.5pt",
+      "y": "210pt",
+      "width": "125.625pt",
+      "height": "167.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "262.5pt",
+      "y": "210pt",
+      "width": "125pt",
+      "height": "167.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "427.5pt",
+      "y": "210pt",
+      "width": "125pt",
+      "height": "167.5pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "757.5pt",
+      "y": "210pt",
+      "width": "125pt",
+      "height": "167.5pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "142.5pt",
+      "y": "90pt",
+      "width": "675pt",
+      "height": "108.8114pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "DeepMapping2: Self-Supervised "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "Large-Scale LiDAR Map Optimization"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chao Chen*,   Xinhao Liu*,    Yiming Li,      Li Ding,      Chen Feng",
+      "x": "67.5pt",
+      "y": "382.5pt",
+      "width": "827.4914pt",
+      "height": "42.2486pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "spacing": "0.34",
+      "kern": "0",
+      "text": "Chao Chen*,   Xinhao Liu*,    Yiming Li,      Li Ding,      Chen Feng"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "AI4CE Lab",
+      "x": "412.5pt",
+      "y": "457.5pt",
+      "width": "127.7286pt",
+      "height": "35.8714pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "spacing": "0.47",
+      "kern": "0",
+      "text": "AI4CE Lab"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "New York University",
+      "x": "367.5pt",
+      "y": "487.5pt",
+      "width": "227.6029pt",
+      "height": "36.92646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "24pt",
+      "color": "#FFFFFF",
+      "font.cs": "Arial",
+      "spacing": "0.23",
+      "kern": "0",
+      "text": "New York University"
+    }
+  }
+]

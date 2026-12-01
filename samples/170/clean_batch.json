@@ -1,0 +1,171 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "195pt",
+      "y": "165pt",
+      "width": "571.25pt",
+      "height": "50.625pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "45pt",
+      "y": "210pt",
+      "width": "863.75pt",
+      "height": "50pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "30pt",
+      "y": "112.5pt",
+      "width": "900pt",
+      "height": "153.46pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "Where We Are and What We’re Looking At:"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": " Query Based Worldwide Image"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": " Geo-localization Using Hierarchies and Scenes"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "105pt",
+      "y": "307.5pt",
+      "width": "771.7839pt",
+      "height": "29pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "Brandon Clark, Alec Kerrigan, Parth Kulkarni, "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "112.5pt",
+      "y": "337.5pt",
+      "width": "743.6719pt",
+      "height": "51.52pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "Vicente Vivanco Cepeda, Dr. Mubarak Shah"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "277.5pt",
+      "y": "375pt",
+      "width": "424.2108pt",
+      "height": "51.52pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "36pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "text": "Paper Tag: THU-PM-246"
+    }
+  }
+]

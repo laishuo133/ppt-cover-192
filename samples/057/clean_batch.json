@@ -1,0 +1,198 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "150pt",
+      "y": "382.5pt",
+      "width": "156.25pt",
+      "height": "144.37504pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "330pt",
+      "y": "382.5pt",
+      "width": "144.37504pt",
+      "height": "144.37504pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "502.5pt",
+      "y": "382.5pt",
+      "width": "144.37504pt",
+      "height": "144.37504pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "675pt",
+      "y": "382.5pt",
+      "width": "144.37504pt",
+      "height": "144.37504pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "142.5pt",
+      "y": "90pt",
+      "width": "675pt",
+      "height": "202.456pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue Light",
+      "kern": "0",
+      "text": "Learning to Predict Scene-"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue Light",
+      "kern": "0",
+      "text": "Level Implicit 3D from Posed "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue Light",
+      "size": "54pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue Light",
+      "kern": "0",
+      "text": "RGBD Data"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Nilesh Kulkarni, Linyi Jin, Justin Johnson, David Fouhey",
+      "x": "195pt",
+      "y": "285pt",
+      "width": "582.1029pt",
+      "height": "36.92646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue Light",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue Light",
+      "spacing": "0.39",
+      "kern": "0",
+      "text": "Nilesh Kulkarni, Linyi Jin, Justin Johnson, David Fouhey"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "https://nileshkulkarni.github.io/d2drdf",
+      "x": "292.5pt",
+      "y": "322.5pt",
+      "width": "396.6029pt",
+      "height": "36.92646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue Light",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Helvetica Neue Light",
+      "spacing": "0.22",
+      "kern": "0",
+      "text": "https://nileshkulkarni.github.io/d2drdf"
+    }
+  }
+]

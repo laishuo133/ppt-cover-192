@@ -1,0 +1,328 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "77.5pt",
+      "height": "76.875pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "97.5pt",
+      "y": "30pt",
+      "width": "186.25pt",
+      "height": "25pt",
+      "src": "assets/02_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "802.5pt",
+      "y": "337.5pt",
+      "width": "141.87504pt",
+      "height": "183.75pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "180pt",
+      "y": "337.5pt",
+      "width": "124.375pt",
+      "height": "125pt",
+      "src": "assets/04_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code_2",
+      "x": "30pt",
+      "y": "337.5pt",
+      "width": "124.375pt",
+      "height": "124.37504pt",
+      "src": "assets/05_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "37.5pt",
+      "y": "97.5pt",
+      "width": "885pt",
+      "height": "132.9857pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "Orthogonal Contrastive Learning "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "kern": "0",
+      "text": "for Multi-Representation fMRI Analysis"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tony M. Yousefnezhad",
+      "x": "337.5pt",
+      "y": "247.5pt",
+      "width": "304.0572pt",
+      "height": "43.8428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "28pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.3",
+      "kern": "0",
+      "text": "Tony M. Yousefnezhad"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "tony@learningbymachine.com",
+      "x": "337.5pt",
+      "y": "292.5pt",
+      "width": "302.5972pt",
+      "height": "32.6828pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.32",
+      "kern": "0",
+      "text": "tony@learningbymachine.com"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Learning By Machine",
+      "x": "375pt",
+      "y": "330pt",
+      "width": "213.1471pt",
+      "height": "32.82354pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "20pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.25",
+      "kern": "0",
+      "text": "Learning By Machine"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "NeurIPS 2025",
+      "x": "420pt",
+      "y": "457.5pt",
+      "width": "125.4pt",
+      "height": "27.9pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.36",
+      "kern": "0",
+      "text": "NeurIPS 2025"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Learning By Machine",
+      "x": "97.5pt",
+      "y": "30pt",
+      "width": "194.8559pt",
+      "height": "32.0029pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Roboto",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Roboto",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Learning By Machine"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "OCL GitHub",
+      "x": "202.5pt",
+      "y": "472.5pt",
+      "width": "94.3393pt",
+      "height": "24.9107pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "-0.02",
+      "kern": "0",
+      "text": "OCL GitHub"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "My website",
+      "x": "52.5pt",
+      "y": "472.5pt",
+      "width": "87.2353pt",
+      "height": "24.6176pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#595959",
+      "font.cs": "Arial",
+      "spacing": "0.05",
+      "kern": "0",
+      "text": "My website"
+    }
+  }
+]

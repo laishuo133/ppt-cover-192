@@ -1,0 +1,424 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "97.5pt",
+      "y": "367.5pt",
+      "width": "144.37504pt",
+      "height": "135pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "307.5pt",
+      "y": "427.5pt",
+      "width": "278.75pt",
+      "height": "53.75pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "630pt",
+      "y": "427.5pt",
+      "width": "306.25pt",
+      "height": "53.75pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "337.5pt",
+      "y": "7.5pt",
+      "width": "281.25pt",
+      "height": "76.875pt",
+      "src": "assets/04_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "67.5pt",
+      "y": "112.5pt",
+      "width": "825pt",
+      "height": "91.26pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "bold": "true",
+      "text": "FlexPrefill: A Context-Aware Sparse Attention"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "28pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "bold": "true",
+      "text": " Mechanism for Efficient Long-Sequence Inference"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "330pt",
+      "y": "232.5pt",
+      "width": "303.75pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "Xunhao Lai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": ",    Jianqiao Lu"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "² "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "277.5pt",
+      "y": "277.5pt",
+      "width": "407.5799pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "Yao Luo"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": ",    Yiyuan Ma"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": ",    Xun Zhou"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": " "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "172.5pt",
+      "y": "337.5pt",
+      "width": "615.684pt",
+      "height": "27.6pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "1 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "Peking University     "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "2 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "The University of  Hong Kong     "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "3 "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Baskerville",
+      "size": "20pt",
+      "color": "#000000",
+      "font.cs": "Baskerville",
+      "text": "ByteDance Inc"
+    }
+  }
+]

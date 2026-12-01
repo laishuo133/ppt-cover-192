@@ -1,0 +1,420 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "图形",
+      "x": "0pt",
+      "y": "0pt",
+      "width": "960pt",
+      "height": "540pt",
+      "geometry": "rect",
+      "fill": "#FFFFFF",
+      "line": "#33333300",
+      "lineWidth": "1pt",
+      "lineDash": "solid",
+      "lineOpacity": "0"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "52.5pt",
+      "y": "22.5pt",
+      "width": "156.87504pt",
+      "height": "70.625pt",
+      "src": "assets/01_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "0pt",
+      "y": "405pt",
+      "width": "127.5pt",
+      "height": "93.75pt",
+      "src": "assets/02_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "757.5pt",
+      "y": "30pt",
+      "width": "166.25pt",
+      "height": "51.87504pt",
+      "src": "assets/03_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "645pt",
+      "y": "52.5pt",
+      "width": "16.87504pt",
+      "height": "46.87504pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "qr_code",
+      "x": "667.5pt",
+      "y": "30pt",
+      "width": "57.5pt",
+      "height": "58.125pt",
+      "src": "assets/05_qr_code.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "435pt",
+      "y": "285pt",
+      "width": "95pt",
+      "height": "113.12496pt",
+      "src": "assets/06_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "442.5pt",
+      "y": "300pt",
+      "width": "72.5pt",
+      "height": "91.25pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "637.5pt",
+      "y": "285pt",
+      "width": "95pt",
+      "height": "113.12496pt",
+      "src": "assets/08_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "652.5pt",
+      "y": "300pt",
+      "width": "73.125pt",
+      "height": "91.25pt",
+      "src": "assets/09_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "225pt",
+      "y": "285pt",
+      "width": "95.625pt",
+      "height": "113.12496pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "240pt",
+      "y": "300pt",
+      "width": "73.125pt",
+      "height": "91.25pt",
+      "src": "assets/11_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "90pt",
+      "y": "142.5pt",
+      "width": "780pt",
+      "height": "148.1429pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "center"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Noto Sans",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "bold": "true",
+      "kern": "0",
+      "text": "Alias-Free Convnets: "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Noto Sans",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "kern": "0",
+      "text": "Fractional Shift Invariance via Polynomial "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Noto Sans",
+      "size": "40pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "kern": "0",
+      "text": "Activations"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Hagay Michaeli",
+      "x": "187.5pt",
+      "y": "405pt",
+      "width": "181.1108pt",
+      "height": "36.9487pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Noto Sans",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "spacing": "0.09",
+      "kern": "0",
+      "text": "Hagay Michaeli"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tomer Michaeli",
+      "x": "397.5pt",
+      "y": "405pt",
+      "width": "184.97244pt",
+      "height": "36.5586pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Noto Sans",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "spacing": "0.38",
+      "kern": "0",
+      "text": "Tomer Michaeli"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Daniel Soudry",
+      "x": "615pt",
+      "y": "405pt",
+      "width": "169.1108pt",
+      "height": "36.9487pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Noto Sans",
+      "size": "24pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "spacing": "0.14",
+      "kern": "0",
+      "text": "Daniel Soudry"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Code is available",
+      "x": "660pt",
+      "y": "90pt",
+      "width": "82.0856pt",
+      "height": "17.1503pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Freestyle Script",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Freestyle Script",
+      "spacing": "-0.48",
+      "kern": "0",
+      "text": "Code is available"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "WED-PM-379",
+      "x": "427.5pt",
+      "y": "502.5pt",
+      "width": "120.2667pt",
+      "height": "28.9333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "18pt",
+      "color": "#898989",
+      "font.cs": "Arial",
+      "spacing": "-0.51",
+      "kern": "0",
+      "text": "WED-PM-379"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "The research of DS was funded by the European Union",
+      "x": "7.5pt",
+      "y": "510pt",
+      "width": "313.1892pt",
+      "height": "18.8513pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Noto Sans",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "spacing": "-0.07",
+      "kern": "0",
+      "text": "The research of DS was funded by the European Union"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "(ERC, A-B-C-Deep, 101039436)",
+      "x": "7.5pt",
+      "y": "517.5pt",
+      "width": "173.7886pt",
+      "height": "19.1314pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Noto Sans",
+      "size": "12pt",
+      "color": "#000000",
+      "font.cs": "Noto Sans",
+      "spacing": "-0.18",
+      "kern": "0",
+      "text": "(ERC, A-B-C-Deep, 101039436)"
+    }
+  }
+]

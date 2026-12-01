@@ -1,0 +1,801 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#000000"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row",
+      "x": "52.5pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/01_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_2",
+      "x": "120pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/02_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_3",
+      "x": "472.5pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/03_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_4",
+      "x": "195pt",
+      "y": "367.5pt",
+      "width": "51.87504pt",
+      "height": "52.5pt",
+      "src": "assets/04_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_5",
+      "x": "262.5pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/05_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_6",
+      "x": "330pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/06_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "avatar_row_7",
+      "x": "405pt",
+      "y": "367.5pt",
+      "width": "52.5pt",
+      "height": "52.5pt",
+      "src": "assets/07_avatar_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Neural Information Processing Systems (NeurIPS), 2025  | *Equal Contribution |  1Apple | 2Purdue University |",
+      "x": "52.5pt",
+      "y": "480pt",
+      "width": "578.154pt",
+      "height": "17.3432pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "Neural Information Processing Systems (NeurIPS), 2025"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#848484",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "  | "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "8pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "Equal Contribution"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#848484",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": " |  "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "Apple"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#848484",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": " | "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "8pt",
+      "color": "#DBAA0D",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#DBAA0D",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "Purdue University "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#9D9795",
+      "font.cs": "SF Hello",
+      "spacing": "0.37",
+      "kern": "0",
+      "text": "|"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "45pt",
+      "y": "165pt",
+      "width": "867.5pt",
+      "height": "159.4941pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "bold": "true",
+      "kern": "0",
+      "text": "Federated Learning with Differential Privacy "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "bold": "true",
+      "kern": "0",
+      "text": "for End-to-End ASR: Benchmarks, Adaptive "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[2]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "40pt",
+      "color": "#FFFFFF",
+      "font.cs": "SF Hello",
+      "bold": "true",
+      "kern": "0",
+      "text": "Optimizers and Gradient Clipping"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Tatiana",
+      "x": "487.5pt",
+      "y": "427.5pt",
+      "width": "37.8667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "Tatiana"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Likhomanenko*",
+      "x": "472.5pt",
+      "y": "435pt",
+      "width": "72.9829pt",
+      "height": "23.90646pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.48",
+      "kern": "0",
+      "text": "Likhomanenko*¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "16pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.48",
+      "baseline": "30%",
+      "kern": "0",
+      "text": ""
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Kunal",
+      "x": "345pt",
+      "y": "427.5pt",
+      "width": "30.3667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.32",
+      "kern": "0",
+      "text": "Kunal"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Talwar",
+      "x": "345pt",
+      "y": "435pt",
+      "width": "34.8667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.3",
+      "kern": "0",
+      "text": "Talwar¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Jan",
+      "x": "285pt",
+      "y": "427.5pt",
+      "width": "21.3667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.55",
+      "kern": "0",
+      "text": "Jan"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Silovsky",
+      "x": "270pt",
+      "y": "435pt",
+      "width": "42.1572pt",
+      "height": "15.9428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.13",
+      "kern": "0",
+      "text": "Silovsky¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Vitaly",
+      "x": "210pt",
+      "y": "427.5pt",
+      "width": "29.82354pt",
+      "height": "16.4117pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.26",
+      "kern": "0",
+      "text": "Vitaly"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Feldman",
+      "x": "202.5pt",
+      "y": "435pt",
+      "width": "43.8667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.38",
+      "kern": "0",
+      "text": "Feldman¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Shams",
+      "x": "135pt",
+      "y": "427.5pt",
+      "width": "36.1572pt",
+      "height": "15.9428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.23",
+      "kern": "0",
+      "text": "Shams"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Azam *",
+      "x": "135pt",
+      "y": "435pt",
+      "width": "31.72315pt",
+      "height": "18.947pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "6pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.45",
+      "kern": "0",
+      "text": "Azam *¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.45",
+      "kern": "0",
+      "text": ""
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[12]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.45",
+      "baseline": "30%",
+      "kern": "0",
+      "text": ""
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Martin",
+      "x": "60pt",
+      "y": "427.5pt",
+      "width": "32.8667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.35",
+      "kern": "0",
+      "text": "Martin"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Pelikan *",
+      "x": "60pt",
+      "y": "435pt",
+      "width": "38.507pt",
+      "height": "19.747pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Helvetica Neue",
+      "size": "8pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "0.35",
+      "kern": "0",
+      "text": "Pelikan *¹"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.35",
+      "kern": "0",
+      "text": ""
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[14]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "SF Hello",
+      "size": "12pt",
+      "color": "#FF40FF",
+      "font.cs": "SF Hello",
+      "spacing": "0.35",
+      "baseline": "30%",
+      "kern": "0",
+      "text": ""
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Chris",
+      "x": "420pt",
+      "y": "427.5pt",
+      "width": "28.6572pt",
+      "height": "15.9428pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.11",
+      "kern": "0",
+      "text": "Chris"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "Brinton",
+      "x": "412.5pt",
+      "y": "435pt",
+      "width": "37.3667pt",
+      "height": "16.5333pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Helvetica Neue",
+      "size": "10pt",
+      "color": "#FFFFFF",
+      "font.cs": "Helvetica Neue",
+      "spacing": "-0.33",
+      "kern": "0",
+      "text": "Brinton²"
+    }
+  }
+]

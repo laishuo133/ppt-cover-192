@@ -1,0 +1,655 @@
+[
+  {
+    "command": "set",
+    "path": "/",
+    "props": {
+      "slideWidth": "960pt",
+      "slideHeight": "540pt"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/",
+    "type": "slide",
+    "props": {
+      "background": "#FFFFFF"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration",
+      "x": "0pt",
+      "y": "90pt",
+      "width": "960pt",
+      "height": "2.5pt",
+      "src": "assets/01_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "{{VENUE_LOGO}}",
+      "x": "765pt",
+      "y": "7.5pt",
+      "width": "183.75pt",
+      "height": "79.37504pt",
+      "src": "assets/02_venue_logo.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row",
+      "x": "7.5pt",
+      "y": "7.5pt",
+      "width": "226.25pt",
+      "height": "71.25pt",
+      "src": "assets/03_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_2",
+      "x": "22.5pt",
+      "y": "285pt",
+      "width": "876.25pt",
+      "height": "3.12496pt",
+      "src": "assets/04_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_3",
+      "x": "0pt",
+      "y": "82.5pt",
+      "width": "960pt",
+      "height": "8.75pt",
+      "src": "assets/05_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_2",
+      "x": "195pt",
+      "y": "352.5pt",
+      "width": "22.5pt",
+      "height": "21.87504pt",
+      "src": "assets/06_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_3",
+      "x": "915pt",
+      "y": "352.5pt",
+      "width": "26.25pt",
+      "height": "21.87504pt",
+      "src": "assets/07_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_4",
+      "x": "615pt",
+      "y": "352.5pt",
+      "width": "23.125pt",
+      "height": "22.5pt",
+      "src": "assets/08_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_4",
+      "x": "22.5pt",
+      "y": "435pt",
+      "width": "681.87504pt",
+      "height": "39.37504pt",
+      "src": "assets/09_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "decoration_5",
+      "x": "22.5pt",
+      "y": "435pt",
+      "width": "684.37504pt",
+      "height": "41.87504pt",
+      "src": "assets/10_decoration.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "picture",
+    "props": {
+      "name": "logo_row_5",
+      "x": "37.5pt",
+      "y": "442.5pt",
+      "width": "33.125pt",
+      "height": "32.5pt",
+      "src": "assets/11_logo_row.png"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "title",
+      "x": "22.5pt",
+      "y": "97.5pt",
+      "width": "840.9836pt",
+      "height": "163.5423pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "true",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "44pt",
+      "color": "#916BA4",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "ControlFusion"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": ": A Controllable Image"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": " Fusion Network with Language-Vision"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[1]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "44pt",
+      "color": "#000000",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": " Degradation Prompts"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_1",
+      "x": "30pt",
+      "y": "502.5pt",
+      "width": "704.5749pt",
+      "height": "23.5152pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial",
+      "size": "16pt",
+      "color": "#000000",
+      "font.cs": "Arial",
+      "text": "This work was supported by National Natural Science Foundation of China (No. 62276192)."
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_2",
+      "x": "30pt",
+      "y": "315pt",
+      "width": "846.8402pt",
+      "height": "33.12pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Linfeng Tang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": ", Yeda Wang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "¹*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": ",  Zhanchuan Cai"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "²"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": ", Junjun Jiang"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "³"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": ", Jiayi Ma"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[3]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "24pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "¹†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_3",
+      "x": "30pt",
+      "y": "360pt",
+      "width": "179.9328pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "1"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[4]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Wuhan University "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_4",
+      "x": "217.5pt",
+      "y": "360pt",
+      "width": "418.4472pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "2"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[5]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Macau University of Science and Technology "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_5",
+      "x": "645pt",
+      "y": "360pt",
+      "width": "286.0522pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "3"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[6]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#0D0D0D",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Harbin Institute of Technology"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_6",
+      "x": "30pt",
+      "y": "390pt",
+      "width": "188.7006pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#3B3838",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "*"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[7]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#3B3838",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Equal Contribution "
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_7",
+      "x": "225pt",
+      "y": "390pt",
+      "width": "218.4023pt",
+      "height": "24.84pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#3B3838",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "†"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]/shape[8]/paragraph[1]",
+    "type": "run",
+    "props": {
+      "font": "Arial Rounded MT Bold",
+      "size": "18pt",
+      "color": "#3B3838",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "Corresponding Author"
+    }
+  },
+  {
+    "command": "add",
+    "parent": "/slide[1]",
+    "type": "shape",
+    "props": {
+      "name": "text_8",
+      "x": "75pt",
+      "y": "442.5pt",
+      "width": "631.9215pt",
+      "height": "27.6552pt",
+      "geometry": "rect",
+      "fill": "none",
+      "line": "none",
+      "margin": "0pt",
+      "valign": "top",
+      "wrap": "false",
+      "align": "left",
+      "font": "Arial Rounded MT Bold",
+      "size": "20pt",
+      "color": "#3B3838",
+      "font.cs": "Arial Rounded MT Bold",
+      "bold": "true",
+      "text": "View on Github: https://github.com/Linfeng-Tang/ControlFusion "
+    }
+  }
+]
