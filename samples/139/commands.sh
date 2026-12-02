@@ -1,0 +1,20 @@
+officecli set 139.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 139.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 139.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=37.5pt --prop y=37.5pt --prop width=128.12496pt --prop height=55.625pt --prop src=assets/01_venue_logo.png
+officecli add 139.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=112.5pt --prop y=427.5pt --prop width=160pt --prop height=43.12496pt --prop src=assets/02_logo_row.png
+officecli add 139.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=315pt --prop y=427.5pt --prop width=151.25pt --prop height=51.25pt --prop src=assets/03_logo_row.png
+officecli add 139.pptx '/slide[1]' --type picture --prop name=logo_row_3 --prop x=510pt --prop y=435pt --prop width=180pt --prop height=36.25pt --prop src=assets/04_logo_row.png
+officecli add 139.pptx '/slide[1]' --type picture --prop name=logo_row_4 --prop x=727.5pt --prop y=420pt --prop width=123.125pt --prop height=69.375pt --prop src=assets/05_logo_row.png
+officecli add 139.pptx '/slide[1]' --type shape --prop name=title --prop x=60pt --prop y=135pt --prop width=840pt --prop height=81.274pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 139.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text=The Atlas of In-Context Learning: How Attention'
+officecli add 139.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text= Heads Shape In-Context Retrieval Augmentation'
+officecli add 139.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=82.5pt --prop y=292.5pt --prop width=809.06614pt --prop height=24.85724pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 139.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Patrick Kahardipraja'
+officecli add 139.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=*'
+officecli add 139.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=, Reduan Achtibat'
+officecli add 139.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=*'
+officecli add 139.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=, Thomas Wiegand, Wojciech Samek, Sebastian Lapuschkin'
+officecli add 139.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=315pt --prop y=510pt --prop width=353.2561pt --prop height=13.9898pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=10pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=39th Conference on Neural Information Processing Systems (NeurIPS 2025)'
+officecli add 139.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=82.5pt --prop y=330pt --prop width=138.6147pt --prop height=20.71724pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 139.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Arial --prop size=14pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=*'
+officecli add 139.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Arial --prop size=14pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Equal contribution'

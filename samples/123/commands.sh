@@ -1,0 +1,28 @@
+officecli set 123.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 123.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 123.pptx '/slide[1]' --type picture --prop name=qr_code --prop x=630pt --prop y=22.5pt --prop width=123.125pt --prop height=123.75pt --prop src=assets/01_qr_code.png
+officecli add 123.pptx '/slide[1]' --type picture --prop name=qr_code_2 --prop x=787.5pt --prop y=22.5pt --prop width=123.75pt --prop height=123.75pt --prop src=assets/02_qr_code.png
+officecli add 123.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=15pt --prop y=22.5pt --prop width=178.75pt --prop height=114.37504pt --prop src=assets/03_venue_logo.png
+officecli add 123.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=187.5pt --prop y=22.5pt --prop width=114.37504pt --prop height=114.37504pt --prop src=assets/04_logo_row.png
+officecli add 123.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=292.5pt --prop y=7.5pt --prop width=144.37504pt --prop height=144.37504pt --prop src=assets/05_logo_row.png
+officecli add 123.pptx '/slide[1]' --type shape --prop name=title --prop x=0pt --prop y=165pt --prop width=960pt --prop height=97.3622pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 123.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=40pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text=A Snapshot of Influence: A Local Data Attribution'
+officecli add 123.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=40pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text= Framework for Online Reinforcement Learning'
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=75pt --prop y=285pt --prop width=836.41055pt --prop height=36.8pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 123.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text=Yuzheng Hu'
+officecli add 123.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=*, Fan Wu*, Haotian Ye, David Forsyth, James Zou, Nan '
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=270pt --prop y=315pt --prop width=442.1988pt --prop height=36.8pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 123.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Jiang, Jiaqi W. Ma'
+officecli add 123.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=†'
+officecli add 123.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=, and Han Zhao'
+officecli add 123.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=†'
+officecli add 123.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text= '
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_4 --prop x=667.5pt --prop y=7.5pt --prop width=57.504pt --prop height=25.76pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop text=arXiv
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_5 --prop x=817.5pt --prop y=7.5pt --prop width=73.0533pt --prop height=25.76pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop text=GitHub
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_6 --prop x=300pt --prop y=375pt --prop width=346.5611pt --prop height=29.44pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 123.pptx '/slide[1]/shape[6]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=*Equal contribution '
+officecli add 123.pptx '/slide[1]/shape[6]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=†'
+officecli add 123.pptx '/slide[1]/shape[6]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Equal advising'
+officecli add 123.pptx '/slide[1]' --type shape --prop name=text_7 --prop x=352.5pt --prop y=442.5pt --prop width=216.3976pt --prop height=33.12pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 123.pptx '/slide[1]/shape[7]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=NeurIPS 2025 '
+officecli add 123.pptx '/slide[1]/shape[7]/paragraph[1]' --type run --prop font=Arial --prop size=24pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop text=oral

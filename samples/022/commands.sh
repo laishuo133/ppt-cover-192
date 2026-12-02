@@ -1,0 +1,8 @@
+officecli set 022.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 022.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 022.pptx '/slide[1]' --type shape --prop 'name=图形' --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop geometry=rect --prop 'fill=#FFFFFF' --prop 'line=#33333300' --prop lineWidth=1pt --prop lineDash=solid --prop lineOpacity=0
+officecli add 022.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=412.5pt --prop y=285pt --prop width=131.25pt --prop height=108.125pt --prop src=assets/01_logo_row.png
+officecli add 022.pptx '/slide[1]' --type shape --prop name=title --prop x=172.5pt --prop y=90pt --prop width=615pt --prop height=84.07504pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 022.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=32pt --prop 'color=#4472C4' --prop font.cs=Calibri --prop bold=true --prop italic=true --prop kern=0 --prop 'text=Structure-Aware Image Segmentation with '
+officecli add 022.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=32pt --prop 'color=#4472C4' --prop font.cs=Calibri --prop bold=true --prop italic=true --prop kern=0 --prop 'text=Homotopy Warping'
+officecli add 022.pptx '/slide[1]' --type shape --prop 'name=Xiaoling Hu' --prop x=427.5pt --prop y=202.5pt --prop width=120.9938pt --prop height=36.61874pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop spacing=0.1 --prop kern=0 --prop 'text=Xiaoling Hu'

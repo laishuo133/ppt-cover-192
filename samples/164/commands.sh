@@ -1,0 +1,12 @@
+officecli set 164.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 164.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 164.pptx '/slide[1]' --type picture --prop name=decoration --prop x=120pt --prop y=277.5pt --prop width=154.375pt --prop height=2.5pt --prop src=assets/01_decoration.png
+officecli add 164.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=840pt --prop y=0pt --prop width=120pt --prop height=33.125pt --prop src=assets/02_venue_logo.png
+officecli add 164.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=900pt --prop y=510pt --prop width=56.25pt --prop height=28.125pt --prop src=assets/03_logo_row.png
+officecli add 164.pptx '/slide[1]' --type shape --prop name=title --prop x=67.5pt --prop y=30pt --prop width=825pt --prop height=80.64pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 164.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#5B9BD5' --prop font.cs=Arial --prop bold=true --prop 'text=Progressive Fourier Neural Representation for'
+officecli add 164.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#5B9BD5' --prop font.cs=Arial --prop bold=true --prop 'text= Sequential Video Compilation'
+officecli add 164.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=187.5pt --prop y=517.5pt --prop width=555.006pt --prop height=22.08pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=16pt --prop 'color=#3333B3' --prop font.cs=Arial --prop 'text=Progressive Fourier Neural Representation for Sequential Video Compliation'
+officecli add 164.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=120pt --prop y=262.5pt --prop width=803.282pt --prop height=30.36pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 164.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#0563C1' --prop font.cs=Arial --prop bold=true --prop 'text=Haeyong Kang'
+officecli add 164.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=, Jaehong Yoon, DaHyun Kim, Sungju Hwang, and Chang D. Yoo'

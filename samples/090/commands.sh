@@ -1,0 +1,18 @@
+officecli set 090.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 090.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 090.pptx '/slide[1]' --type shape --prop 'name=图形' --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop geometry=rect --prop 'fill=#FFFFFF' --prop 'line=#33333300' --prop lineWidth=1pt --prop lineDash=solid --prop lineOpacity=0
+officecli add 090.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=870pt --prop y=495pt --prop width=60.625pt --prop height=28.75pt --prop src=assets/01_logo_row.png
+officecli add 090.pptx '/slide[1]' --type shape --prop name=decor_rect_501 --prop x=0pt --prop y=0pt --prop width=81.875pt --prop height=540pt --prop geometry=rect --prop 'fill=#1A4595' --prop line=none
+officecli add 090.pptx '/slide[1]' --type shape --prop name=decor_rect_502 --prop x=82.5pt --prop y=0pt --prop width=0.625pt --prop height=540pt --prop geometry=rect --prop 'fill=#194495' --prop line=none --prop opacity=0.8902
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row --prop x=765pt --prop y=360pt --prop width=116.87504pt --prop height=117.5pt --prop src=assets/02_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row_2 --prop x=645pt --prop y=360pt --prop width=116.87504pt --prop height=117.5pt --prop src=assets/03_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row_3 --prop x=532.5pt --prop y=360pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/04_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row_4 --prop x=292.5pt --prop y=360pt --prop width=117.5pt --prop height=117.5pt --prop src=assets/05_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row_5 --prop x=412.5pt --prop y=360pt --prop width=120.625pt --prop height=117.5pt --prop src=assets/06_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type picture --prop name=avatar_row_6 --prop x=180pt --prop y=360pt --prop width=118.125pt --prop height=116.87504pt --prop src=assets/07_avatar_row.png
+officecli add 090.pptx '/slide[1]' --type shape --prop name=title --prop x=157.5pt --prop y=187.5pt --prop width=674pt --prop height=127.0971pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=left
+officecli add 090.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#255ED3' --prop font.cs=Arial --prop bold=true --prop kern=0 --prop 'text=Staged Training for Transformer '
+officecli add 090.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Arial --prop size=36pt --prop 'color=#255ED3' --prop font.cs=Arial --prop bold=true --prop kern=0 --prop 'text=Language Models'
+officecli add 090.pptx '/slide[1]' --type shape --prop 'name=Sheng Shen, Pete Walsh, Kurt Keutzer, Jesse Dodge, Matthew Peters, Iz Beltagy' --prop x=180pt --prop y=322.5pt --prop width=745.81425pt --prop height=31.88575pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 090.pptx '/slide[1]/shape[5]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#8C96A3' --prop font.cs=Arial --prop spacing=-0.07 --prop kern=0 --prop 'text=Sheng Shen, Pete Walsh, Kurt Keutzer, Jesse Dodge, Matthew Peters, '
+officecli add 090.pptx '/slide[1]/shape[5]/paragraph[1]' --type run --prop font=Arial --prop size=20pt --prop 'color=#303845' --prop font.cs=Arial --prop spacing=-0.07 --prop kern=0 --prop 'text=Iz Beltagy'

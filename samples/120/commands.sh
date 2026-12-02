@@ -1,0 +1,20 @@
+officecli set 120.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 120.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 120.pptx '/slide[1]' --type picture --prop name=decoration --prop x=22.5pt --prop y=7.5pt --prop width=937.5pt --prop height=40pt --prop src=assets/01_decoration.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=780pt --prop y=15pt --prop width=163.75pt --prop height=26.87504pt --prop src=assets/02_logo_row.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=22.5pt --prop y=15pt --prop width=109.37504pt --prop height=30pt --prop src=assets/03_logo_row.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=decoration_2 --prop x=127.5pt --prop y=277.5pt --prop width=713.75pt --prop height=10pt --prop src=assets/04_decoration.png
+officecli add 120.pptx '/slide[1]' --type picture --prop 'name={{TEASER_IMG}}' --prop x=75pt --prop y=165pt --prop width=53.125pt --prop height=49.37504pt --prop src=assets/05_teaser_img.png
+officecli add 120.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=300pt --prop y=405pt --prop width=251.87504pt --prop height=80.625pt --prop src=assets/06_venue_logo.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=logo_row_3 --prop x=142.5pt --prop y=15pt --prop width=102.5pt --prop height=28.75pt --prop src=assets/07_logo_row.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=logo_row_4 --prop x=270pt --prop y=7.5pt --prop width=141.87504pt --prop height=31.25pt --prop src=assets/08_logo_row.png
+officecli add 120.pptx '/slide[1]' --type picture --prop name=decoration_3 --prop x=532.5pt --prop y=465pt --prop width=100.625pt --prop height=3.12496pt --prop src=assets/09_decoration.png
+officecli add 120.pptx '/slide[1]' --type shape --prop name=title --prop x=142.5pt --prop y=150pt --prop width=742.5pt --prop height=120pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=left
+officecli add 120.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Calibri --prop size=54pt --prop 'color=#000000' --prop font.cs=Calibri --prop bold=true --prop text=ChroKnowledge
+officecli add 120.pptx '/slide[1]/shape[1]' --type paragraph --prop align=left
+officecli add 120.pptx '/slide[1]/shape[1]/paragraph[2]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop bold=true --prop 'text=Unveiling Chronological Knowledge of Language Models in Multiple Domains'
+officecli add 120.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=195pt --prop y=307.5pt --prop width=577.8492pt --prop height=32.1195pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 120.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop bold=true --prop 'text=Yein Park'
+officecli add 120.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Chanwoong Yoon, Jungwoo Park, Donghyeon Lee,'
+officecli add 120.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=345pt --prop y=337.5pt --prop width=283.4328pt --prop height=32.1195pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Minbyul Jeong, Jaewoo Kang'
+officecli add 120.pptx '/slide[1]' --type shape --prop name=text_4 --prop x=540pt --prop y=427.5pt --prop width=115.101pt --prop height=62.169pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Helvetica --prop size=44pt --prop 'color=#37414B' --prop font.cs=Helvetica --prop bold=true --prop text=2025

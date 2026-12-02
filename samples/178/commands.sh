@@ -1,0 +1,14 @@
+officecli set 178.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 178.pptx / --type slide --prop 'background=#F9F9F9'
+officecli add 178.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=285pt --prop y=472.5pt --prop width=240.625pt --prop height=38.75pt --prop src=assets/01_logo_row.png
+officecli add 178.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=570pt --prop y=472.5pt --prop width=105.625pt --prop height=42.5pt --prop src=assets/02_logo_row.png
+officecli add 178.pptx '/slide[1]' --type shape --prop name=title --prop x=105pt --prop y=232.5pt --prop width=750pt --prop height=96.16614pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 178.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Avenir --prop size=40pt --prop 'color=#000000' --prop font.cs=Avenir --prop 'text=Reward Design for Justifiable Sequential'
+officecli add 178.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Avenir --prop size=40pt --prop 'color=#000000' --prop font.cs=Avenir --prop 'text= Decision-Making'
+officecli add 178.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=315pt --prop y=352.5pt --prop width=348.1539pt --prop height=29.44pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 178.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Avenir --prop size=20pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text=Aleksa Sukovic'
+officecli add 178.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Avenir --prop size=20pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text=¹,²'
+officecli add 178.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Avenir --prop size=20pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text=, Goran Radanovic'
+officecli add 178.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Avenir --prop size=20pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text=¹'
+officecli add 178.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=225pt --prop y=390pt --prop width=526.3547pt --prop height=25.76pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Avenir --prop size=18pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text=Max Planck Institute for Software Systems, Saarland University'
+officecli add 178.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=352.5pt --prop y=420pt --prop width=267.544pt --prop height=22.08pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Avenir --prop size=16pt --prop 'color=#595959' --prop font.cs=Avenir --prop 'text={asukovic,gradanovic}@mpi-sws.org'

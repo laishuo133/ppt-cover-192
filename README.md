@@ -2,6 +2,8 @@
 
 本目录收录 001 至 192 的单页可编辑封面。每页的 `clean_batch.json` 是可直接回放的 OfficeCLI 批处理命令。图片保存在同级 `assets/` 目录。可从 `index.jsonl` 按论文标题、作者、原文件名或编号查找样本。
 
+每个样本的 `commands.sh` 把同一组操作逐行展开为 CLI 命令。[004 的 13 条命令](samples/004/commands.sh) · [运行说明](samples/使用说明.md) · [按论文题名查找](samples/样本索引.csv)
+
 ## 一页如何回放
 
 进入一个样本目录，确认目录下有 `clean_batch.json` 与 `assets/`。以下命令用 OfficeCLI 1.0.163 从新的空白文件开始重建。最后一条命令将更改写入磁盘。请为输出使用新的文件名。

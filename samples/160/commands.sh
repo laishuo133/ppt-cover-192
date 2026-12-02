@@ -1,0 +1,16 @@
+officecli set 160.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 160.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 160.pptx '/slide[1]' --type picture --prop name=decoration --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop src=assets/01_decoration.png
+officecli add 160.pptx '/slide[1]' --type picture --prop name=decoration_2 --prop x=472.5pt --prop y=30pt --prop width=461.25pt --prop height=477.5pt --prop src=assets/02_decoration.png
+officecli add 160.pptx '/slide[1]' --type picture --prop name=decoration_3 --prop x=52.5pt --prop y=450pt --prop width=328.125pt --prop height=51.25pt --prop src=assets/03_decoration.png
+officecli add 160.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=135pt --prop y=450pt --prop width=205.625pt --prop height=51.25pt --prop src=assets/04_logo_row.png
+officecli add 160.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=67.5pt --prop y=457.5pt --prop width=101.87504pt --prop height=45.625pt --prop src=assets/05_logo_row.png
+officecli add 160.pptx '/slide[1]' --type picture --prop name=logo_row_3 --prop x=307.5pt --prop y=457.5pt --prop width=99.37504pt --prop height=46.87504pt --prop src=assets/06_logo_row.png
+officecli add 160.pptx '/slide[1]' --type shape --prop name=title --prop x=30pt --prop y=45pt --prop width=418.6935pt --prop height=267.177pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 160.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Calibri Light' --prop size=48pt --prop 'color=#596F8D' --prop 'font.cs=Calibri Light' --prop 'text=Learning from End'
+officecli add 160.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Calibri Light' --prop size=48pt --prop 'color=#596F8D' --prop 'font.cs=Calibri Light' --prop 'text= User Data with'
+officecli add 160.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Calibri Light' --prop size=48pt --prop 'color=#596F8D' --prop 'font.cs=Calibri Light' --prop 'text= Shuffled Differential'
+officecli add 160.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Calibri Light' --prop size=48pt --prop 'color=#596F8D' --prop 'font.cs=Calibri Light' --prop 'text= Privacy over Kernel'
+officecli add 160.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Calibri Light' --prop size=48pt --prop 'color=#596F8D' --prop 'font.cs=Calibri Light' --prop 'text= Densities'
+officecli add 160.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=180pt --prop y=360pt --prop width=125.4376pt --prop height=33.189pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop bold=true --prop 'text=Tal Wagner'
+officecli add 160.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=150pt --prop y=397.5pt --prop width=191.4548pt --prop height=33.189pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Tel Aviv University'

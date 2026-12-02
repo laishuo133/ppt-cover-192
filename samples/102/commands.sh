@@ -1,0 +1,30 @@
+officecli set 102.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 102.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 102.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=7.5pt --prop y=7.5pt --prop width=110pt --prop height=62.5pt --prop src=assets/01_logo_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=810pt --prop y=7.5pt --prop width=141.25pt --prop height=57.5pt --prop src=assets/02_logo_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=avatar_row --prop x=592.5pt --prop y=360pt --prop width=141.87504pt --prop height=141.875pt --prop src=assets/03_avatar_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=avatar_row_2 --prop x=45pt --prop y=360pt --prop width=141.87504pt --prop height=141.875pt --prop src=assets/04_avatar_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=avatar_row_3 --prop x=225pt --prop y=360pt --prop width=142.5pt --prop height=141.875pt --prop src=assets/05_avatar_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=avatar_row_4 --prop x=412.5pt --prop y=360pt --prop width=142.5pt --prop height=141.875pt --prop src=assets/06_avatar_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop name=avatar_row_5 --prop x=772.5pt --prop y=360pt --prop width=141.87504pt --prop height=141.875pt --prop src=assets/07_avatar_row.png
+officecli add 102.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=217.5pt --prop y=7.5pt --prop width=199.375pt --prop height=63.125pt --prop src=assets/08_venue_logo.png
+officecli add 102.pptx '/slide[1]' --type shape --prop name=title --prop x=45pt --prop y=105pt --prop width=870pt --prop height=117.7544pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 102.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=48pt --prop 'color=#0070C0' --prop 'font.cs=Times New Roman' --prop 'text=SCOOP: Self-Supervised Correspondence'
+officecli add 102.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=48pt --prop 'color=#0070C0' --prop 'font.cs=Times New Roman' --prop 'text= and Optimization-Based Scene Flow'
+officecli add 102.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=22.5pt --prop y=247.5pt --prop width=934.14205pt --prop height=41.4pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=Itai Lang'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=¹,²'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=, Dror Aiger'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=²'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=, Forrester Cole'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=²'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=, Shai Avidan'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=¹'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=, Michael Rubinstein'
+officecli add 102.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=²'
+officecli add 102.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=217.5pt --prop y=292.5pt --prop width=536.69pt --prop height=41.4pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 102.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop text=1
+officecli add 102.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=Tel Aviv University        '
+officecli add 102.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop text=2
+officecli add 102.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop 'font=Times New Roman' --prop size=28pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=Google Research'
+officecli add 102.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=487.5pt --prop y=22.5pt --prop width=259.66205pt --prop height=60.80835pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop 'font=Times New Roman' --prop size=44pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop text=TUE-PM-109

@@ -1,0 +1,26 @@
+officecli set 124.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 124.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 124.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=15pt --prop y=15pt --prop width=176.875pt --prop height=49.37504pt --prop src=assets/01_venue_logo.png
+officecli add 124.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=300pt --prop y=15pt --prop width=185.625pt --prop height=50pt --prop src=assets/02_logo_row.png
+officecli add 124.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=495pt --prop y=15pt --prop width=258.75pt --prop height=51.25pt --prop src=assets/03_logo_row.png
+officecli add 124.pptx '/slide[1]' --type picture --prop name=logo_row_3 --prop x=757.5pt --prop y=15pt --prop width=188.12496pt --prop height=52.5pt --prop src=assets/04_logo_row.png
+officecli add 124.pptx '/slide[1]' --type picture --prop name=qr_code --prop x=802.5pt --prop y=382.5pt --prop width=142.5pt --prop height=141.875pt --prop src=assets/05_qr_code.png
+officecli add 124.pptx '/slide[1]' --type picture --prop 'name={{TEASER_IMG}}' --prop x=75pt --prop y=157.5pt --prop width=34.37504pt --prop height=42.5pt --prop src=assets/06_teaser_img.png
+officecli add 124.pptx '/slide[1]' --type shape --prop name=title --prop x=67.5pt --prop y=142.5pt --prop width=832.5pt --prop height=135pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 124.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Calibri --prop size=44pt --prop 'color=#C00000' --prop font.cs=Calibri --prop bold=true --prop 'text=    Open-World Reinforcement Learning over'
+officecli add 124.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Calibri --prop size=44pt --prop 'color=#C00000' --prop font.cs=Calibri --prop bold=true --prop 'text= Long Short-Term Imagination'
+officecli add 124.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=307.5pt --prop y=300pt --prop width=353.526pt --prop height=33.12pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Jiajian Li'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=*'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Qi Wang'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=*'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Yunbo Wang'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=†'
+officecli add 124.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop text=,
+officecli add 124.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=262.5pt --prop y=345pt --prop width=444.88pt --prop height=33.12pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=24pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Xin Jin, Yang Li, Wenjun Zeng, Xiaokang Yang'
+officecli add 124.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=315pt --prop y=397.5pt --prop width=342.614pt --prop height=24.84pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 124.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Calibri --prop size=18pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=*'
+officecli add 124.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Calibri --prop size=18pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Equal contribution     '
+officecli add 124.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Calibri --prop size=18pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=†'
+officecli add 124.pptx '/slide[1]/shape[4]/paragraph[1]' --type run --prop font=Calibri --prop size=18pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Corresponding author'
+officecli add 124.pptx '/slide[1]' --type shape --prop name=text_4 --prop x=195pt --prop y=15pt --prop width=94.9662pt --prop height=55.131pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=40pt --prop 'color=#C00000' --prop font.cs=Arial --prop bold=true --prop italic=true --prop text=Oral

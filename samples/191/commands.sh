@@ -1,0 +1,26 @@
+officecli set 191.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 191.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 191.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=705pt --prop y=442.5pt --prop width=76.25pt --prop height=70.625pt --prop src=assets/01_logo_row.png
+officecli add 191.pptx '/slide[1]' --type shape --prop name=title --prop x=67.5pt --prop y=165pt --prop width=825pt --prop height=104.52pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 191.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=44pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text=Nonparametric Embeddings of Sparse'
+officecli add 191.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=44pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text= High-Order Interaction Events'
+officecli add 191.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=142.5pt --prop y=315pt --prop width=693.5909pt --prop height=27.6pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=Zheng Wang'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=¹'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Yiming Xu'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=²'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Conor Tillinghast'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=²'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Shibo Li'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=¹'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Akil Narayan'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=²'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=, Shandian Zhe'
+officecli add 191.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=20pt --prop 'color=#000000' --prop font.cs=Calibri --prop 'text=¹'
+officecli add 191.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=255pt --prop y=367.5pt --prop width=471.4779pt --prop height=27.6pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 191.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Helvetica --prop size=20pt --prop 'color=#000000' --prop font.cs=Helvetica --prop italic=true --prop 'text=School of Computing'
+officecli add 191.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Helvetica --prop size=20pt --prop 'color=#000000' --prop font.cs=Helvetica --prop italic=true --prop 'text=¹'
+officecli add 191.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Helvetica --prop size=20pt --prop 'color=#000000' --prop font.cs=Helvetica --prop italic=true --prop 'text=, Department of Mathematics'
+officecli add 191.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Helvetica --prop size=20pt --prop 'color=#000000' --prop font.cs=Helvetica --prop italic=true --prop 'text=²'
+officecli add 191.pptx '/slide[1]' --type shape --prop name=text_3 --prop x=397.5pt --prop y=397.5pt --prop width=172.746pt --prop height=27.6pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Helvetica --prop size=20pt --prop 'color=#000000' --prop font.cs=Helvetica --prop italic=true --prop 'text=University of Utah'
+officecli add 191.pptx '/slide[1]' --type shape --prop name=text_4 --prop x=795pt --prop y=472.5pt --prop width=165pt --prop height=19.32pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Helvetica --prop size=14pt --prop 'color=#000000' --prop font.cs=Helvetica --prop bold=true --prop 'text=UNIVERSITY OF UTAH'

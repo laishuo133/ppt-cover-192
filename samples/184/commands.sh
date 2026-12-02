@@ -1,0 +1,9 @@
+officecli set 184.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 184.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 184.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=30pt --prop y=397.5pt --prop width=211.25pt --prop height=102.5pt --prop src=assets/01_logo_row.png
+officecli add 184.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=292.5pt --prop y=405pt --prop width=405pt --prop height=101.25pt --prop src=assets/02_logo_row.png
+officecli add 184.pptx '/slide[1]' --type shape --prop name=title --prop x=15pt --prop y=75pt --prop width=927.9315pt --prop height=97.6058pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=left
+officecli add 184.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=40pt --prop 'color=#002147' --prop font.cs=Arial --prop 'text=DeepLTL: Learning to Efficiently Satisfy Complex'
+officecli add 184.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=40pt --prop 'color=#002147' --prop font.cs=Arial --prop 'text= LTL Specifications for Multi-Task RL'
+officecli add 184.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=22.5pt --prop y=202.5pt --prop width=571.6399pt --prop height=44.16pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=32pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Mathias Jackermeier, Alessandro Abate'
+officecli add 184.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=22.5pt --prop y=262.5pt --prop width=319.544pt --prop height=44.16pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=32pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=ICLR 2025, Singapore'

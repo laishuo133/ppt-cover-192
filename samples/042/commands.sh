@@ -1,0 +1,30 @@
+officecli set 042.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 042.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 042.pptx '/slide[1]' --type shape --prop 'name=图形' --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop geometry=rect --prop 'fill=#FFFFFF' --prop 'line=#33333300' --prop lineWidth=1pt --prop lineDash=solid --prop lineOpacity=0
+officecli add 042.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=82.5pt --prop y=442.5pt --prop width=203.75pt --prop height=53.75pt --prop src=assets/01_logo_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=345pt --prop y=435pt --prop width=259.37504pt --prop height=73.125pt --prop src=assets/02_logo_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=logo_row_3 --prop x=652.5pt --prop y=435pt --prop width=251.25pt --prop height=69.37504pt --prop src=assets/03_logo_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=742.5pt --prop y=0pt --prop width=218.125pt --prop height=68.75pt --prop src=assets/04_venue_logo.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row --prop x=90pt --prop y=300pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/05_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row_2 --prop x=225pt --prop y=300pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/06_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row_3 --prop x=360pt --prop y=300pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/07_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row_4 --prop x=637.5pt --prop y=300pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/08_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row_5 --prop x=495pt --prop y=300pt --prop width=116.87504pt --prop height=116.25pt --prop src=assets/09_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type picture --prop name=avatar_row_6 --prop x=787.5pt --prop y=300pt --prop width=116.25pt --prop height=116.25pt --prop src=assets/10_avatar_row.png
+officecli add 042.pptx '/slide[1]' --type shape --prop name=title --prop x=202.5pt --prop y=120pt --prop width=555pt --prop height=127.0485pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 042.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Cambria --prop size=32pt --prop 'color=#000000' --prop font.cs=Cambria --prop kern=0 --prop 'text=Standing Between Past and Future: '
+officecli add 042.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Cambria --prop size=32pt --prop 'color=#000000' --prop font.cs=Cambria --prop kern=0 --prop 'text=Spatio-temporal Modeling for '
+officecli add 042.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Cambria --prop size=32pt --prop 'color=#000000' --prop font.cs=Cambria --prop kern=0 --prop 'text=Multi-Camera 3D Multi-Object Tracking'
+officecli add 042.pptx '/slide[1]' --type shape --prop 'name=Ziqi Pang1, Jie Li2, Pavel Tokmakov2, Dian Chen2, Sergey Zagoruyko3, Yu-Xiong Wang1' --prop x=60pt --prop y=255pt --prop width=878.6pt --prop height=39.7364pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=Ziqi Pang'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=¹'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=, Jie Li'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=²'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=, Pavel Tokmakov'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=²'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=, Dian Chen'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=²'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=, Sergey Zagoruyko'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=³'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=24pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=, Yu-Xiong Wang'
+officecli add 042.pptx '/slide[1]/shape[3]/paragraph[1]' --type run --prop font=Cambria --prop size=18pt --prop 'color=#000000' --prop font.cs=Cambria --prop spacing=-0.32 --prop kern=0 --prop 'text=¹'

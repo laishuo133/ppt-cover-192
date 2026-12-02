@@ -1,0 +1,8 @@
+officecli set 172.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 172.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 172.pptx '/slide[1]' --type picture --prop name=decoration --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop src=assets/01_decoration.png
+officecli add 172.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=75pt --prop y=285pt --prop width=490pt --prop height=83.75pt --prop src=assets/02_logo_row.png
+officecli add 172.pptx '/slide[1]' --type shape --prop name=title --prop x=52.5pt --prop y=112.5pt --prop width=855pt --prop height=74.038pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 172.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=32pt --prop 'color=#FFFFFF' --prop font.cs=Arial --prop 'text=Quest: Query-centric Data Synthesis Approach for'
+officecli add 172.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=32pt --prop 'color=#FFFFFF' --prop font.cs=Arial --prop 'text= Long-context Scaling of Large Language Model'
+officecli add 172.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=465pt --prop y=397.5pt --prop width=412.8247pt --prop height=27.669pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop 'font=Times New Roman' --prop size=20pt --prop 'color=#000000' --prop 'font.cs=Times New Roman' --prop 'text=Chaochen Gao · Xing W · Qi Fu · Songlin Hu'

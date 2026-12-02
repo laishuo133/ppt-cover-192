@@ -1,0 +1,9 @@
+officecli set 181.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 181.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 181.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=172.5pt --prop y=360pt --prop width=276.875pt --prop height=76.875pt --prop src=assets/01_logo_row.png
+officecli add 181.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=495pt --prop y=360pt --prop width=290pt --prop height=76.25pt --prop src=assets/02_venue_logo.png
+officecli add 181.pptx '/slide[1]' --type shape --prop name=title --prop x=165pt --prop y=105pt --prop width=630pt --prop height=70.44pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 181.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=28pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text=Image Background Serves as Good Proxy for'
+officecli add 181.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Arial --prop size=28pt --prop 'color=#000000' --prop font.cs=Arial --prop bold=true --prop 'text= Out-of-distribution Data'
+officecli add 181.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=442.5pt --prop y=232.5pt --prop width=71.4017pt --prop height=24.84pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=Sen Pei'
+officecli add 181.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=420pt --prop y=285pt --prop width=128.317pt --prop height=24.84pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Arial --prop size=18pt --prop 'color=#000000' --prop font.cs=Arial --prop 'text=ByteDance Inc.'

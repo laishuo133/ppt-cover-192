@@ -1,0 +1,15 @@
+officecli set 075.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 075.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 075.pptx '/slide[1]' --type shape --prop 'name=图形' --prop x=0pt --prop y=0pt --prop width=960pt --prop height=540pt --prop geometry=rect --prop 'fill=#FFFFFF' --prop 'line=#33333300' --prop lineWidth=1pt --prop lineDash=solid --prop lineOpacity=0
+officecli add 075.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=7.5pt --prop y=15pt --prop width=152.5pt --prop height=55pt --prop src=assets/01_logo_row.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=180pt --prop y=15pt --prop width=80pt --prop height=42.5pt --prop src=assets/02_logo_row.png
+officecli add 075.pptx '/slide[1]' --type picture --prop 'name={{VENUE_LOGO}}' --prop x=765pt --prop y=0pt --prop width=196.87504pt --prop height=73.75pt --prop src=assets/03_venue_logo.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=avatar_row --prop x=637.5pt --prop y=300pt --prop width=113.75pt --prop height=113.75pt --prop src=assets/04_avatar_row.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=avatar_row_2 --prop x=427.5pt --prop y=300pt --prop width=113.75pt --prop height=113.75pt --prop src=assets/05_avatar_row.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=avatar_row_3 --prop x=217.5pt --prop y=300pt --prop width=113.75pt --prop height=113.75pt --prop src=assets/06_avatar_row.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=qr_code --prop x=675pt --prop y=7.5pt --prop width=69.37504pt --prop height=72.5pt --prop src=assets/07_qr_code.png
+officecli add 075.pptx '/slide[1]' --type picture --prop name=decoration --prop x=885pt --prop y=472.5pt --prop width=53.125pt --prop height=42.5pt --prop src=assets/08_decoration.png
+officecli add 075.pptx '/slide[1]' --type shape --prop name=title --prop x=112.5pt --prop y=90pt --prop width=735pt --prop height=128.8pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 075.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=48pt --prop 'color=#000000' --prop font.cs=Calibri --prop kern=0 --prop 'text=Correlational Image Modeling for '
+officecli add 075.pptx '/slide[1]/shape[2]/paragraph[1]' --type run --prop font=Calibri --prop size=48pt --prop 'color=#000000' --prop font.cs=Calibri --prop kern=0 --prop 'text=Self-Supervised Visual Pre-Training'
+officecli add 075.pptx '/slide[1]' --type shape --prop 'name=Wei Li, Jiahao Xie, Chen Change Loy' --prop x=292.5pt --prop y=225pt --prop width=417.1594pt --prop height=42.7219pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Calibri --prop size=28pt --prop 'color=#000000' --prop font.cs=Calibri --prop spacing=0.18 --prop kern=0 --prop 'text=Wei Li, Jiahao Xie, Chen Change Loy'

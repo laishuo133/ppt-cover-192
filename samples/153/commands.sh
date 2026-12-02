@@ -1,0 +1,11 @@
+officecli set 153.pptx / --prop slideWidth=960pt --prop slideHeight=540pt
+officecli add 153.pptx / --type slide --prop 'background=#FFFFFF'
+officecli add 153.pptx '/slide[1]' --type picture --prop name=decoration --prop x=457.5pt --prop y=435pt --prop width=180pt --prop height=1.87504pt --prop src=assets/01_decoration.png
+officecli add 153.pptx '/slide[1]' --type picture --prop name=logo_row --prop x=45pt --prop y=397.5pt --prop width=174.37504pt --prop height=41.87504pt --prop src=assets/02_logo_row.png
+officecli add 153.pptx '/slide[1]' --type picture --prop name=logo_row_2 --prop x=765pt --prop y=397.5pt --prop width=109.37504pt --prop height=41.87504pt --prop src=assets/03_logo_row.png
+officecli add 153.pptx '/slide[1]' --type picture --prop 'name={{TEASER_IMG}}' --prop x=0pt --prop y=0pt --prop width=960pt --prop height=286.25pt --prop src=assets/04_teaser_img.png
+officecli add 153.pptx '/slide[1]' --type shape --prop name=title --prop x=262.5pt --prop y=330pt --prop width=435pt --prop height=72pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=true --prop align=center
+officecli add 153.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Georgia --prop size=24pt --prop 'color=#4472C4' --prop font.cs=Georgia --prop 'text=The (Un)Surprising Effectiveness of'
+officecli add 153.pptx '/slide[1]/shape[1]/paragraph[1]' --type run --prop font=Georgia --prop size=24pt --prop 'color=#4472C4' --prop font.cs=Georgia --prop 'text= Pre-Trained Vision Models for Control'
+officecli add 153.pptx '/slide[1]' --type shape --prop name=text_1 --prop x=315pt --prop y=412.5pt --prop width=356.45pt --prop height=27.6pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Georgia --prop size=20pt --prop 'color=#000000' --prop font.cs=Georgia --prop 'text=Simone Parisi*, Aravind Rajeswaran*, '
+officecli add 153.pptx '/slide[1]' --type shape --prop name=text_2 --prop x=307.5pt --prop y=450pt --prop width=363.953pt --prop height=27.6pt --prop geometry=rect --prop fill=none --prop line=none --prop margin=0pt --prop valign=top --prop wrap=false --prop align=left --prop font=Georgia --prop size=20pt --prop 'color=#000000' --prop font.cs=Georgia --prop 'text=Senthil Purushwalkam,  Abhinav Gupta'
