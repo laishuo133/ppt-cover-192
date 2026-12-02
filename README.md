@@ -12,9 +12,13 @@
 |---|---|
 | [papers/](papers/) | 从会议论文集取得的 192 份论文全文 PDF |
 | [original-covers/](original-covers/) | 清洗时使用的 192 份单页 PPTX 原件 |
-| [samples/](samples/) | 每个编号目录中的 `commands.sh`、`clean_batch.json` 与配套 `assets/` |
+| [samples/](samples/) | 每个编号目录中的原始导出 `raw_dump.json`、清洗结果 `clean_batch.json`、逐条命令 `commands.sh` 和图片 `assets/` |
 | [index.jsonl](index.jsonl) | 题名、作者、关联文件和每份样本的命令数 |
 | [summary.json](summary.json) | 全集命令、素材与回放核验统计 |
+
+## 对照原始导出和清洗结果
+
+每个样本的 `raw_dump.json` 保存了 OfficeCLI 1.0.163 对该封面执行 `officecli dump 文件.pptx '/slide[1]' --format batch` 的原始输出，图片仍以 Base64 内嵌其中。以 004 为例，原始导出含 22 条记录，清洗后为 13 条命令，5 张头像移入同目录的 `assets/`。[原始 JSON](samples/004/raw_dump.json) · [清洗后 JSON](samples/004/clean_batch.json) · [CLI 命令](samples/004/commands.sh)
 
 ## 在本地重建一页
 
